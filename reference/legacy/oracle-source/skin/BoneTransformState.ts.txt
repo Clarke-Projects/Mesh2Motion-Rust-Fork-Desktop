@@ -1,0 +1,12 @@
+import { type Quaternion, type Vector3 } from 'three'
+
+/** In-memory undo state; exact live bone identity and quaternion, no Euler roundtrip. */
+export default class BoneTransformState {
+  constructor (
+    public readonly bone_uuid: string,
+    public readonly name: string,
+    public readonly position: Vector3,
+    public readonly quaternion: Quaternion,
+    public readonly scale: Vector3
+  ) {}
+}

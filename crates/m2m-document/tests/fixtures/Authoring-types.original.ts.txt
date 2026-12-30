@@ -1,0 +1,234 @@
+/**
+ * M2M-028A — frontend side of authoring-bridge/v1.
+ *
+ * Contract: coordination/contracts/authoring-bridge-v1.md.
+ * This module is data-only: no eval, no dynamic import, no filesystem access.
+ */
+
+import type { AnimationDocument } from '../animation-document/types'
+
+export const AUTHORING_BRIDGE_PROTOCOL = 'authoring-bridge/v1' as const
+
+export const BRIDGE_LIMITS = {
+  /** M2M-028B: hard ceiling for the WHOLE serialized IPC frame, in UTF-8 bytes. */
+  max_request_bytes: 256 * 1024,
+  max_id_length: 64,
+  min_deadline_ms: 100,
+  max_deadline_ms: 30000,
+  max_sessions: 1,
+  max_retained_request_ids: 4096,
+  max_session_watermarks: 4096
+} as const
+
+export type AuthoringOperation =
+  | 'rig.catalog.get'
+  | 'draft.create'
+  | 'draft.set_keyframes'
+  | 'draft.validate'
+  | 'draft.preview.start'
+  | 'draft.preview.stop'
+  | 'draft.commit'
+  | 'draft.cancel'
+  | 'draft.undo'
+  | 'draft.export'
+  | 'draft.import'
+  | 'session.status'
+  | 'session.cancel'
+  | 'application.set_page'
+  | 'rigging.state'
+  | 'rigging.load_reference'
+  | 'rigging.select_template'
+  | 'rigging.bind'
+  | 'rigging.transform_model'
+  | 'rigging.edit_bone'
+  | 'rigging.undo'
+  | 'rigging.redo'
+  | 'rigging.import_begin'
+  | 'rigging.import_chunk'
+  | 'rigging.import_finish'
+  | 'rigging.import_abort'
+  | 'rigging.weight_preview'
+  | 'rigging.mesh_vertices'
+  | 'rigging.paint_vertices'
+  | 'rigging.weight_undo'
+  | 'rigging.weight_redo'
+  | 'rigging.weight_test_mode'
+  | 'rigging.weight_finish'
+  | 'remix.state'
+  | 'remix.set_slots'
+  | 'remix.playback'
+  | 'viewport.state'
+  | 'viewport.set'
+  | 'retarget.state'
+  | 'retarget.select_source'
+  | 'retarget.auto_map'
+  | 'retarget.set_mapping'
+  | 'retarget.continue'
+  | 'retarget.listing_state'
+  | 'retarget.playback'
+  | 'retarget.arm_extension'
+  | 'retarget.back'
+  | 'application.select_rig'
+  | 'application.variation_catalog'
+  | 'application.select_variation'
+  | 'saved.catalog'
+  | 'saved.get'
+  | 'saved.open'
+  | 'saved.delete'
+  | 'export.prepare'
+  | 'export.chunk'
+  | 'export.release'
+  | 'library.catalog'
+  | 'library.status'
+  | 'library.import_begin'
+  | 'library.import_chunk'
+  | 'library.import_finish'
+  | 'library.import_abort'
+  | 'library.playback'
+  | 'draft.edit.history'
+  | 'draft.edit.undo'
+  | 'draft.edit.redo'
+  | 'draft.attach.status'
+  | 'draft.attach'
+
+export const AUTHORING_OPERATIONS: readonly AuthoringOperation[] = [
+  'rig.catalog.get', 'draft.create', 'draft.set_keyframes', 'draft.validate', 'draft.preview.start',
+  'draft.preview.stop', 'draft.commit', 'draft.cancel', 'draft.undo',
+  'draft.export', 'draft.import', 'session.status', 'session.cancel', 'application.set_page', 'application.select_rig', 'application.variation_catalog', 'application.select_variation',
+  'rigging.state', 'rigging.load_reference', 'rigging.select_template', 'rigging.bind', 'rigging.transform_model', 'rigging.edit_bone', 'rigging.undo', 'rigging.redo', 'rigging.import_begin', 'rigging.import_chunk', 'rigging.import_finish', 'rigging.import_abort', 'rigging.weight_preview', 'rigging.mesh_vertices', 'rigging.paint_vertices', 'rigging.weight_undo', 'rigging.weight_redo', 'rigging.weight_test_mode', 'rigging.weight_finish', 'remix.state', 'remix.set_slots', 'remix.playback', 'viewport.state', 'viewport.set', 'retarget.state', 'retarget.select_source', 'retarget.auto_map', 'retarget.set_mapping', 'retarget.continue', 'retarget.listing_state', 'retarget.playback', 'retarget.arm_extension', 'retarget.back',
+  'saved.catalog', 'saved.get', 'saved.open', 'saved.delete',
+  'export.prepare', 'export.chunk', 'export.release',
+  'library.catalog', 'library.status', 'library.import_begin', 'library.import_chunk', 'library.import_finish', 'library.import_abort', 'library.playback',
+  'draft.edit.history', 'draft.edit.undo', 'draft.edit.redo', 'draft.attach.status', 'draft.attach'
+]
+
+export type AuthoringErrorCode =
+  | 'BAD_PROTOCOL'
+  | 'UNKNOWN_OPERATION'
+  | 'BAD_REQUEST'
+  | 'STALE_REVISION'
+  | 'PAYLOAD_TOO_LARGE'
+  | 'DEADLINE_EXCEEDED'
+  | 'DUPLICATE_REQUEST_ID'
+  | 'SESSION_CONFLICT'
+  | 'RIG_UNAVAILABLE'
+  | 'RIG_MISMATCH'
+  | 'INVALID_DOCUMENT'
+  | 'PREVIEW_ACTIVE'
+  | 'CONFIRMATION_REQUIRED'
+  | 'CONFIRMATION_DENIED'
+  | 'CONFIRMATION_EXPIRED'
+  | 'COMMIT_FAILED'
+  | 'UNDO_FAILED'
+  | 'INTERNAL'
+  /** Rust host additions (authoring_bridge.rs) — keep in sync. */
+  | 'AUTHORING_DISABLED'
+  | 'APP_DISCONNECTED'
+
+export interface AuthoringRequest {
+  protocol: typeof AUTHORING_BRIDGE_PROTOCOL
+  request_id: string
+  session_id: string
+  /** Strictly increasing per session; JSON-safe subset of Rust u64 (1..2^53-1). */
+  sequence: number
+  deadline_ms: number
+  operation: AuthoringOperation
+  payload: Record<string, unknown>
+}
+
+export interface AuthoringError {
+  code: AuthoringErrorCode
+  message: string
+}
+
+export interface AuthoringResponse {
+  protocol: typeof AUTHORING_BRIDGE_PROTOCOL
+  request_id: string
+  session_id: string
+  sequence: number
+  ok: boolean
+  result?: Record<string, unknown>
+  error?: AuthoringError
+}
+
+export interface RigCatalogResult {
+  rig: { identifier: string, fingerprint: string }
+  bones: Array<{
+    id: string
+    display_name: string
+    index: number
+    parent_id: string | null
+    local_position: [number, number, number]
+    local_quaternion: [number, number, number, number]
+    local_scale: [number, number, number]
+  }>
+}
+
+export function is_authoring_request (value: unknown): value is AuthoringRequest {
+  if (typeof value !== 'object' || value === null) return false
+  const request = value as Record<string, unknown>
+  // Rust uses #[serde(deny_unknown_fields)] on the envelope; match it exactly.
+  const allowed_keys = ['protocol', 'request_id', 'session_id', 'sequence', 'deadline_ms', 'operation', 'payload']
+  if (Object.keys(request).some((key) => !allowed_keys.includes(key))) return false
+  return request.protocol === AUTHORING_BRIDGE_PROTOCOL &&
+    typeof request.request_id === 'string' &&
+    typeof request.session_id === 'string' &&
+    typeof request.sequence === 'number' && Number.isSafeInteger(request.sequence) && request.sequence > 0 &&
+    typeof request.deadline_ms === 'number' &&
+    typeof request.operation === 'string' &&
+    (AUTHORING_OPERATIONS as readonly string[]).includes(request.operation) &&
+    typeof request.payload === 'object' && request.payload !== null
+}
+
+export function is_animation_document (value: unknown): value is AnimationDocument {
+  if (typeof value !== 'object' || value === null) return false
+  const document = value as Record<string, unknown>
+  return document.schema_version === 'animation-document/v1' &&
+    typeof document.rig === 'object' && document.rig !== null &&
+    Array.isArray(document.bones) && Array.isArray(document.channels) &&
+    typeof document.clip === 'object' && document.clip !== null &&
+    typeof document.revision === 'number'
+}
+
+/** Transport-only structural contract. The legacy saved-library reader is
+ * deliberately not changed here: migration needs explicit compatibility and
+ * preservation tests before altering that boundary. */
+function exact_record (value: unknown, required: readonly string[], optional: readonly string[] = []): value is Record<string, unknown> {
+  if (typeof value !== 'object' || value === null || Array.isArray(value)) return false
+  const keys = Object.keys(value)
+  return required.every(key => Object.prototype.hasOwnProperty.call(value, key)) &&
+    keys.every(key => required.includes(key) || optional.includes(key))
+}
+
+function finite_number (value: unknown): value is number {
+  return typeof value === 'number' && Number.isFinite(value)
+}
+
+function finite_vector (value: unknown, size?: number): boolean {
+  return Array.isArray(value) && (size === undefined || value.length === size) && value.every(finite_number)
+}
+
+export function is_animation_document_wire (value: unknown): value is AnimationDocument {
+  if (!exact_record(value, ['schema_version', 'rig', 'bones', 'clip', 'channels', 'revision', 'validation'], ['rest_transforms']) ||
+      value.schema_version !== 'animation-document/v1') return false
+  const { rig, bones, clip, channels, revision, validation, rest_transforms } = value
+  if (!exact_record(rig, ['identifier', 'fingerprint']) || typeof rig.identifier !== 'string' || typeof rig.fingerprint !== 'string' ||
+      !exact_record(clip, ['name', 'duration_seconds']) || typeof clip.name !== 'string' || !finite_number(clip.duration_seconds) ||
+      !finite_number(revision) || !Number.isSafeInteger(revision) || revision < 0 ||
+      !exact_record(validation, ['state', 'errors']) || typeof validation.state !== 'string' ||
+      !['draft', 'valid', 'invalid'].includes(validation.state) || !Array.isArray(validation.errors) ||
+      !validation.errors.every(error => typeof error === 'string')) return false
+  if (!Array.isArray(bones) || !bones.every(bone => exact_record(bone, ['id', 'display_name', 'index', 'parent_id']) &&
+      typeof bone.id === 'string' && typeof bone.display_name === 'string' && finite_number(bone.index) &&
+      Number.isInteger(bone.index) && bone.index >= 0 && bone.index <= 65535 &&
+      (bone.parent_id === null || typeof bone.parent_id === 'string'))) return false
+  if (rest_transforms !== undefined && (!Array.isArray(rest_transforms) || !rest_transforms.every(transform =>
+    exact_record(transform, ['position', 'quaternion', 'scale']) && finite_vector(transform.position, 3) &&
+    finite_vector(transform.quaternion, 4) && finite_vector(transform.scale, 3)))) return false
+  return Array.isArray(channels) && channels.every(channel =>
+    exact_record(channel, ['bone_id', 'property', 'keyframes']) && typeof channel.bone_id === 'string' &&
+    typeof channel.property === 'string' && ['position', 'quaternion', 'scale'].includes(channel.property) &&
+    Array.isArray(channel.keyframes) && channel.keyframes.every(key =>
+      exact_record(key, ['time_seconds', 'values', 'interpolation']) && finite_number(key.time_seconds) &&
+      finite_vector(key.values) && typeof key.interpolation === 'string' && ['linear', 'step', 'slerp'].includes(key.interpolation)))
+}

@@ -1,0 +1,631 @@
+{
+  "schema": "m2m-animation-validation-oracle/v1",
+  "source_sha256": "284733cdd39cb0118fde57992a6d1e0aef832839e963cf6d7abc3cf87e899642",
+  "case_counts": {
+    "extract": 32,
+    "validate": 16,
+    "format": 7
+  },
+  "extract_cases": [
+    {
+      "id": "ex00",
+      "track_name": "Hips.position",
+      "expected": "hips"
+    },
+    {
+      "id": "ex01",
+      "track_name": "hips.quaternion",
+      "expected": "hips"
+    },
+    {
+      "id": "ex02",
+      "track_name": "Hips.scale",
+      "expected": "hips"
+    },
+    {
+      "id": "ex03",
+      "track_name": "HIPS.position",
+      "expected": "hips"
+    },
+    {
+      "id": "ex04",
+      "track_name": "mixamorigLeftArm.quaternion",
+      "expected": "mixamorigleftarm"
+    },
+    {
+      "id": "ex05",
+      "track_name": "Hip.Position",
+      "expected": null
+    },
+    {
+      "id": "ex06",
+      "track_name": "Hip.POSITION",
+      "expected": null
+    },
+    {
+      "id": "ex07",
+      "track_name": "Hip.positionX",
+      "expected": null
+    },
+    {
+      "id": "ex08",
+      "track_name": "Hip.position.extra",
+      "expected": null
+    },
+    {
+      "id": "ex09",
+      "track_name": "position",
+      "expected": null
+    },
+    {
+      "id": "ex10",
+      "track_name": ".position",
+      "expected": null
+    },
+    {
+      "id": "ex11",
+      "track_name": "",
+      "expected": null
+    },
+    {
+      "id": "ex12",
+      "track_name": "a.b.c.position",
+      "expected": null
+    },
+    {
+      "id": "ex13",
+      "track_name": "a..position",
+      "expected": null
+    },
+    {
+      "id": "ex14",
+      "track_name": "x.bones[5].quaternion",
+      "expected": "5"
+    },
+    {
+      "id": "ex15",
+      "track_name": "pelvis.bones[spine_01].position",
+      "expected": "spine_01"
+    },
+    {
+      "id": "ex16",
+      "track_name": "a.bones[x].bones[y].position",
+      "expected": "y"
+    },
+    {
+      "id": "ex17",
+      "track_name": "a.bones[x.bones[y]].position",
+      "expected": null
+    },
+    {
+      "id": "ex18",
+      "track_name": ".bones[x].position",
+      "expected": "x"
+    },
+    {
+      "id": "ex19",
+      "track_name": ".bones[].position",
+      "expected": null
+    },
+    {
+      "id": "ex20",
+      "track_name": "x.bones[].quaternion",
+      "expected": null
+    },
+    {
+      "id": "ex21",
+      "track_name": "a.bones[Ü].position",
+      "expected": "ü"
+    },
+    {
+      "id": "ex22",
+      "track_name": "a.bones[x y].position",
+      "expected": "x y"
+    },
+    {
+      "id": "ex23",
+      "track_name": "a.bones[x.y].position",
+      "expected": "x.y"
+    },
+    {
+      "id": "ex24",
+      "track_name": "Upper.Bones[x].position",
+      "expected": null
+    },
+    {
+      "id": "ex25",
+      "track_name": " bones[x].position",
+      "expected": " bones[x]"
+    },
+    {
+      "id": "ex26",
+      "track_name": "x.bones[abc].position ",
+      "expected": null
+    },
+    {
+      "id": "ex27",
+      "track_name": "x.bones[abc].scale",
+      "expected": "abc"
+    },
+    {
+      "id": "ex28",
+      "track_name": "Hip.bones[]",
+      "expected": null
+    },
+    {
+      "id": "ex29",
+      "track_name": "bones[x].position",
+      "expected": "bones[x]"
+    },
+    {
+      "id": "ex30",
+      "track_name": "x.bones[abc]",
+      "expected": null
+    },
+    {
+      "id": "ex31",
+      "track_name": "Root.node.bones[Joint].rotation",
+      "expected": null
+    }
+  ],
+  "validate_cases": [
+    {
+      "id": "match_basic",
+      "meshes": [
+        [
+          "Hips",
+          "Spine"
+        ]
+      ],
+      "clips": [
+        {
+          "name": "Walk",
+          "tracks": [
+            "Hips.position",
+            "Spine.quaternion"
+          ]
+        }
+      ],
+      "expected": {
+        "outcome": "match",
+        "message": null
+      }
+    },
+    {
+      "id": "match_case_insensitive",
+      "meshes": [
+        [
+          "HIPS",
+          "Spine"
+        ]
+      ],
+      "clips": [
+        {
+          "name": "Walk",
+          "tracks": [
+            "hips.position",
+            "spine.quaternion"
+          ]
+        }
+      ],
+      "expected": {
+        "outcome": "match",
+        "message": null
+      }
+    },
+    {
+      "id": "match_bones_form",
+      "meshes": [
+        [
+          "spine_01"
+        ]
+      ],
+      "clips": [
+        {
+          "name": "Walk",
+          "tracks": [
+            "pelvis.bones[spine_01].position"
+          ]
+        }
+      ],
+      "expected": {
+        "outcome": "match",
+        "message": null
+      }
+    },
+    {
+      "id": "missing",
+      "meshes": [
+        [
+          "Hips",
+          "Spine",
+          "LeftArm"
+        ]
+      ],
+      "clips": [
+        {
+          "name": "Walk",
+          "tracks": [
+            "Hips.position",
+            "Spine.quaternion"
+          ]
+        }
+      ],
+      "expected": {
+        "outcome": "mismatch",
+        "message": "Bone names don't match the Mesh2Motion rig:\nMissing from animation (in Mesh2Motion but not animation):\nleftarm"
+      }
+    },
+    {
+      "id": "extra",
+      "meshes": [
+        [
+          "Hips"
+        ]
+      ],
+      "clips": [
+        {
+          "name": "Walk",
+          "tracks": [
+            "Hips.position",
+            "ExtraBone.quaternion"
+          ]
+        }
+      ],
+      "expected": {
+        "outcome": "mismatch",
+        "message": "Bone names don't match the Mesh2Motion rig:\nExtra in animation (in animation but not in Mesh2Motion):\n\n  • extrabone (in: Walk)"
+      }
+    },
+    {
+      "id": "missing_and_extra",
+      "meshes": [
+        [
+          "Hips",
+          "Spine"
+        ]
+      ],
+      "clips": [
+        {
+          "name": "Walk",
+          "tracks": [
+            "Hips.position",
+            "Extra.quaternion"
+          ]
+        }
+      ],
+      "expected": {
+        "outcome": "mismatch",
+        "message": "Bone names don't match the Mesh2Motion rig:\nMissing from animation (in Mesh2Motion but not animation):\nspine\n\nExtra in animation (in animation but not in Mesh2Motion):\n\n  • extra (in: Walk)"
+      }
+    },
+    {
+      "id": "no_animations_unrecognized",
+      "meshes": [
+        [
+          "Hips"
+        ]
+      ],
+      "clips": [
+        {
+          "name": "Walk",
+          "tracks": [
+            "no-match"
+          ]
+        }
+      ],
+      "expected": {
+        "outcome": "no_animations",
+        "message": "We couldn't find any animation tracks in this file."
+      }
+    },
+    {
+      "id": "no_animations_empty_clips",
+      "meshes": [
+        [
+          "Hips"
+        ]
+      ],
+      "clips": [],
+      "expected": {
+        "outcome": "no_animations",
+        "message": "We couldn't find any animation tracks in this file."
+      }
+    },
+    {
+      "id": "no_animations_empty_tracks",
+      "meshes": [
+        [
+          "Hips"
+        ]
+      ],
+      "clips": [
+        {
+          "name": "Walk",
+          "tracks": []
+        }
+      ],
+      "expected": {
+        "outcome": "no_animations",
+        "message": "We couldn't find any animation tracks in this file."
+      }
+    },
+    {
+      "id": "clip_insertion_order",
+      "meshes": [
+        [
+          "Spine"
+        ]
+      ],
+      "clips": [
+        {
+          "name": "Walk",
+          "tracks": [
+            "Hips.position"
+          ]
+        },
+        {
+          "name": "Run",
+          "tracks": [
+            "Hips.quaternion"
+          ]
+        }
+      ],
+      "expected": {
+        "outcome": "mismatch",
+        "message": "Bone names don't match the Mesh2Motion rig:\nMissing from animation (in Mesh2Motion but not animation):\nspine\n\nExtra in animation (in animation but not in Mesh2Motion):\n\n  • hips (in: Walk, Run)"
+      }
+    },
+    {
+      "id": "clip_dedup_same_clip",
+      "meshes": [
+        [
+          "Spine"
+        ]
+      ],
+      "clips": [
+        {
+          "name": "Walk",
+          "tracks": [
+            "Hips.position",
+            "Hips.quaternion"
+          ]
+        }
+      ],
+      "expected": {
+        "outcome": "mismatch",
+        "message": "Bone names don't match the Mesh2Motion rig:\nMissing from animation (in Mesh2Motion but not animation):\nspine\n\nExtra in animation (in animation but not in Mesh2Motion):\n\n  • hips (in: Walk)"
+      }
+    },
+    {
+      "id": "clip_dedup_two_clips",
+      "meshes": [
+        [
+          "Spine"
+        ]
+      ],
+      "clips": [
+        {
+          "name": "Walk",
+          "tracks": [
+            "Hips.position"
+          ]
+        },
+        {
+          "name": "Walk",
+          "tracks": [
+            "Hips.quaternion"
+          ]
+        }
+      ],
+      "expected": {
+        "outcome": "mismatch",
+        "message": "Bone names don't match the Mesh2Motion rig:\nMissing from animation (in Mesh2Motion but not animation):\nspine\n\nExtra in animation (in animation but not in Mesh2Motion):\n\n  • hips (in: Walk)"
+      }
+    },
+    {
+      "id": "multiple_meshes",
+      "meshes": [
+        [
+          "Hips"
+        ],
+        [
+          "Spine",
+          "LeftArm"
+        ]
+      ],
+      "clips": [
+        {
+          "name": "Walk",
+          "tracks": [
+            "Hips.position",
+            "Spine.quaternion",
+            "LeftArm.scale"
+          ]
+        }
+      ],
+      "expected": {
+        "outcome": "match",
+        "message": null
+      }
+    },
+    {
+      "id": "no_skinned_meshes",
+      "meshes": [],
+      "clips": [
+        {
+          "name": "Walk",
+          "tracks": [
+            "Hips.position"
+          ]
+        }
+      ],
+      "expected": {
+        "outcome": "no_skinned_meshes",
+        "message": "No skinned meshes available to validate animations."
+      }
+    },
+    {
+      "id": "sorted_missing",
+      "meshes": [
+        [
+          "Zebra",
+          "Apple",
+          "Mango"
+        ]
+      ],
+      "clips": [
+        {
+          "name": "Walk",
+          "tracks": [
+            "Hips.position"
+          ]
+        }
+      ],
+      "expected": {
+        "outcome": "mismatch",
+        "message": "Bone names don't match the Mesh2Motion rig:\nMissing from animation (in Mesh2Motion but not animation):\napple, mango, zebra\n\nExtra in animation (in animation but not in Mesh2Motion):\n\n  • hips (in: Walk)"
+      }
+    },
+    {
+      "id": "mixed_case_sort",
+      "meshes": [
+        [
+          "banana",
+          "Apple",
+          "cherry"
+        ]
+      ],
+      "clips": [
+        {
+          "name": "Walk",
+          "tracks": [
+            "apple.position"
+          ]
+        }
+      ],
+      "expected": {
+        "outcome": "mismatch",
+        "message": "Bone names don't match the Mesh2Motion rig:\nMissing from animation (in Mesh2Motion but not animation):\nbanana, cherry"
+      }
+    }
+  ],
+  "format_cases": [
+    {
+      "id": "missing_only",
+      "missing": [
+        "a",
+        "b"
+      ],
+      "extra": [],
+      "bone_to_clips": [],
+      "expected": "Missing from animation (in Mesh2Motion but not animation):\na, b"
+    },
+    {
+      "id": "extra_only_unknown",
+      "missing": [],
+      "extra": [
+        "x"
+      ],
+      "bone_to_clips": [],
+      "expected": "Extra in animation (in animation but not in Mesh2Motion):\n\n  • x (in: unknown)"
+    },
+    {
+      "id": "extra_only_known",
+      "missing": [],
+      "extra": [
+        "x"
+      ],
+      "bone_to_clips": [
+        [
+          "x",
+          [
+            "Walk",
+            "Run"
+          ]
+        ]
+      ],
+      "expected": "Extra in animation (in animation but not in Mesh2Motion):\n\n  • x (in: Walk, Run)"
+    },
+    {
+      "id": "both",
+      "missing": [
+        "a"
+      ],
+      "extra": [
+        "x"
+      ],
+      "bone_to_clips": [
+        [
+          "x",
+          [
+            "Walk"
+          ]
+        ]
+      ],
+      "expected": "Missing from animation (in Mesh2Motion but not animation):\na\n\nExtra in animation (in animation but not in Mesh2Motion):\n\n  • x (in: Walk)"
+    },
+    {
+      "id": "extra_empty_clips",
+      "missing": [],
+      "extra": [
+        "x"
+      ],
+      "bone_to_clips": [
+        [
+          "x",
+          []
+        ]
+      ],
+      "expected": "Extra in animation (in animation but not in Mesh2Motion):\n\n  • x (in: )"
+    },
+    {
+      "id": "missing_empty_extra_sorted",
+      "missing": [],
+      "extra": [
+        "a",
+        "b"
+      ],
+      "bone_to_clips": [
+        [
+          "a",
+          []
+        ],
+        [
+          "b",
+          [
+            "C"
+          ]
+        ]
+      ],
+      "expected": "Extra in animation (in animation but not in Mesh2Motion):\n\n  • a (in: )\n  • b (in: C)"
+    },
+    {
+      "id": "both_multi",
+      "missing": [
+        "apple",
+        "mango"
+      ],
+      "extra": [
+        "hips",
+        "zebra"
+      ],
+      "bone_to_clips": [
+        [
+          "hips",
+          [
+            "Walk",
+            "Run"
+          ]
+        ],
+        [
+          "zebra",
+          [
+            "Idle"
+          ]
+        ]
+      ],
+      "expected": "Missing from animation (in Mesh2Motion but not animation):\napple, mango\n\nExtra in animation (in animation but not in Mesh2Motion):\n\n  • hips (in: Walk, Run)\n  • zebra (in: Idle)"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+[package]
+name = "mesh2motion-rust-fork-desktop-mcp"
+version = "0.2.0-dev.1"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[features]
+default = ["mcp-server"]
+mcp-server = ["dep:m2m-fbx-transfer", "dep:rmcp", "dep:hyper", "dep:hyper-util", "dep:http-body-util", "dep:tower-service", "dep:tokio-util", "tokio/signal", "dep:sha2", "desktop-http-probe"]
+ipc-host = []
+desktop-lifecycle = ["ipc-host", "dep:getrandom"]
+desktop-http-probe = ["desktop-lifecycle", "dep:reqwest"]
+
+[dependencies]
+m2m-document = { path = "../m2m-document" }
+m2m-fbx-transfer = { path = "../m2m-fbx-transfer", optional = true }
+rmcp = { version = "=3.11.0", default-features = false, features = ["server", "macros", "schemars", "transport-io", "transport-streamable-http-server"], optional = true }
+hyper = { version = "=1.10.1", features = ["server", "http1"], optional = true }
+hyper-util = { version = "=0.1.20", features = ["tokio"], optional = true }
+http-body-util = { version = "=0.1.3", optional = true }
+tower-service = { version = "=0.3.3", optional = true }
+tokio-util = { version = "0.7", features = ["rt"], optional = true }
+schemars = "=1.2.3"
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = { version = "=1.0.150", features = ["float_roundtrip"] }
+tokio = { version = "=1.52.3", features = ["io-util", "macros", "net", "rt-multi-thread", "sync", "time"] }
+sha2 = { version = "=0.11.1", optional = true }
+getrandom = { version = "0.3", optional = true }
+reqwest = { version = "=0.13.4", default-features = false, features = ["json"], optional = true }
+chrono = { version = "=0.4.44", default-features = false, features = ["std", "clock"] }
+
+[[bin]]
+name = "mesh2motion-rust-fork-desktop-mcp"
+path = "src/main.rs"
+required-features = ["mcp-server"]
+
+[lints.rust]
+unsafe_code = "forbid"

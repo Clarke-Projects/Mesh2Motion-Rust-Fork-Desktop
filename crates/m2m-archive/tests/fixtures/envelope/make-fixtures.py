@@ -1,0 +1,33 @@
+#!/usr/bin/env python3
+"""Tiny authored ZIP envelope controls; never extract to filesystem."""
+from pathlib import Path
+import json, struct, zipfile, warnings, zlib
+P=Path(__file__).parent
+def chunk(kind, payload): return struct.pack('>I',len(payload))+kind+payload+struct.pack('>I',zlib.crc32(kind+payload))
+PNG=b'\x89PNG\r\n\x1a\n'+chunk(b'IHDR',struct.pack('>IIBBBBB',1,1,8,6,0,0,0))+chunk(b'IDAT',zlib.compress(bytes([0,255,0,0,255])))+chunk(b'IEND',b'')
+POS=struct.pack('<9f',0,0,0,1,0,0,0,1,0); UV=struct.pack('<6f',0,0,1,0,0,1)
+def gltf(label,buffer='../assets/mesh.bin',image='../textures/paint%20map.png',second='../assets/uv.bin'):
+ return json.dumps({'asset':{'version':'2.0','generator':'Mesh2Motion independent ZIP fixture'},'scene':0,'scenes':[{'nodes':[0]}],'nodes':[{'name':label,'mesh':0}],'meshes':[{'primitives':[{'attributes':{'POSITION':0,'TEXCOORD_0':1},'material':0}]}],'buffers':[{'uri':buffer,'byteLength':36},{'uri':second,'byteLength':24}],'bufferViews':[{'buffer':0,'byteLength':36},{'buffer':1,'byteLength':24}],'accessors':[{'bufferView':0,'componentType':5126,'count':3,'type':'VEC3','min':[0,0,0],'max':[1,1,0]},{'bufferView':1,'componentType':5126,'count':3,'type':'VEC2'}],'materials':[{'pbrMetallicRoughness':{'baseColorTexture':{'index':0}}}],'textures':[{'source':0}],'images':[{'uri':image}]}).encode()
+def dae(label,image='../textures/paint%20map.png'):
+ return f'''<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1"><asset><unit name="meter" meter="1"/><up_axis>Y_UP</up_axis></asset><library_images><image id="paint"><init_from>{image}</init_from></image></library_images><library_effects><effect id="effect"><profile_COMMON><newparam sid="paint-surface"><surface type="2D"><init_from>paint</init_from></surface></newparam><newparam sid="paint-sampler"><sampler2D><source>paint-surface</source></sampler2D></newparam><technique sid="common"><lambert><diffuse><texture texture="paint-sampler" texcoord="UVSET0"/></diffuse></lambert></technique></profile_COMMON></effect></library_effects><library_materials><material id="mat"><instance_effect url="#effect"/></material></library_materials><library_geometries><geometry id="geo"><mesh><source id="positions"><float_array id="position-data" count="9">0 0 0 1 0 0 0 1 0</float_array><technique_common><accessor source="#position-data" count="3" stride="3"><param name="X" type="float"/><param name="Y" type="float"/><param name="Z" type="float"/></accessor></technique_common></source><source id="uv"><float_array id="uv-data" count="6">0 0 1 0 0 1</float_array><technique_common><accessor source="#uv-data" count="3" stride="2"><param name="S" type="float"/><param name="T" type="float"/></accessor></technique_common></source><vertices id="v"><input semantic="POSITION" source="#positions"/></vertices><triangles count="1" material="material"><input semantic="VERTEX" source="#v" offset="0"/><input semantic="TEXCOORD" source="#uv" offset="1" set="0"/><p>0 0 1 1 2 2</p></triangles></mesh></geometry></library_geometries><library_visual_scenes><visual_scene id="scene"><node id="node" name="{label}"><instance_geometry url="#geo"><bind_material><technique_common><instance_material symbol="material" target="#mat"><bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0"/></instance_material></technique_common></bind_material></instance_geometry></node></visual_scene></library_visual_scenes><scene><instance_visual_scene url="#scene"/></scene></COLLADA>'''.encode()
+def make(name,entries):
+ with zipfile.ZipFile(P/(name+'.zip'),'w',compression=zipfile.ZIP_DEFLATED) as z:
+  for n,b in entries:
+   info=zipfile.ZipInfo(n,date_time=(2020,1,1,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED;info.create_system=3;info.external_attr=0o100644<<16
+   if n=='link.png':info.external_attr=0o120777<<16
+   with warnings.catch_warnings():warnings.simplefilter('ignore');z.writestr(info,b)
+assets=[('assets/mesh.bin',POS),('assets/uv.bin',UV),('textures/paint map.png',PNG)]
+make('nested-gltf',[('models/rig.gltf',gltf('Rig')),*assets]);make('nested-dae',[('models/rig.dae',dae('Rig')),*assets[2:]])
+make('ambiguous-model',[('models/first.gltf',gltf('First')),('models/second.gltf',gltf('Second')),*assets]);make('format-priority',[('models/rig.dae',dae('DAE')),('models/rig.gltf',gltf('GLTF')),*assets]);make('ambiguous-dae',[('models/first.dae',dae('First')),('models/second.dae',dae('Second')),*assets[2:]])
+make('basename-collision',[('models/rig.gltf',gltf('Rig')),*assets,('other/mesh.bin',b'wrong'),('other/paint map.png',b'wrong')]);make('case-collision',[('models/rig.gltf',gltf('Rig')),*assets,('textures/PAINT MAP.PNG',b'wrong')]);make('duplicate-entry',[('models/rig.gltf',gltf('First')),('models/rig.gltf',gltf('Second')),*assets]);make('traversal-entry',[('models/rig.gltf',gltf('Rig')),*assets,('a/../../assets/mesh.bin',b'wrong')]);make('absolute-entry',[('models/rig.gltf',gltf('Rig')),*assets,('/abs.png',b'wrong')]);make('symlink-entry',[('models/rig.gltf',gltf('Rig')),*assets,('link.png',b'not-read')]);make('remote-reference',[('models/rig.gltf',gltf('Remote',image='https://invalid.example/remote.png')),*assets]);make('escape-reference',[('models/rig.gltf',gltf('Escape',image='../../outside.png')),*assets]);make('missing-reference',[('models/rig.gltf',gltf('Missing',image='../textures/missing.png')),*assets]);make('encoded-entry-collision',[('models/rig.gltf',gltf('Rig')),*assets,('textures/paint%20map.png',b'wrong')]);make('zero-byte-entry',[('models/rig.gltf',gltf('Rig')),*assets,('unused.png',b'')]);make('folder-model',[('empty.gltf/',b''),('models/rig.gltf',gltf('Rig')),*assets])
+
+make('remote-dae-reference',[('models/rig.dae',dae('Remote','https://invalid.example/remote.png')),*assets[2:]])
+make('missing-dae-reference',[('models/rig.dae',dae('Missing','../textures/missing.png')),*assets[2:]])
+# Harmless literal markup, deliberately missing; for real native UI error acceptance.
+make('literal-markup-missing',[('models/rig.gltf',gltf('Literal ZIP',image='../textures/<b>ZIP_LITERAL_MARKER.png')),*assets])
+g=json.loads(gltf('Embedded'))
+g['buffers'].append({'uri':'texture.bin','byteLength':len(PNG)});g['bufferViews'].append({'buffer':2,'byteLength':len(PNG)});g['images'][0]={'bufferView':2,'mimeType':'image/png'}
+make('embedded-gltf',[('models/rig.gltf',json.dumps(g).encode()),*assets,('texture.bin',PNG)])
+make('legacy-unique-fallback',[('models/rig.gltf',gltf('Legacy',buffer='mesh.bin',second='uv.bin',image='paint%20map.png')),*assets])
+make('ambiguous-fallback',[('models/rig.gltf',gltf('Ambiguous',buffer='mesh.bin',second='uv.bin',image='paint%20map.png')),*assets,('other/mesh.bin',b'wrong')])

@@ -1,0 +1,30 @@
+/** A bounded recent-ID window plus non-resetting sequence watermarks.
+ * Releasing draft ownership must not make an accepted operation replayable.
+ * The cap limits distinct sessions, never the number of calls in one session.
+ */
+export class ReplayLedger {
+  private readonly recent = new Set<string>()
+  private readonly sequences = new Map<string, number>()
+
+  constructor (private readonly max_ids = 4096, private readonly max_sessions = 4096) {}
+
+  check (id: string, session: string, sequence: number): 'duplicate' | 'stale' | 'capacity' | null {
+    if (this.recent.has(id)) return 'duplicate'
+    if (sequence <= (this.sequences.get(session) ?? 0)) return 'stale'
+    if (!this.sequences.has(session) && this.sequences.size >= this.max_sessions) return 'capacity'
+    return null
+  }
+
+  record (id: string, session: string, sequence: number): void {
+    if (this.recent.size === this.max_ids) {
+      const oldest = this.recent.values().next()
+      if (!oldest.done) this.recent.delete(oldest.value)
+    }
+    this.recent.add(id)
+    this.sequences.set(session, sequence)
+  }
+
+  next_sequence (session: string): number { return (this.sequences.get(session) ?? 0) + 1 }
+
+  clear (): void { this.recent.clear(); this.sequences.clear() }
+}

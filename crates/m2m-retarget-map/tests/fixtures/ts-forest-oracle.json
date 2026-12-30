@@ -1,0 +1,574 @@
+{
+  "rigs": {
+    "bodyAccessory": {
+      "graph": [
+        {
+          "id": 1,
+          "name": "root",
+          "parent": null
+        },
+        {
+          "id": 2,
+          "name": "pelvis",
+          "parent": 1
+        },
+        {
+          "id": 3,
+          "name": "spine_01",
+          "parent": 2
+        },
+        {
+          "id": 4,
+          "name": "head",
+          "parent": 3
+        },
+        {
+          "id": 20,
+          "name": "accessory_root",
+          "parent": null
+        },
+        {
+          "id": 21,
+          "name": "tail_01",
+          "parent": 20
+        },
+        {
+          "id": 22,
+          "name": "tail_02",
+          "parent": 21
+        }
+      ],
+      "bones": [
+        {
+          "id": 1,
+          "name": "root",
+          "side": "center",
+          "slot": "unknown",
+          "ordinal": 0,
+          "normalized": "root",
+          "depth": 0,
+          "is_leaf_name": false,
+          "category": "unknown",
+          "children": [
+            2
+          ]
+        },
+        {
+          "id": 2,
+          "name": "pelvis",
+          "side": "center",
+          "slot": "pelvis",
+          "ordinal": 1,
+          "normalized": "pelvis",
+          "depth": 1,
+          "is_leaf_name": false,
+          "category": "torso",
+          "children": [
+            3
+          ]
+        },
+        {
+          "id": 3,
+          "name": "spine_01",
+          "side": "center",
+          "slot": "spine",
+          "ordinal": 1,
+          "normalized": "spine1",
+          "depth": 2,
+          "is_leaf_name": false,
+          "category": "torso",
+          "children": [
+            4
+          ]
+        },
+        {
+          "id": 4,
+          "name": "head",
+          "side": "center",
+          "slot": "head",
+          "ordinal": 1,
+          "normalized": "head",
+          "depth": 3,
+          "is_leaf_name": false,
+          "category": "torso",
+          "children": []
+        },
+        {
+          "id": 20,
+          "name": "accessory_root",
+          "side": "center",
+          "slot": "unknown",
+          "ordinal": 0,
+          "normalized": "accessoryroot",
+          "depth": 0,
+          "is_leaf_name": false,
+          "category": "unknown",
+          "children": [
+            21
+          ]
+        },
+        {
+          "id": 21,
+          "name": "tail_01",
+          "side": "center",
+          "slot": "tail",
+          "ordinal": 1,
+          "normalized": "tail1",
+          "depth": 1,
+          "is_leaf_name": false,
+          "category": "tail",
+          "children": [
+            22
+          ]
+        },
+        {
+          "id": 22,
+          "name": "tail_02",
+          "side": "center",
+          "slot": "tail",
+          "ordinal": 2,
+          "normalized": "tail2",
+          "depth": 2,
+          "is_leaf_name": false,
+          "category": "tail",
+          "children": []
+        }
+      ]
+    },
+    "bodyAccessoryOther": {
+      "graph": [
+        {
+          "id": 1,
+          "name": "root",
+          "parent": null
+        },
+        {
+          "id": 2,
+          "name": "hips",
+          "parent": 1
+        },
+        {
+          "id": 3,
+          "name": "spine_01",
+          "parent": 2
+        },
+        {
+          "id": 4,
+          "name": "head",
+          "parent": 3
+        },
+        {
+          "id": 20,
+          "name": "accessory_root",
+          "parent": null
+        },
+        {
+          "id": 21,
+          "name": "tail_01",
+          "parent": 20
+        },
+        {
+          "id": 22,
+          "name": "tail_02",
+          "parent": 21
+        }
+      ],
+      "bones": [
+        {
+          "id": 1,
+          "name": "root",
+          "side": "center",
+          "slot": "unknown",
+          "ordinal": 0,
+          "normalized": "root",
+          "depth": 0,
+          "is_leaf_name": false,
+          "category": "unknown",
+          "children": [
+            2
+          ]
+        },
+        {
+          "id": 2,
+          "name": "hips",
+          "side": "center",
+          "slot": "pelvis",
+          "ordinal": 1,
+          "normalized": "hips",
+          "depth": 1,
+          "is_leaf_name": false,
+          "category": "torso",
+          "children": [
+            3
+          ]
+        },
+        {
+          "id": 3,
+          "name": "spine_01",
+          "side": "center",
+          "slot": "spine",
+          "ordinal": 1,
+          "normalized": "spine1",
+          "depth": 2,
+          "is_leaf_name": false,
+          "category": "torso",
+          "children": [
+            4
+          ]
+        },
+        {
+          "id": 4,
+          "name": "head",
+          "side": "center",
+          "slot": "head",
+          "ordinal": 1,
+          "normalized": "head",
+          "depth": 3,
+          "is_leaf_name": false,
+          "category": "torso",
+          "children": []
+        },
+        {
+          "id": 20,
+          "name": "accessory_root",
+          "side": "center",
+          "slot": "unknown",
+          "ordinal": 0,
+          "normalized": "accessoryroot",
+          "depth": 0,
+          "is_leaf_name": false,
+          "category": "unknown",
+          "children": [
+            21
+          ]
+        },
+        {
+          "id": 21,
+          "name": "tail_01",
+          "side": "center",
+          "slot": "tail",
+          "ordinal": 1,
+          "normalized": "tail1",
+          "depth": 1,
+          "is_leaf_name": false,
+          "category": "tail",
+          "children": [
+            22
+          ]
+        },
+        {
+          "id": 22,
+          "name": "tail_02",
+          "side": "center",
+          "slot": "tail",
+          "ordinal": 2,
+          "normalized": "tail2",
+          "depth": 2,
+          "is_leaf_name": false,
+          "category": "tail",
+          "children": []
+        }
+      ]
+    },
+    "limbs": {
+      "graph": [
+        {
+          "id": 1,
+          "name": "thigh_l",
+          "parent": null
+        },
+        {
+          "id": 2,
+          "name": "calf_l",
+          "parent": 1
+        },
+        {
+          "id": 3,
+          "name": "foot_l",
+          "parent": 2
+        },
+        {
+          "id": 20,
+          "name": "thigh_r",
+          "parent": null
+        },
+        {
+          "id": 21,
+          "name": "calf_r",
+          "parent": 20
+        },
+        {
+          "id": 22,
+          "name": "foot_r",
+          "parent": 21
+        }
+      ],
+      "bones": [
+        {
+          "id": 1,
+          "name": "thigh_l",
+          "side": "left",
+          "slot": "thigh",
+          "ordinal": 1,
+          "normalized": "thighl",
+          "depth": 0,
+          "is_leaf_name": false,
+          "category": "legs",
+          "children": [
+            2
+          ]
+        },
+        {
+          "id": 2,
+          "name": "calf_l",
+          "side": "left",
+          "slot": "calf",
+          "ordinal": 1,
+          "normalized": "calfl",
+          "depth": 1,
+          "is_leaf_name": false,
+          "category": "legs",
+          "children": [
+            3
+          ]
+        },
+        {
+          "id": 3,
+          "name": "foot_l",
+          "side": "left",
+          "slot": "foot",
+          "ordinal": 1,
+          "normalized": "footl",
+          "depth": 2,
+          "is_leaf_name": false,
+          "category": "legs",
+          "children": []
+        },
+        {
+          "id": 20,
+          "name": "thigh_r",
+          "side": "right",
+          "slot": "thigh",
+          "ordinal": 1,
+          "normalized": "thighr",
+          "depth": 0,
+          "is_leaf_name": false,
+          "category": "legs",
+          "children": [
+            21
+          ]
+        },
+        {
+          "id": 21,
+          "name": "calf_r",
+          "side": "right",
+          "slot": "calf",
+          "ordinal": 1,
+          "normalized": "calfr",
+          "depth": 1,
+          "is_leaf_name": false,
+          "category": "legs",
+          "children": [
+            22
+          ]
+        },
+        {
+          "id": 22,
+          "name": "foot_r",
+          "side": "right",
+          "slot": "foot",
+          "ordinal": 1,
+          "normalized": "footr",
+          "depth": 2,
+          "is_leaf_name": false,
+          "category": "legs",
+          "children": []
+        }
+      ]
+    },
+    "limbsOther": {
+      "graph": [
+        {
+          "id": 1,
+          "name": "upperleg_l",
+          "parent": null
+        },
+        {
+          "id": 2,
+          "name": "lowerleg_l",
+          "parent": 1
+        },
+        {
+          "id": 3,
+          "name": "foot_l",
+          "parent": 2
+        },
+        {
+          "id": 20,
+          "name": "upperleg_r",
+          "parent": null
+        },
+        {
+          "id": 21,
+          "name": "lowerleg_r",
+          "parent": 20
+        },
+        {
+          "id": 22,
+          "name": "foot_r",
+          "parent": 21
+        }
+      ],
+      "bones": [
+        {
+          "id": 1,
+          "name": "upperleg_l",
+          "side": "left",
+          "slot": "thigh",
+          "ordinal": 1,
+          "normalized": "upperlegl",
+          "depth": 0,
+          "is_leaf_name": false,
+          "category": "legs",
+          "children": [
+            2
+          ]
+        },
+        {
+          "id": 2,
+          "name": "lowerleg_l",
+          "side": "left",
+          "slot": "calf",
+          "ordinal": 1,
+          "normalized": "lowerlegl",
+          "depth": 1,
+          "is_leaf_name": false,
+          "category": "legs",
+          "children": [
+            3
+          ]
+        },
+        {
+          "id": 3,
+          "name": "foot_l",
+          "side": "left",
+          "slot": "foot",
+          "ordinal": 1,
+          "normalized": "footl",
+          "depth": 2,
+          "is_leaf_name": false,
+          "category": "legs",
+          "children": []
+        },
+        {
+          "id": 20,
+          "name": "upperleg_r",
+          "side": "right",
+          "slot": "thigh",
+          "ordinal": 1,
+          "normalized": "upperlegr",
+          "depth": 0,
+          "is_leaf_name": false,
+          "category": "legs",
+          "children": [
+            21
+          ]
+        },
+        {
+          "id": 21,
+          "name": "lowerleg_r",
+          "side": "right",
+          "slot": "calf",
+          "ordinal": 1,
+          "normalized": "lowerlegr",
+          "depth": 1,
+          "is_leaf_name": false,
+          "category": "legs",
+          "children": [
+            22
+          ]
+        },
+        {
+          "id": 22,
+          "name": "foot_r",
+          "side": "right",
+          "slot": "foot",
+          "ordinal": 1,
+          "normalized": "footr",
+          "depth": 2,
+          "is_leaf_name": false,
+          "category": "legs",
+          "children": []
+        }
+      ]
+    }
+  },
+  "mappings": [
+    {
+      "source": "bodyAccessory",
+      "target": "bodyAccessoryOther",
+      "type": "custom",
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "source": "limbs",
+      "target": "limbsOther",
+      "type": "custom",
+      "pairs": [
+        [
+          3,
+          3
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          21
+        ]
+      ]
+    }
+  ]
+}

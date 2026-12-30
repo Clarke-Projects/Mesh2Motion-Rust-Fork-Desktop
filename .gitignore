@@ -1,0 +1,31 @@
+# Build outputs
+dist/
+target/
+crates/target/
+*.exe
+*.msi
+*.dmg
+*.AppImage
+
+# Dependencies
+node_modules/
+pnpm-lock.yaml
+package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Historical QA executables (local, archived with committed checksums)
+/coordination/reports/M2M-MCP/all-rigs/archived-bin-matrix-*.tar.zst*
+/coordination/reports/M2M-MCP/all-rigs/bin/
+/coordination/reports/M2M-MCP/all-rigs/bin68/
+/coordination/reports/M2M-MCP/all-rigs/bin69/
+/coordination/reports/M2M-MCP/all-rigs/bin69b/
+
+# Local tooling caches and KDE directory metadata (not project source)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.directory

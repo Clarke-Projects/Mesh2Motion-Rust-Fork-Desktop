@@ -1,0 +1,46 @@
+{
+  "rig_sha256": "53d1cef900c9e6d7dc8b17bade5b89096923c5ad3e9cbea6718919c09551395a",
+  "fingerprint": "e02f544092433209e1360d242ed35e969bb50688d12cdc7136c5a51b61e4280a",
+  "documents": [
+    {
+      "name": "current",
+      "revision": 19,
+      "channels": 16,
+      "keyframes": 272,
+      "rest_transforms": 66,
+      "document_sha256": "c9a80f27b2296f19b7a870e949c74ed46dec9ccf39010cc9f04ff8121feec7b5",
+      "wire_sha256": "1d4d7cd9ccbb374bb6596e96af15555bddf3eec908edc6ed3b6ae8e6ee3548a4",
+      "wire_bytes": 58650
+    },
+    {
+      "name": "legacy",
+      "revision": 1,
+      "channels": 11,
+      "keyframes": 187,
+      "rest_transforms": 0,
+      "document_sha256": "0b0a109a58cc4607bf23ce7fc69df048357c2ec6eab5fc64b152f726d2c71099",
+      "wire_sha256": "02216b9fd131478fee942b1bdbcbbc1739f7126a16eea8761b2172fb7f1af9d3",
+      "wire_bytes": 31596
+    },
+    {
+      "name": "legacy-compatible",
+      "revision": 13,
+      "channels": 13,
+      "keyframes": 221,
+      "rest_transforms": 66,
+      "document_sha256": "7e6dd82b9830150d011d7dcc7c6265d4952cb88277d176bf9e130cbff6ff8d99",
+      "wire_sha256": "27d7ea90a7206e0a9811bd040d5142b8a6532a0410ac39a49ca9fc403fde8858",
+      "wire_bytes": 52209
+    }
+  ],
+  "numeric": {
+    "id": "numeric-unicode-property-order",
+    "sha256": "77f2ee17343aaf8b502f1a359018ba2542209dc19174a5edd568062693dfe837",
+    "bytes": 611
+  },
+  "wire_oracle_sha256": "205783a8bf2fc6f8bdaae64a086ba5d8ffcd49c7cb80203b0fb3cbb6bd6fdb53",
+  "wasm_source_sha256": "20268129a3a16fe22ab153018d26e815cae6de9f659c3cae60216b3135a3677f",
+  "public_scrubbed_wasm_source_sha256": "bb71291ea60bedf99478198bb439fb0a512bb6090ac0ed0637c6d86a8296753f",
+  "public_scrubbed_wasm_binary_sha256": "4e905aac0e6676ed3990c632994bbb51e61db3cd648232b2833dbe8baa04965c",
+  "public_scrubbed_wire_digest_regression": "All three original fixture cases confirmed by actual existing frontend test after data-only source-location scrub."
+}

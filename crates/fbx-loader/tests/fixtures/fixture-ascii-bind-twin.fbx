@@ -1,0 +1,346 @@
+; FBX 7.4.0 project file
+; M2M-035-R1 ASCII twin transliterated from the binary fixture via
+; the pinned bounded syntax layer. QA fixture tooling, not production code.
+; Documented deviation: Raw blob properties (FileId GUID) have no ASCII
+; representation and are omitted; scene/associate/layer data is untouched.
+FBXHeaderExtension:  {
+    FBXHeaderVersion: 1003
+    FBXVersion: 7400
+    EncryptionType: 0
+    CreationTimeStamp:  {
+        Version: 1000
+        Year: 2026
+        Month: 12
+        Day: 25
+        Hour: 21
+        Minute: 22
+        Second: 29
+        Millisecond: 332
+    }
+    Creator: "Blender (stable FBX IO) - 5.3.1 - 5.15.0"
+    SceneInfo: "SceneInfo::GlobalInfo", "UserData" {
+        Type: "UserData"
+        Version: 100
+        MetaData:  {
+            Version: 100
+            Title: ""
+            Subject: ""
+            Author: ""
+            Keywords: ""
+            Revision: ""
+            Comment: ""
+        }
+        Properties70:  {
+            P: "DocumentUrl", "KString", "Url", "", "/foobar.fbx"
+            P: "SrcDocumentUrl", "KString", "Url", "", "/foobar.fbx"
+            P: "Original", "Compound", "", ""
+            P: "Original|ApplicationVendor", "KString", "", "", "Blender Foundation"
+            P: "Original|ApplicationName", "KString", "", "", "Blender (stable FBX IO)"
+            P: "Original|ApplicationVersion", "KString", "", "", "5.3.1"
+            P: "Original|DateTime_GMT", "DateTime", "", "", "01/01/1970 00:00:00.000"
+            P: "Original|FileName", "KString", "", "", "/foobar.fbx"
+            P: "LastSaved", "Compound", "", ""
+            P: "LastSaved|ApplicationVendor", "KString", "", "", "Blender Foundation"
+            P: "LastSaved|ApplicationName", "KString", "", "", "Blender (stable FBX IO)"
+            P: "LastSaved|ApplicationVersion", "KString", "", "", "5.3.1"
+            P: "LastSaved|DateTime_GMT", "DateTime", "", "", "01/01/1970 00:00:00.000"
+            P: "Original|ApplicationNativeFile", "KString", "", "", ""
+        }
+    }
+}
+FileId:
+CreationTime: "1970-01-01 10:00:00:000"
+Creator: "Blender (stable FBX IO) - 5.3.1 - 5.15.0"
+GlobalSettings:  {
+    Version: 1000
+    Properties70:  {
+        P: "UpAxis", "int", "Integer", "", 1
+        P: "UpAxisSign", "int", "Integer", "", 1
+        P: "FrontAxis", "int", "Integer", "", 2
+        P: "FrontAxisSign", "int", "Integer", "", 1
+        P: "CoordAxis", "int", "Integer", "", 0
+        P: "CoordAxisSign", "int", "Integer", "", 1
+        P: "OriginalUpAxis", "int", "Integer", "", -1
+        P: "OriginalUpAxisSign", "int", "Integer", "", 1
+        P: "UnitScaleFactor", "double", "Number", "", 100.0
+        P: "OriginalUnitScaleFactor", "double", "Number", "", 100.0
+        P: "AmbientColor", "ColorRGB", "Color", "", 0.0, 0.0, 0.0
+        P: "DefaultCamera", "KString", "", "", "Producer Perspective"
+        P: "TimeMode", "enum", "", "", 6
+        P: "TimeSpanStart", "KTime", "Time", "", 0
+        P: "TimeSpanStop", "KTime", "Time", "", 46186158000
+        P: "CustomFrameRate", "double", "Number", "", 30.0
+    }
+}
+Documents:  {
+    Count: 1
+    Document: 611667428, "Scene", "Scene" {
+        Properties70:  {
+            P: "SourceObject", "object", "", ""
+            P: "ActiveAnimStackName", "KString", "", "", ""
+        }
+        RootNode: 0
+    }
+}
+References:
+Definitions:  {
+    Version: 100
+    Count: 13
+    ObjectType: "GlobalSettings" {
+        Count: 1
+    }
+    ObjectType: "NodeAttribute" {
+        Count: 3
+    }
+    ObjectType: "Geometry" {
+        Count: 1
+        PropertyTemplate: "FbxMesh" {
+            Properties70:  {
+                P: "Color", "ColorRGB", "Color", "", 0.8, 0.8, 0.8
+                P: "BBoxMin", "Vector3D", "Vector", "", 0.0, 0.0, 0.0
+                P: "BBoxMax", "Vector3D", "Vector", "", 0.0, 0.0, 0.0
+                P: "Primary Visibility", "bool", "", "", 1
+                P: "Casts Shadows", "bool", "", "", 1
+                P: "Receive Shadows", "bool", "", "", 1
+            }
+        }
+    }
+    ObjectType: "Model" {
+        Count: 4
+        PropertyTemplate: "FbxNode" {
+            Properties70:  {
+                P: "QuaternionInterpolate", "enum", "", "", 0
+                P: "RotationOffset", "Vector3D", "Vector", "", 0.0, 0.0, 0.0
+                P: "RotationPivot", "Vector3D", "Vector", "", 0.0, 0.0, 0.0
+                P: "ScalingOffset", "Vector3D", "Vector", "", 0.0, 0.0, 0.0
+                P: "ScalingPivot", "Vector3D", "Vector", "", 0.0, 0.0, 0.0
+                P: "TranslationActive", "bool", "", "", 0
+                P: "TranslationMin", "Vector3D", "Vector", "", 0.0, 0.0, 0.0
+                P: "TranslationMax", "Vector3D", "Vector", "", 0.0, 0.0, 0.0
+                P: "TranslationMinX", "bool", "", "", 0
+                P: "TranslationMinY", "bool", "", "", 0
+                P: "TranslationMinZ", "bool", "", "", 0
+                P: "TranslationMaxX", "bool", "", "", 0
+                P: "TranslationMaxY", "bool", "", "", 0
+                P: "TranslationMaxZ", "bool", "", "", 0
+                P: "RotationOrder", "enum", "", "", 0
+                P: "RotationSpaceForLimitOnly", "bool", "", "", 0
+                P: "RotationStiffnessX", "double", "Number", "", 0.0
+                P: "RotationStiffnessY", "double", "Number", "", 0.0
+                P: "RotationStiffnessZ", "double", "Number", "", 0.0
+                P: "AxisLen", "double", "Number", "", 10.0
+                P: "PreRotation", "Vector3D", "Vector", "", 0.0, 0.0, 0.0
+                P: "PostRotation", "Vector3D", "Vector", "", 0.0, 0.0, 0.0
+                P: "RotationActive", "bool", "", "", 0
+                P: "RotationMin", "Vector3D", "Vector", "", 0.0, 0.0, 0.0
+                P: "RotationMax", "Vector3D", "Vector", "", 0.0, 0.0, 0.0
+                P: "RotationMinX", "bool", "", "", 0
+                P: "RotationMinY", "bool", "", "", 0
+                P: "RotationMinZ", "bool", "", "", 0
+                P: "RotationMaxX", "bool", "", "", 0
+                P: "RotationMaxY", "bool", "", "", 0
+                P: "RotationMaxZ", "bool", "", "", 0
+                P: "InheritType", "enum", "", "", 0
+                P: "ScalingActive", "bool", "", "", 0
+                P: "ScalingMin", "Vector3D", "Vector", "", 0.0, 0.0, 0.0
+                P: "ScalingMax", "Vector3D", "Vector", "", 1.0, 1.0, 1.0
+                P: "ScalingMinX", "bool", "", "", 0
+                P: "ScalingMinY", "bool", "", "", 0
+                P: "ScalingMinZ", "bool", "", "", 0
+                P: "ScalingMaxX", "bool", "", "", 0
+                P: "ScalingMaxY", "bool", "", "", 0
+                P: "ScalingMaxZ", "bool", "", "", 0
+                P: "GeometricTranslation", "Vector3D", "Vector", "", 0.0, 0.0, 0.0
+                P: "GeometricRotation", "Vector3D", "Vector", "", 0.0, 0.0, 0.0
+                P: "GeometricScaling", "Vector3D", "Vector", "", 1.0, 1.0, 1.0
+                P: "MinDampRangeX", "double", "Number", "", 0.0
+                P: "MinDampRangeY", "double", "Number", "", 0.0
+                P: "MinDampRangeZ", "double", "Number", "", 0.0
+                P: "MaxDampRangeX", "double", "Number", "", 0.0
+                P: "MaxDampRangeY", "double", "Number", "", 0.0
+                P: "MaxDampRangeZ", "double", "Number", "", 0.0
+                P: "MinDampStrengthX", "double", "Number", "", 0.0
+                P: "MinDampStrengthY", "double", "Number", "", 0.0
+                P: "MinDampStrengthZ", "double", "Number", "", 0.0
+                P: "MaxDampStrengthX", "double", "Number", "", 0.0
+                P: "MaxDampStrengthY", "double", "Number", "", 0.0
+                P: "MaxDampStrengthZ", "double", "Number", "", 0.0
+                P: "PreferedAngleX", "double", "Number", "", 0.0
+                P: "PreferedAngleY", "double", "Number", "", 0.0
+                P: "PreferedAngleZ", "double", "Number", "", 0.0
+                P: "LookAtProperty", "object", "", ""
+                P: "UpVectorProperty", "object", "", ""
+                P: "Show", "bool", "", "", 1
+                P: "NegativePercentShapeSupport", "bool", "", "", 1
+                P: "DefaultAttributeIndex", "int", "Integer", "", -1
+                P: "Freeze", "bool", "", "", 0
+                P: "LODBox", "bool", "", "", 0
+                P: "Lcl Translation", "Lcl Translation", "", "A", 0.0, 0.0, 0.0
+                P: "Lcl Rotation", "Lcl Rotation", "", "A", 0.0, 0.0, 0.0
+                P: "Lcl Scaling", "Lcl Scaling", "", "A", 1.0, 1.0, 1.0
+                P: "Visibility", "Visibility", "", "A", 1.0
+                P: "Visibility Inheritance", "Visibility Inheritance", "", "", 1
+            }
+        }
+    }
+    ObjectType: "Pose" {
+        Count: 1
+    }
+    ObjectType: "Deformer" {
+        Count: 3
+    }
+}
+Objects:  {
+    NodeAttribute: 875662859, "NodeAttribute::TwoBoneRig", "Null" {
+        TypeFlags: "Null"
+        Properties70:  {
+            P: "Color", "ColorRGB", "Color", "", 0.8, 0.8, 0.8
+            P: "Size", "double", "Number", "", 100.0
+            P: "Look", "enum", "", "", 1
+        }
+    }
+    Geometry: 374986469, "Geometry::ThreePointMesh", "Mesh" {
+        Properties70:
+        GeometryVersion: 124
+        Vertices: *9 { a: 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 1.0, 1.0, 0.0 }
+        PolygonVertexIndex: *3 { a: 0, 1, -3 }
+        Edges: *3 { a: 0, 1, 2 }
+        LayerElementNormal: 0 {
+            Version: 101
+            Name: ""
+            MappingInformationType: "ByPolygonVertex"
+            ReferenceInformationType: "IndexToDirect"
+            Normals: *3 { a: 0.0, 0.0, -1.0 }
+            NormalsIndex: *3 { a: 0, 0, 0 }
+        }
+        Layer: 0 {
+            Version: 100
+            LayerElement:  {
+                Type: "LayerElementNormal"
+                TypedIndex: 0
+            }
+        }
+    }
+    Model: 140909645, "Model::ThreePointMesh", "Mesh" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A", 3.0, 1.0, -3.0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A", -90.00000933466734, 0.0, 0.0
+            P: "DefaultAttributeIndex", "int", "Integer", "", 0
+            P: "InheritType", "enum", "", "", 1
+        }
+        MultiLayer: 0
+        MultiTake: 0
+        Shading: 1
+        Culling: "CullingOff"
+    }
+    Model: 437821014, "Model::TwoBoneRig", "Null" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A", 3.0, 1.0, -2.0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A", -90.00000933466734, 0.0, 0.0
+            P: "DefaultAttributeIndex", "int", "Integer", "", 0
+            P: "InheritType", "enum", "", "", 1
+        }
+        MultiLayer: 0
+        MultiTake: 0
+        Shading: 1
+        Culling: "CullingOff"
+    }
+    Model: 454296414, "Model::Root", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "DefaultAttributeIndex", "int", "Integer", "", 0
+            P: "InheritType", "enum", "", "", 1
+        }
+        MultiLayer: 0
+        MultiTake: 0
+        Shading: 1
+        Culling: "CullingOff"
+    }
+    Model: 211297845, "Model::Child", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A", 0.0, 1.0, 0.0
+            P: "DefaultAttributeIndex", "int", "Integer", "", 0
+            P: "InheritType", "enum", "", "", 1
+        }
+        MultiLayer: 0
+        MultiTake: 0
+        Shading: 1
+        Culling: "CullingOff"
+    }
+    NodeAttribute: 289218550, "NodeAttribute::Root", "LimbNode" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "", 3.300000049173832
+        }
+    }
+    NodeAttribute: 299365884, "NodeAttribute::Child", "LimbNode" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "", 3.300000049173832
+        }
+    }
+    Pose: 293880043, "Pose::ThreePointMesh", "BindPose" {
+        Type: "BindPose"
+        Version: 100
+        NbPoseNodes: 4
+        PoseNode:  {
+            Node: 140909645
+            Matrix: *16 { a: 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0.0, 0.0, 1.0, 0.0, 0.0, 3.0, 1.0, -3.0, 1.0 }
+        }
+        PoseNode:  {
+            Node: 437821014
+            Matrix: *16 { a: 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0.0, 0.0, 1.0, 0.0, 0.0, 3.0, 1.0, -2.0, 1.0 }
+        }
+        PoseNode:  {
+            Node: 454296414
+            Matrix: *16 { a: 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0.0, 0.0, 1.0, 0.0, 0.0, 3.0, 1.0, -2.0, 1.0 }
+        }
+        PoseNode:  {
+            Node: 211297845
+            Matrix: *16 { a: 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0.0, 0.0, 1.0, 0.0, 0.0, 3.0, 1.0, -3.0, 1.0 }
+        }
+    }
+    Deformer: 219070635, "Deformer::TwoBoneRig", "Skin" {
+        Version: 101
+        Link_DeformAcuracy: 50.0
+    }
+    Deformer: 979982577, "SubDeformer::Root", "Cluster" {
+        Version: 100
+        UserData: "", ""
+        Indexes: *2 { a: 0, 2 }
+        Weights: *2 { a: 1.0, 0.5 }
+        Transform: *16 { a: 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 1.0, 0.0, 1.0 }
+        TransformLink: *16 { a: 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0.0, 0.0, 1.0, 0.0, 0.0, 3.0, 1.0, -2.0, 1.0 }
+        TransformAssociateModel: *16 { a: 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0.0, 0.0, 1.0, 0.0, 0.0, 3.0, 1.0, -2.0, 1.0 }
+    }
+    Deformer: 434915850, "SubDeformer::Child", "Cluster" {
+        Version: 100
+        UserData: "", ""
+        Indexes: *2 { a: 1, 2 }
+        Weights: *2 { a: 1.0, 0.5 }
+        Transform: *16 { a: 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 }
+        TransformLink: *16 { a: 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0.0, 0.0, 1.0, 0.0, 0.0, 3.0, 1.0, -3.0, 1.0 }
+        TransformAssociateModel: *16 { a: 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0.0, 0.0, 1.0, 0.0, 0.0, 3.0, 1.0, -2.0, 1.0 }
+    }
+}
+Connections:  {
+    C: "OO", 140909645, 0
+    C: "OO", 437821014, 0
+    C: "OO", 454296414, 437821014
+    C: "OO", 211297845, 454296414
+    C: "OO", 374986469, 140909645
+    C: "OO", 875662859, 437821014
+    C: "OO", 289218550, 454296414
+    C: "OO", 299365884, 211297845
+    C: "OO", 219070635, 374986469
+    C: "OO", 979982577, 219070635
+    C: "OO", 454296414, 979982577
+    C: "OO", 434915850, 219070635
+    C: "OO", 211297845, 434915850
+}
+Takes:  {
+    Current: ""
+}

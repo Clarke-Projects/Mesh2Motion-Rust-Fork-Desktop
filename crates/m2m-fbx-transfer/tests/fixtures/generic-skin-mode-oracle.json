@@ -1,0 +1,281 @@
+{
+  "base_sha256": "edf6ebbfedd64bc17d58074f929aa7d72f398520c2dc8d02d7410bf96b16b453",
+  "cases": [
+    {
+      "name": "explicit-normalize",
+      "sha256": "c5b167f06ae332c2f6b34c80ab12be8a514e546f1146a3979f5197ff91a01cc5",
+      "skin_type": "Linear",
+      "modes": [
+        "Normalize",
+        "Normalize"
+      ],
+      "clusters": [
+        578224311,
+        400312005
+      ],
+      "indices": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "weights": [
+        [
+          0.25,
+          2.0
+        ],
+        [
+          0.5,
+          1.0
+        ]
+      ],
+      "dq": null
+    },
+    {
+      "name": "explicit-rigid",
+      "sha256": "c692e5cf809febe53f8eb2470cd1e06b6983935dedb1e1f158cceecda4389ccc",
+      "skin_type": "Rigid",
+      "modes": [
+        "Normalize",
+        "Normalize"
+      ],
+      "clusters": [
+        578224311,
+        400312005
+      ],
+      "indices": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "weights": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "dq": null
+    },
+    {
+      "name": "total-one",
+      "sha256": "a3d61f74731bf6eae52ed644dd1459b748935ef43e03c6bfa9c8dde607aa7ff1",
+      "skin_type": "Linear",
+      "modes": [
+        "TotalOne",
+        "TotalOne"
+      ],
+      "clusters": [
+        578224311,
+        400312005
+      ],
+      "indices": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "weights": [
+        [
+          0.25,
+          0.25
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "dq": null
+    },
+    {
+      "name": "additive-order",
+      "sha256": "d4be30c659245a4c9acf6e7ff228a1b65c9fa1a27906b6fea765f20b83079f21",
+      "skin_type": "Linear",
+      "modes": [
+        "Additive",
+        "Additive"
+      ],
+      "clusters": [
+        578224311,
+        400312005
+      ],
+      "indices": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "weights": [
+        [
+          2.0,
+          0.5
+        ],
+        [
+          0.5,
+          0.75
+        ]
+      ],
+      "dq": null
+    },
+    {
+      "name": "dual-quaternion",
+      "sha256": "9d24e8a43d5d4d74b7268ddef60b1aa10f66ad5c7d0f165fa31021541c7506b9",
+      "skin_type": "DualQuaternion",
+      "modes": [
+        "Normalize",
+        "Normalize"
+      ],
+      "clusters": [
+        578224311,
+        400312005
+      ],
+      "indices": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "weights": [
+        [
+          1.0,
+          0.5
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "dq": null
+    },
+    {
+      "name": "blend-dual-linear",
+      "sha256": "8aaf02706b5ee5065b12fcf3a89e2c1fafa6b96d88d64366fe606c091aec6206",
+      "skin_type": "Blend",
+      "modes": [
+        "Normalize",
+        "Normalize"
+      ],
+      "clusters": [
+        578224311,
+        400312005
+      ],
+      "indices": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "weights": [
+        [
+          1.0,
+          0.5
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "dq": [
+        0.0,
+        1.0,
+        0.5
+      ]
+    },
+    {
+      "name": "mixed-link-refuse",
+      "sha256": "584e05eae3b61cf23fa3885f5fb4165167c350a59e2987497a6a22aafd625820",
+      "skin_type": "Linear",
+      "modes": [
+        "Normalize",
+        "Additive"
+      ],
+      "clusters": [
+        578224311,
+        400312005
+      ],
+      "indices": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "weights": [
+        [
+          1.0,
+          0.5
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "dq": null
+    },
+    {
+      "name": "unknown-type-refuse",
+      "sha256": "34a0326ed9f64654f044d04e7a9874c743ccd5be4fd2e0de27d79fba9ab5993b",
+      "skin_type": "UnknownSkin",
+      "modes": [
+        "Normalize",
+        "Normalize"
+      ],
+      "clusters": [
+        578224311,
+        400312005
+      ],
+      "indices": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "weights": [
+        [
+          1.0,
+          0.5
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "dq": null
+    }
+  ]
+}

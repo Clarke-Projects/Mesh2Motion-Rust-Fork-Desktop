@@ -1,0 +1,23 @@
+{
+  "input_sha256": "9a63ff3ddc0bb64ab4ea0c6adf18d5644e2b574c752cb9afd2306044d7c1685c",
+  "variants": [
+    {
+      "file": "owned-loader-wide-missing-leaf.fbx",
+      "sha256": "e56186ce322ef807daeff31a3d14f06e90528b2b9f6ef0b817867935f18dc15b",
+      "version": 7700,
+      "bytes": 1023020,
+      "removed_tip_pose_nodes": 2,
+      "negative_control": "No other pose, cluster, geometry, animation or metadata changed"
+    },
+    {
+      "file": "owned-loader-empty-take.fbx",
+      "sha256": "da3a9d1495e12b8eccecdafbbf53edcbc967c34aabb6135066e89437600951d3",
+      "version": 7400,
+      "bytes": 885276,
+      "added_stack": "EmptyOwnedTake",
+      "added_layers": 1,
+      "added_layer_curve_nodes": 0
+    }
+  ],
+  "status": "Raw record verified only; native qualification pending"
+}

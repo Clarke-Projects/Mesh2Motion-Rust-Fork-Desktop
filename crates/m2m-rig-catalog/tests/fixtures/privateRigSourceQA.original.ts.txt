@@ -1,0 +1,29 @@
+import { list_rig_sources, type RigSourceSpec } from './rigSourceSpec.ts'
+
+/** Compile gate + read-only native process receipt. Never arm on a browser flag. */
+export async function private_rig_source_qa_armed (): Promise<boolean> {
+  if (import.meta.env.VITE_M2M_RIG_SOURCE_QA !== '1') return false
+  try {
+    const internal = (window as Window & { __TAURI_INTERNALS__?: { invoke?: (command: string, args: Record<string, unknown>) => Promise<unknown> } }).__TAURI_INTERNALS__
+    if (typeof internal?.invoke !== 'function') return false
+    const receipt = await internal.invoke('reference_rig_source_qa_arm', {})
+    return receipt !== null && typeof receipt === 'object' && 'armed' in receipt && receipt.armed === true
+  } catch {
+    return false
+  }
+}
+
+/** Internal exact map; never turn untrusted MCP IDs into filesystem paths. */
+export function private_source_choices (family: string): Map<string, RigSourceSpec> {
+  const choices = new Map<string, RigSourceSpec>()
+  for (const source of list_rig_sources(family)) {
+    const id = source.source_id === 'reference'
+      ? 'qa-reference-v1'
+      : source.source_id === 'legacy-authoring-v1'
+        ? 'qa-legacy-authoring-v1'
+        : `qa-variant-${source.variation_id}`
+    if (!/^[a-zA-Z0-9_-]+$/.test(id) || choices.has(id)) throw new Error('RIG_UNAVAILABLE: invalid private source identity')
+    choices.set(id, source)
+  }
+  return choices
+}

@@ -1,0 +1,150 @@
+/**
+ * M2M-025B — pure conversion adapter: AnimationDocument -> THREE.AnimationClip.
+ *
+ * The adapter never reads or writes application state. It only needs a
+ * resolver from stable bone IDs to the bone names used by Three's
+ * PropertyBinding. The produced clip can therefore be previewed in memory
+ * without affecting the current animation selection.
+ */
+
+import {
+  AnimationClip,
+  InterpolateDiscrete,
+  InterpolateLinear,
+  NumberKeyframeTrack,
+  QuaternionKeyframeTrack,
+  VectorKeyframeTrack,
+  type KeyframeTrack
+} from 'three'
+import type { AnimationChannel, AnimationDocument, BoneIdResolver } from './types'
+import { validate_document } from './validation'
+
+export interface ConversionOptions {
+  /** Maps stable bone IDs to Three PropertyBinding node names. */
+  resolve_bone_name: BoneIdResolver
+  /** Optional prefix for track bindings, e.g. 'bones[' or a node path. */
+  binding_prefix?: string
+  /** Fail if the document does not validate (default true). */
+  require_valid?: boolean
+}
+
+export type AnimationConversionErrorCode =
+  | 'UNSUPPORTED_MIXED_INTERPOLATION'
+  | 'UNREPRESENTABLE_KEYFRAME_TIMES'
+
+/** Fail closed rather than presenting or exporting a different animation. */
+export class AnimationConversionError extends Error {
+  constructor (
+    readonly code: AnimationConversionErrorCode,
+    readonly channel: Pick<AnimationChannel, 'bone_id' | 'property'>,
+    detail: string
+  ) {
+    super(`${code}: ${channel.bone_id}.${channel.property}: ${detail}`)
+    this.name = 'AnimationConversionError'
+  }
+}
+
+/** Only outgoing segments count; the final key has no outgoing mode. */
+function channel_segment_modes (channel: AnimationChannel): { has_step: boolean, has_continuous: boolean } {
+  const segments = channel.keyframes.slice(0, -1)
+  return {
+    has_step: segments.some(key => key.interpolation === 'step'),
+    has_continuous: segments.some(key => key.interpolation !== 'step')
+  }
+}
+
+export function document_has_mixed_interpolation (document: AnimationDocument): boolean {
+  return document.channels.some(channel => {
+    const { has_step, has_continuous } = channel_segment_modes(channel)
+    return has_step && has_continuous
+  })
+}
+
+/** Guard source timing even before starting a preview-only playback path. */
+export function assert_keyframe_time_precision (channel: AnimationChannel): void {
+  const times = channel.keyframes.map(keyframe => keyframe.time_seconds)
+  for (let i = 1; i < times.length; i++) {
+    if (Math.fround(times[i]) <= Math.fround(times[i - 1])) {
+      throw new AnimationConversionError('UNREPRESENTABLE_KEYFRAME_TIMES', channel,
+        `keyframes ${i - 1} and ${i} coincide or are unordered at Float32 precision`)
+    }
+  }
+}
+
+function build_track (
+  channel: AnimationChannel,
+  bone_name: string,
+  binding_prefix: string,
+  duration: number
+): KeyframeTrack {
+  const property = channel.property
+  const track_name = `${binding_prefix}${bone_name}.${property}`
+  const keyframes = channel.keyframes
+  // A key's interpolation controls the segment beginning at that key. The
+  // last key has no outgoing segment; its flag does not change motion.
+  // Three and core glTF use ONE interpolation mode per animation track.
+  const { has_step, has_continuous } = channel_segment_modes(channel)
+  if (has_step && has_continuous) {
+    throw new AnimationConversionError('UNSUPPORTED_MIXED_INTERPOLATION', channel,
+      'mixed STEP and continuous segments cannot be represented exactly by a single Three/glTF track. Preserve the document or use one interpolation mode for its outgoing segments.')
+  }
+  const interpolation = has_step || (keyframes.length === 1 && keyframes[0].interpolation === 'step')
+    ? InterpolateDiscrete
+    : InterpolateLinear
+
+  const times = keyframes.map(keyframe => keyframe.time_seconds)
+  const values = keyframes.flatMap(keyframe => keyframe.values)
+  // Three stores timestamps as Float32. Distinct double-precision source
+  // times must not collapse into one sample, especially at long durations.
+  assert_keyframe_time_precision(channel)
+
+  // Preserve the clip's held tail for STEP tracks (glTF carries its duration
+  // through sample timestamps, not the Three AnimationClip.duration field).
+  const last = keyframes[keyframes.length - 1]
+  if (interpolation === InterpolateDiscrete && last !== undefined &&
+      Math.fround(duration) > Math.fround(last.time_seconds)) {
+    times.push(duration)
+    values.push(...last.values)
+  }
+
+  if (property === 'quaternion') {
+    return new QuaternionKeyframeTrack(track_name, times, values, interpolation)
+  }
+  if (property === 'position' || property === 'scale') {
+    return new VectorKeyframeTrack(track_name, times, values, interpolation)
+  }
+  // Unreachable for validated documents, but keeps return type exhaustive.
+  return new NumberKeyframeTrack(track_name, times, values, interpolation)
+}
+
+/**
+ * Convert an AnimationDocument into a standalone THREE.AnimationClip.
+ *
+ * Throws when validation fails (unless require_valid is false) or when a
+ * bone ID cannot be resolved. A typed AnimationConversionError refuses
+ * mixed segment modes and unrepresentable sample times rather than changing
+ * the animation. Pure: no mutation of the input document.
+ */
+export function document_to_animation_clip (document: AnimationDocument, options: ConversionOptions): AnimationClip {
+  const validation = validate_document(document)
+  if (options.require_valid !== false && validation.state !== 'valid') {
+    throw new Error(`cannot convert invalid AnimationDocument: ${validation.errors.join('; ')}`)
+  }
+
+  const binding_prefix = options.binding_prefix ?? ''
+  const tracks: KeyframeTrack[] = []
+
+  for (const channel of document.channels) {
+    const bone_name = options.resolve_bone_name(channel.bone_id)
+    if (bone_name === undefined) {
+      throw new Error(`cannot resolve bone_id "${channel.bone_id}" to a live bone name`)
+    }
+    tracks.push(build_track(channel, bone_name, binding_prefix, document.clip.duration_seconds))
+  }
+
+  if (tracks.length === 0) {
+    throw new Error('AnimationDocument has no channels; refusing to create an empty clip')
+  }
+
+  return new AnimationClip(document.clip.name, document.clip.duration_seconds, tracks)
+}

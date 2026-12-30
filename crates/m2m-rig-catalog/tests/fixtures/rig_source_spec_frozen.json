@@ -1,0 +1,2160 @@
+{
+  "resolution": {
+    "families": [
+      "human",
+      "fox",
+      "bird",
+      "dragon",
+      "kaiju",
+      "spider",
+      "snake",
+      "fish",
+      "horse"
+    ],
+    "per_family": {
+      "human": {
+        "reference": {
+          "family": "human",
+          "source_id": "reference",
+          "recipe": "template-rebind-v1",
+          "model_file": "assets/human/model.glb",
+          "template_file": "assets/human/skeleton.glb",
+          "label": "Human reference"
+        },
+        "legacy": {
+          "family": "human",
+          "source_id": "legacy-authoring-v1",
+          "recipe": "legacy-authoring-embedded-skin-v1",
+          "model_file": "assets/human/variations/base.glb",
+          "label": "Human legacy New Animation (v1)"
+        },
+        "list": [
+          {
+            "family": "human",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/human/model.glb",
+            "template_file": "assets/human/skeleton.glb",
+            "label": "Human reference"
+          },
+          {
+            "family": "human",
+            "source_id": "variant/base",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "base",
+            "model_file": "assets/human/variations/base.glb",
+            "label": "Male",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "human",
+            "source_id": "variant/zombie",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "zombie",
+            "model_file": "assets/human/variations/zombie.glb",
+            "label": "Zombie",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "human",
+            "source_id": "variant/mannequin-female",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "mannequin-female",
+            "model_file": "assets/human/variations/mannequin-female.glb",
+            "label": "Female Mannequin",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-female-08",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-female-08",
+            "model_file": "assets/human/variations/psx-female-08.glb",
+            "label": "Female 8",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-female-09",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-female-09",
+            "model_file": "assets/human/variations/psx-female-09.glb",
+            "label": "Female 9",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.02
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-31-female",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-31-female",
+            "model_file": "assets/human/variations/psx-31-female.glb",
+            "label": "Female 31",
+            "expand_arms": 0,
+            "pelvis_position_scale": 0.92
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-05",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-05",
+            "model_file": "assets/human/variations/psx-05.glb",
+            "label": "Male 5",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-06",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-06",
+            "model_file": "assets/human/variations/psx-06.glb",
+            "label": "Male 6",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-10",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-10",
+            "model_file": "assets/human/variations/psx-10.glb",
+            "label": "Male 10",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-15",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-15",
+            "model_file": "assets/human/variations/psx-15.glb",
+            "label": "Male 15",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-32",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-32",
+            "model_file": "assets/human/variations/psx-32.glb",
+            "label": "Male 32",
+            "expand_arms": 0,
+            "pelvis_position_scale": 0.96
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-26-doctor",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-26-doctor",
+            "model_file": "assets/human/variations/psx-26-doctor.glb",
+            "label": "Doctor Male",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-21-police",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-21-police",
+            "model_file": "assets/human/variations/psx-21-police.glb",
+            "label": "SWAT Male",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-18-police",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-18-police",
+            "model_file": "assets/human/variations/psx-18-police.glb",
+            "label": "Police Male",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-17-female-police",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-17-female-police",
+            "model_file": "assets/human/variations/psx-17-female-police.glb",
+            "label": "Police Female",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-28-female-hm",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-28-female-hm",
+            "model_file": "assets/human/variations/psx-28-female-hm.glb",
+            "label": "Hazmat Female",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-28-hm",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-28-hm",
+            "model_file": "assets/human/variations/psx-28-hm.glb",
+            "label": "Hazmat Suit Male",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.05
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-killer-04",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-killer-04",
+            "model_file": "assets/human/variations/psx-killer-04.glb",
+            "label": "Killer 4",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.02
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-killer-05",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-killer-05",
+            "model_file": "assets/human/variations/psx-killer-05.glb",
+            "label": "Killer 5",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.05
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-killer-06",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-killer-06",
+            "model_file": "assets/human/variations/psx-killer-06.glb",
+            "label": "Killer 6",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.05
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-killer-07",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-killer-07",
+            "model_file": "assets/human/variations/psx-killer-07.glb",
+            "label": "Killer 7",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-monster",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-monster",
+            "model_file": "assets/human/variations/psx-monster.glb",
+            "label": "Monster",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.37
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-monster-03",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-monster-03",
+            "model_file": "assets/human/variations/psx-monster-03.glb",
+            "label": "Monster 3",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.05
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-monster-04",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-monster-04",
+            "model_file": "assets/human/variations/psx-monster-04.glb",
+            "label": "Monster 4",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.55
+          },
+          {
+            "family": "human",
+            "source_id": "variant/psx-monster-05",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-monster-05",
+            "model_file": "assets/human/variations/psx-monster-05.glb",
+            "label": "Monster 5",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.12
+          },
+          {
+            "family": "human",
+            "source_id": "variant/sophia",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "sophia",
+            "model_file": "assets/human/variations/sophia.glb",
+            "label": "Sophia",
+            "expand_arms": 0,
+            "pelvis_position_scale": 0.94
+          },
+          {
+            "family": "human",
+            "source_id": "variant/jay",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "jay",
+            "model_file": "assets/human/variations/jay.glb",
+            "label": "Jay",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "human",
+            "source_id": "variant/sintel",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "sintel",
+            "model_file": "assets/human/variations/sintel.glb",
+            "label": "Sintel",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "human",
+            "source_id": "variant/bunny",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "bunny",
+            "model_file": "assets/human/variations/bunny.glb",
+            "label": "Bunny",
+            "expand_arms": -30,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "human",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/human/variations/base.glb",
+            "label": "Human legacy New Animation (v1)"
+          }
+        ],
+        "variants": {
+          "base": {
+            "family": "human",
+            "source_id": "variant/base",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "base",
+            "model_file": "assets/human/variations/base.glb",
+            "label": "Male",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "zombie": {
+            "family": "human",
+            "source_id": "variant/zombie",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "zombie",
+            "model_file": "assets/human/variations/zombie.glb",
+            "label": "Zombie",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "mannequin-female": {
+            "family": "human",
+            "source_id": "variant/mannequin-female",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "mannequin-female",
+            "model_file": "assets/human/variations/mannequin-female.glb",
+            "label": "Female Mannequin",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "psx-female-08": {
+            "family": "human",
+            "source_id": "variant/psx-female-08",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-female-08",
+            "model_file": "assets/human/variations/psx-female-08.glb",
+            "label": "Female 8",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "psx-female-09": {
+            "family": "human",
+            "source_id": "variant/psx-female-09",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-female-09",
+            "model_file": "assets/human/variations/psx-female-09.glb",
+            "label": "Female 9",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.02
+          },
+          "psx-31-female": {
+            "family": "human",
+            "source_id": "variant/psx-31-female",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-31-female",
+            "model_file": "assets/human/variations/psx-31-female.glb",
+            "label": "Female 31",
+            "expand_arms": 0,
+            "pelvis_position_scale": 0.92
+          },
+          "psx-05": {
+            "family": "human",
+            "source_id": "variant/psx-05",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-05",
+            "model_file": "assets/human/variations/psx-05.glb",
+            "label": "Male 5",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "psx-06": {
+            "family": "human",
+            "source_id": "variant/psx-06",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-06",
+            "model_file": "assets/human/variations/psx-06.glb",
+            "label": "Male 6",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "psx-10": {
+            "family": "human",
+            "source_id": "variant/psx-10",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-10",
+            "model_file": "assets/human/variations/psx-10.glb",
+            "label": "Male 10",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "psx-15": {
+            "family": "human",
+            "source_id": "variant/psx-15",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-15",
+            "model_file": "assets/human/variations/psx-15.glb",
+            "label": "Male 15",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "psx-32": {
+            "family": "human",
+            "source_id": "variant/psx-32",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-32",
+            "model_file": "assets/human/variations/psx-32.glb",
+            "label": "Male 32",
+            "expand_arms": 0,
+            "pelvis_position_scale": 0.96
+          },
+          "psx-26-doctor": {
+            "family": "human",
+            "source_id": "variant/psx-26-doctor",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-26-doctor",
+            "model_file": "assets/human/variations/psx-26-doctor.glb",
+            "label": "Doctor Male",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "psx-21-police": {
+            "family": "human",
+            "source_id": "variant/psx-21-police",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-21-police",
+            "model_file": "assets/human/variations/psx-21-police.glb",
+            "label": "SWAT Male",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "psx-18-police": {
+            "family": "human",
+            "source_id": "variant/psx-18-police",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-18-police",
+            "model_file": "assets/human/variations/psx-18-police.glb",
+            "label": "Police Male",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "psx-17-female-police": {
+            "family": "human",
+            "source_id": "variant/psx-17-female-police",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-17-female-police",
+            "model_file": "assets/human/variations/psx-17-female-police.glb",
+            "label": "Police Female",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "psx-28-female-hm": {
+            "family": "human",
+            "source_id": "variant/psx-28-female-hm",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-28-female-hm",
+            "model_file": "assets/human/variations/psx-28-female-hm.glb",
+            "label": "Hazmat Female",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "psx-28-hm": {
+            "family": "human",
+            "source_id": "variant/psx-28-hm",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-28-hm",
+            "model_file": "assets/human/variations/psx-28-hm.glb",
+            "label": "Hazmat Suit Male",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.05
+          },
+          "psx-killer-04": {
+            "family": "human",
+            "source_id": "variant/psx-killer-04",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-killer-04",
+            "model_file": "assets/human/variations/psx-killer-04.glb",
+            "label": "Killer 4",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.02
+          },
+          "psx-killer-05": {
+            "family": "human",
+            "source_id": "variant/psx-killer-05",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-killer-05",
+            "model_file": "assets/human/variations/psx-killer-05.glb",
+            "label": "Killer 5",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.05
+          },
+          "psx-killer-06": {
+            "family": "human",
+            "source_id": "variant/psx-killer-06",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-killer-06",
+            "model_file": "assets/human/variations/psx-killer-06.glb",
+            "label": "Killer 6",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.05
+          },
+          "psx-killer-07": {
+            "family": "human",
+            "source_id": "variant/psx-killer-07",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-killer-07",
+            "model_file": "assets/human/variations/psx-killer-07.glb",
+            "label": "Killer 7",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "psx-monster": {
+            "family": "human",
+            "source_id": "variant/psx-monster",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-monster",
+            "model_file": "assets/human/variations/psx-monster.glb",
+            "label": "Monster",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.37
+          },
+          "psx-monster-03": {
+            "family": "human",
+            "source_id": "variant/psx-monster-03",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-monster-03",
+            "model_file": "assets/human/variations/psx-monster-03.glb",
+            "label": "Monster 3",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.05
+          },
+          "psx-monster-04": {
+            "family": "human",
+            "source_id": "variant/psx-monster-04",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-monster-04",
+            "model_file": "assets/human/variations/psx-monster-04.glb",
+            "label": "Monster 4",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.55
+          },
+          "psx-monster-05": {
+            "family": "human",
+            "source_id": "variant/psx-monster-05",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-monster-05",
+            "model_file": "assets/human/variations/psx-monster-05.glb",
+            "label": "Monster 5",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.12
+          },
+          "sophia": {
+            "family": "human",
+            "source_id": "variant/sophia",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "sophia",
+            "model_file": "assets/human/variations/sophia.glb",
+            "label": "Sophia",
+            "expand_arms": 0,
+            "pelvis_position_scale": 0.94
+          },
+          "jay": {
+            "family": "human",
+            "source_id": "variant/jay",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "jay",
+            "model_file": "assets/human/variations/jay.glb",
+            "label": "Jay",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "sintel": {
+            "family": "human",
+            "source_id": "variant/sintel",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "sintel",
+            "model_file": "assets/human/variations/sintel.glb",
+            "label": "Sintel",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "bunny": {
+            "family": "human",
+            "source_id": "variant/bunny",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "bunny",
+            "model_file": "assets/human/variations/bunny.glb",
+            "label": "Bunny",
+            "expand_arms": -30,
+            "pelvis_position_scale": 1
+          }
+        },
+        "private_choices": {
+          "qa-reference-v1": {
+            "family": "human",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/human/model.glb",
+            "template_file": "assets/human/skeleton.glb",
+            "label": "Human reference"
+          },
+          "qa-variant-base": {
+            "family": "human",
+            "source_id": "variant/base",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "base",
+            "model_file": "assets/human/variations/base.glb",
+            "label": "Male",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-zombie": {
+            "family": "human",
+            "source_id": "variant/zombie",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "zombie",
+            "model_file": "assets/human/variations/zombie.glb",
+            "label": "Zombie",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-mannequin-female": {
+            "family": "human",
+            "source_id": "variant/mannequin-female",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "mannequin-female",
+            "model_file": "assets/human/variations/mannequin-female.glb",
+            "label": "Female Mannequin",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-psx-female-08": {
+            "family": "human",
+            "source_id": "variant/psx-female-08",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-female-08",
+            "model_file": "assets/human/variations/psx-female-08.glb",
+            "label": "Female 8",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-psx-female-09": {
+            "family": "human",
+            "source_id": "variant/psx-female-09",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-female-09",
+            "model_file": "assets/human/variations/psx-female-09.glb",
+            "label": "Female 9",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.02
+          },
+          "qa-variant-psx-31-female": {
+            "family": "human",
+            "source_id": "variant/psx-31-female",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-31-female",
+            "model_file": "assets/human/variations/psx-31-female.glb",
+            "label": "Female 31",
+            "expand_arms": 0,
+            "pelvis_position_scale": 0.92
+          },
+          "qa-variant-psx-05": {
+            "family": "human",
+            "source_id": "variant/psx-05",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-05",
+            "model_file": "assets/human/variations/psx-05.glb",
+            "label": "Male 5",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-psx-06": {
+            "family": "human",
+            "source_id": "variant/psx-06",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-06",
+            "model_file": "assets/human/variations/psx-06.glb",
+            "label": "Male 6",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-psx-10": {
+            "family": "human",
+            "source_id": "variant/psx-10",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-10",
+            "model_file": "assets/human/variations/psx-10.glb",
+            "label": "Male 10",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-psx-15": {
+            "family": "human",
+            "source_id": "variant/psx-15",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-15",
+            "model_file": "assets/human/variations/psx-15.glb",
+            "label": "Male 15",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-psx-32": {
+            "family": "human",
+            "source_id": "variant/psx-32",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-32",
+            "model_file": "assets/human/variations/psx-32.glb",
+            "label": "Male 32",
+            "expand_arms": 0,
+            "pelvis_position_scale": 0.96
+          },
+          "qa-variant-psx-26-doctor": {
+            "family": "human",
+            "source_id": "variant/psx-26-doctor",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-26-doctor",
+            "model_file": "assets/human/variations/psx-26-doctor.glb",
+            "label": "Doctor Male",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-psx-21-police": {
+            "family": "human",
+            "source_id": "variant/psx-21-police",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-21-police",
+            "model_file": "assets/human/variations/psx-21-police.glb",
+            "label": "SWAT Male",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-psx-18-police": {
+            "family": "human",
+            "source_id": "variant/psx-18-police",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-18-police",
+            "model_file": "assets/human/variations/psx-18-police.glb",
+            "label": "Police Male",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-psx-17-female-police": {
+            "family": "human",
+            "source_id": "variant/psx-17-female-police",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-17-female-police",
+            "model_file": "assets/human/variations/psx-17-female-police.glb",
+            "label": "Police Female",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-psx-28-female-hm": {
+            "family": "human",
+            "source_id": "variant/psx-28-female-hm",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-28-female-hm",
+            "model_file": "assets/human/variations/psx-28-female-hm.glb",
+            "label": "Hazmat Female",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-psx-28-hm": {
+            "family": "human",
+            "source_id": "variant/psx-28-hm",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-28-hm",
+            "model_file": "assets/human/variations/psx-28-hm.glb",
+            "label": "Hazmat Suit Male",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.05
+          },
+          "qa-variant-psx-killer-04": {
+            "family": "human",
+            "source_id": "variant/psx-killer-04",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-killer-04",
+            "model_file": "assets/human/variations/psx-killer-04.glb",
+            "label": "Killer 4",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.02
+          },
+          "qa-variant-psx-killer-05": {
+            "family": "human",
+            "source_id": "variant/psx-killer-05",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-killer-05",
+            "model_file": "assets/human/variations/psx-killer-05.glb",
+            "label": "Killer 5",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.05
+          },
+          "qa-variant-psx-killer-06": {
+            "family": "human",
+            "source_id": "variant/psx-killer-06",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-killer-06",
+            "model_file": "assets/human/variations/psx-killer-06.glb",
+            "label": "Killer 6",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.05
+          },
+          "qa-variant-psx-killer-07": {
+            "family": "human",
+            "source_id": "variant/psx-killer-07",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-killer-07",
+            "model_file": "assets/human/variations/psx-killer-07.glb",
+            "label": "Killer 7",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-psx-monster": {
+            "family": "human",
+            "source_id": "variant/psx-monster",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-monster",
+            "model_file": "assets/human/variations/psx-monster.glb",
+            "label": "Monster",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.37
+          },
+          "qa-variant-psx-monster-03": {
+            "family": "human",
+            "source_id": "variant/psx-monster-03",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-monster-03",
+            "model_file": "assets/human/variations/psx-monster-03.glb",
+            "label": "Monster 3",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.05
+          },
+          "qa-variant-psx-monster-04": {
+            "family": "human",
+            "source_id": "variant/psx-monster-04",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-monster-04",
+            "model_file": "assets/human/variations/psx-monster-04.glb",
+            "label": "Monster 4",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.55
+          },
+          "qa-variant-psx-monster-05": {
+            "family": "human",
+            "source_id": "variant/psx-monster-05",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "psx-monster-05",
+            "model_file": "assets/human/variations/psx-monster-05.glb",
+            "label": "Monster 5",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1.12
+          },
+          "qa-variant-sophia": {
+            "family": "human",
+            "source_id": "variant/sophia",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "sophia",
+            "model_file": "assets/human/variations/sophia.glb",
+            "label": "Sophia",
+            "expand_arms": 0,
+            "pelvis_position_scale": 0.94
+          },
+          "qa-variant-jay": {
+            "family": "human",
+            "source_id": "variant/jay",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "jay",
+            "model_file": "assets/human/variations/jay.glb",
+            "label": "Jay",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-sintel": {
+            "family": "human",
+            "source_id": "variant/sintel",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "sintel",
+            "model_file": "assets/human/variations/sintel.glb",
+            "label": "Sintel",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-bunny": {
+            "family": "human",
+            "source_id": "variant/bunny",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "bunny",
+            "model_file": "assets/human/variations/bunny.glb",
+            "label": "Bunny",
+            "expand_arms": -30,
+            "pelvis_position_scale": 1
+          },
+          "qa-legacy-authoring-v1": {
+            "family": "human",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/human/variations/base.glb",
+            "label": "Human legacy New Animation (v1)"
+          }
+        }
+      },
+      "fox": {
+        "reference": {
+          "family": "fox",
+          "source_id": "reference",
+          "recipe": "template-rebind-v1",
+          "model_file": "assets/fox/model.glb",
+          "template_file": "assets/fox/skeleton.glb",
+          "label": "Fox reference"
+        },
+        "legacy": {
+          "family": "fox",
+          "source_id": "legacy-authoring-v1",
+          "recipe": "legacy-authoring-embedded-skin-v1",
+          "model_file": "assets/fox/variations/base.glb",
+          "label": "Fox legacy New Animation (v1)"
+        },
+        "list": [
+          {
+            "family": "fox",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/fox/model.glb",
+            "template_file": "assets/fox/skeleton.glb",
+            "label": "Fox reference"
+          },
+          {
+            "family": "fox",
+            "source_id": "variant/base",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "base",
+            "model_file": "assets/fox/variations/base.glb",
+            "label": "Fox",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "fox",
+            "source_id": "variant/dog",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "dog",
+            "model_file": "assets/fox/variations/dog.glb",
+            "label": "Dog",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "fox",
+            "source_id": "variant/cat",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "cat",
+            "model_file": "assets/fox/variations/cat.glb",
+            "label": "Carrot",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "fox",
+            "source_id": "variant/panda",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "panda",
+            "model_file": "assets/fox/variations/panda.glb",
+            "label": "Panda",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "fox",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/fox/variations/base.glb",
+            "label": "Fox legacy New Animation (v1)"
+          }
+        ],
+        "variants": {
+          "base": {
+            "family": "fox",
+            "source_id": "variant/base",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "base",
+            "model_file": "assets/fox/variations/base.glb",
+            "label": "Fox",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "dog": {
+            "family": "fox",
+            "source_id": "variant/dog",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "dog",
+            "model_file": "assets/fox/variations/dog.glb",
+            "label": "Dog",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "cat": {
+            "family": "fox",
+            "source_id": "variant/cat",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "cat",
+            "model_file": "assets/fox/variations/cat.glb",
+            "label": "Carrot",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "panda": {
+            "family": "fox",
+            "source_id": "variant/panda",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "panda",
+            "model_file": "assets/fox/variations/panda.glb",
+            "label": "Panda",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          }
+        },
+        "private_choices": {
+          "qa-reference-v1": {
+            "family": "fox",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/fox/model.glb",
+            "template_file": "assets/fox/skeleton.glb",
+            "label": "Fox reference"
+          },
+          "qa-variant-base": {
+            "family": "fox",
+            "source_id": "variant/base",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "base",
+            "model_file": "assets/fox/variations/base.glb",
+            "label": "Fox",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-dog": {
+            "family": "fox",
+            "source_id": "variant/dog",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "dog",
+            "model_file": "assets/fox/variations/dog.glb",
+            "label": "Dog",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-cat": {
+            "family": "fox",
+            "source_id": "variant/cat",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "cat",
+            "model_file": "assets/fox/variations/cat.glb",
+            "label": "Carrot",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-panda": {
+            "family": "fox",
+            "source_id": "variant/panda",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "panda",
+            "model_file": "assets/fox/variations/panda.glb",
+            "label": "Panda",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-legacy-authoring-v1": {
+            "family": "fox",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/fox/variations/base.glb",
+            "label": "Fox legacy New Animation (v1)"
+          }
+        }
+      },
+      "bird": {
+        "reference": {
+          "family": "bird",
+          "source_id": "reference",
+          "recipe": "template-rebind-v1",
+          "model_file": "assets/bird/model.glb",
+          "template_file": "assets/bird/skeleton.glb",
+          "label": "Bird reference"
+        },
+        "legacy": {
+          "family": "bird",
+          "source_id": "legacy-authoring-v1",
+          "recipe": "legacy-authoring-embedded-skin-v1",
+          "model_file": "assets/bird/variations/seagull.glb",
+          "label": "Bird legacy New Animation (v1)"
+        },
+        "list": [
+          {
+            "family": "bird",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/bird/model.glb",
+            "template_file": "assets/bird/skeleton.glb",
+            "label": "Bird reference"
+          },
+          {
+            "family": "bird",
+            "source_id": "variant/seagull",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "seagull",
+            "model_file": "assets/bird/variations/seagull.glb",
+            "label": "Seagull",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "bird",
+            "source_id": "variant/eagle",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "eagle",
+            "model_file": "assets/bird/variations/eagle.glb",
+            "label": "Bald Eagle",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "bird",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/bird/variations/seagull.glb",
+            "label": "Bird legacy New Animation (v1)"
+          }
+        ],
+        "variants": {
+          "seagull": {
+            "family": "bird",
+            "source_id": "variant/seagull",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "seagull",
+            "model_file": "assets/bird/variations/seagull.glb",
+            "label": "Seagull",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "eagle": {
+            "family": "bird",
+            "source_id": "variant/eagle",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "eagle",
+            "model_file": "assets/bird/variations/eagle.glb",
+            "label": "Bald Eagle",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          }
+        },
+        "private_choices": {
+          "qa-reference-v1": {
+            "family": "bird",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/bird/model.glb",
+            "template_file": "assets/bird/skeleton.glb",
+            "label": "Bird reference"
+          },
+          "qa-variant-seagull": {
+            "family": "bird",
+            "source_id": "variant/seagull",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "seagull",
+            "model_file": "assets/bird/variations/seagull.glb",
+            "label": "Seagull",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-eagle": {
+            "family": "bird",
+            "source_id": "variant/eagle",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "eagle",
+            "model_file": "assets/bird/variations/eagle.glb",
+            "label": "Bald Eagle",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-legacy-authoring-v1": {
+            "family": "bird",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/bird/variations/seagull.glb",
+            "label": "Bird legacy New Animation (v1)"
+          }
+        }
+      },
+      "dragon": {
+        "reference": {
+          "family": "dragon",
+          "source_id": "reference",
+          "recipe": "template-rebind-v1",
+          "model_file": "assets/dragon/model.glb",
+          "template_file": "assets/dragon/skeleton.glb",
+          "label": "Dragon reference"
+        },
+        "legacy": {
+          "family": "dragon",
+          "source_id": "legacy-authoring-v1",
+          "recipe": "legacy-authoring-embedded-skin-v1",
+          "model_file": "assets/dragon/model.glb",
+          "label": "Dragon legacy New Animation (v1)"
+        },
+        "list": [
+          {
+            "family": "dragon",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/dragon/model.glb",
+            "template_file": "assets/dragon/skeleton.glb",
+            "label": "Dragon reference"
+          },
+          {
+            "family": "dragon",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/dragon/model.glb",
+            "label": "Dragon legacy New Animation (v1)"
+          }
+        ],
+        "variants": {},
+        "private_choices": {
+          "qa-reference-v1": {
+            "family": "dragon",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/dragon/model.glb",
+            "template_file": "assets/dragon/skeleton.glb",
+            "label": "Dragon reference"
+          },
+          "qa-legacy-authoring-v1": {
+            "family": "dragon",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/dragon/model.glb",
+            "label": "Dragon legacy New Animation (v1)"
+          }
+        }
+      },
+      "kaiju": {
+        "reference": {
+          "family": "kaiju",
+          "source_id": "reference",
+          "recipe": "template-rebind-v1",
+          "model_file": "assets/kaiju/model.glb",
+          "template_file": "assets/kaiju/skeleton.glb",
+          "label": "Kaiju reference"
+        },
+        "legacy": {
+          "family": "kaiju",
+          "source_id": "legacy-authoring-v1",
+          "recipe": "legacy-authoring-embedded-skin-v1",
+          "model_file": "assets/kaiju/variations/base.glb",
+          "label": "Kaiju legacy New Animation (v1)"
+        },
+        "list": [
+          {
+            "family": "kaiju",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/kaiju/model.glb",
+            "template_file": "assets/kaiju/skeleton.glb",
+            "label": "Kaiju reference"
+          },
+          {
+            "family": "kaiju",
+            "source_id": "variant/base",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "base",
+            "model_file": "assets/kaiju/variations/base.glb",
+            "label": "Lizard",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "kaiju",
+            "source_id": "variant/trex",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "trex",
+            "model_file": "assets/kaiju/variations/trex.glb",
+            "label": "T-Rex",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "kaiju",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/kaiju/variations/base.glb",
+            "label": "Kaiju legacy New Animation (v1)"
+          }
+        ],
+        "variants": {
+          "base": {
+            "family": "kaiju",
+            "source_id": "variant/base",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "base",
+            "model_file": "assets/kaiju/variations/base.glb",
+            "label": "Lizard",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "trex": {
+            "family": "kaiju",
+            "source_id": "variant/trex",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "trex",
+            "model_file": "assets/kaiju/variations/trex.glb",
+            "label": "T-Rex",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          }
+        },
+        "private_choices": {
+          "qa-reference-v1": {
+            "family": "kaiju",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/kaiju/model.glb",
+            "template_file": "assets/kaiju/skeleton.glb",
+            "label": "Kaiju reference"
+          },
+          "qa-variant-base": {
+            "family": "kaiju",
+            "source_id": "variant/base",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "base",
+            "model_file": "assets/kaiju/variations/base.glb",
+            "label": "Lizard",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-trex": {
+            "family": "kaiju",
+            "source_id": "variant/trex",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "trex",
+            "model_file": "assets/kaiju/variations/trex.glb",
+            "label": "T-Rex",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-legacy-authoring-v1": {
+            "family": "kaiju",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/kaiju/variations/base.glb",
+            "label": "Kaiju legacy New Animation (v1)"
+          }
+        }
+      },
+      "spider": {
+        "reference": {
+          "family": "spider",
+          "source_id": "reference",
+          "recipe": "template-rebind-v1",
+          "model_file": "assets/spider/model.glb",
+          "template_file": "assets/spider/skeleton.glb",
+          "label": "Spider reference"
+        },
+        "legacy": {
+          "family": "spider",
+          "source_id": "legacy-authoring-v1",
+          "recipe": "legacy-authoring-embedded-skin-v1",
+          "model_file": "assets/spider/model.glb",
+          "label": "Spider legacy New Animation (v1)"
+        },
+        "list": [
+          {
+            "family": "spider",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/spider/model.glb",
+            "template_file": "assets/spider/skeleton.glb",
+            "label": "Spider reference"
+          },
+          {
+            "family": "spider",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/spider/model.glb",
+            "label": "Spider legacy New Animation (v1)"
+          }
+        ],
+        "variants": {},
+        "private_choices": {
+          "qa-reference-v1": {
+            "family": "spider",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/spider/model.glb",
+            "template_file": "assets/spider/skeleton.glb",
+            "label": "Spider reference"
+          },
+          "qa-legacy-authoring-v1": {
+            "family": "spider",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/spider/model.glb",
+            "label": "Spider legacy New Animation (v1)"
+          }
+        }
+      },
+      "snake": {
+        "reference": {
+          "family": "snake",
+          "source_id": "reference",
+          "recipe": "template-rebind-v1",
+          "model_file": "assets/snake/model.glb",
+          "template_file": "assets/snake/skeleton.glb",
+          "label": "Snake reference"
+        },
+        "legacy": {
+          "family": "snake",
+          "source_id": "legacy-authoring-v1",
+          "recipe": "legacy-authoring-embedded-skin-v1",
+          "model_file": "assets/snake/model.glb",
+          "label": "Snake legacy New Animation (v1)"
+        },
+        "list": [
+          {
+            "family": "snake",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/snake/model.glb",
+            "template_file": "assets/snake/skeleton.glb",
+            "label": "Snake reference"
+          },
+          {
+            "family": "snake",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/snake/model.glb",
+            "label": "Snake legacy New Animation (v1)"
+          }
+        ],
+        "variants": {},
+        "private_choices": {
+          "qa-reference-v1": {
+            "family": "snake",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/snake/model.glb",
+            "template_file": "assets/snake/skeleton.glb",
+            "label": "Snake reference"
+          },
+          "qa-legacy-authoring-v1": {
+            "family": "snake",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/snake/model.glb",
+            "label": "Snake legacy New Animation (v1)"
+          }
+        }
+      },
+      "fish": {
+        "reference": {
+          "family": "fish",
+          "source_id": "reference",
+          "recipe": "template-rebind-v1",
+          "model_file": "assets/shark/model.glb",
+          "template_file": "assets/shark/skeleton.glb",
+          "label": "Fish reference"
+        },
+        "legacy": {
+          "family": "fish",
+          "source_id": "legacy-authoring-v1",
+          "recipe": "legacy-authoring-embedded-skin-v1",
+          "model_file": "assets/shark/variations/shark.glb",
+          "label": "Fish legacy New Animation (v1)"
+        },
+        "list": [
+          {
+            "family": "fish",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/shark/model.glb",
+            "template_file": "assets/shark/skeleton.glb",
+            "label": "Fish reference"
+          },
+          {
+            "family": "fish",
+            "source_id": "variant/shark",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "shark",
+            "model_file": "assets/shark/variations/shark.glb",
+            "label": "Shark",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "fish",
+            "source_id": "variant/whale",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "whale",
+            "model_file": "assets/shark/variations/whale.glb",
+            "label": "Whale",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          {
+            "family": "fish",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/shark/variations/shark.glb",
+            "label": "Fish legacy New Animation (v1)"
+          }
+        ],
+        "variants": {
+          "shark": {
+            "family": "fish",
+            "source_id": "variant/shark",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "shark",
+            "model_file": "assets/shark/variations/shark.glb",
+            "label": "Shark",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "whale": {
+            "family": "fish",
+            "source_id": "variant/whale",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "whale",
+            "model_file": "assets/shark/variations/whale.glb",
+            "label": "Whale",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          }
+        },
+        "private_choices": {
+          "qa-reference-v1": {
+            "family": "fish",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/shark/model.glb",
+            "template_file": "assets/shark/skeleton.glb",
+            "label": "Fish reference"
+          },
+          "qa-variant-shark": {
+            "family": "fish",
+            "source_id": "variant/shark",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "shark",
+            "model_file": "assets/shark/variations/shark.glb",
+            "label": "Shark",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-variant-whale": {
+            "family": "fish",
+            "source_id": "variant/whale",
+            "recipe": "embedded-skin-reparent-v1",
+            "variation_id": "whale",
+            "model_file": "assets/shark/variations/whale.glb",
+            "label": "Whale",
+            "expand_arms": 0,
+            "pelvis_position_scale": 1
+          },
+          "qa-legacy-authoring-v1": {
+            "family": "fish",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/shark/variations/shark.glb",
+            "label": "Fish legacy New Animation (v1)"
+          }
+        }
+      },
+      "horse": {
+        "reference": {
+          "family": "horse",
+          "source_id": "reference",
+          "recipe": "template-rebind-v1",
+          "model_file": "assets/horse/model.glb",
+          "template_file": "assets/horse/skeleton.glb",
+          "label": "Horse reference"
+        },
+        "legacy": {
+          "family": "horse",
+          "source_id": "legacy-authoring-v1",
+          "recipe": "legacy-authoring-embedded-skin-v1",
+          "model_file": "assets/horse/model.glb",
+          "label": "Horse legacy New Animation (v1)"
+        },
+        "list": [
+          {
+            "family": "horse",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/horse/model.glb",
+            "template_file": "assets/horse/skeleton.glb",
+            "label": "Horse reference"
+          },
+          {
+            "family": "horse",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/horse/model.glb",
+            "label": "Horse legacy New Animation (v1)"
+          }
+        ],
+        "variants": {},
+        "private_choices": {
+          "qa-reference-v1": {
+            "family": "horse",
+            "source_id": "reference",
+            "recipe": "template-rebind-v1",
+            "model_file": "assets/horse/model.glb",
+            "template_file": "assets/horse/skeleton.glb",
+            "label": "Horse reference"
+          },
+          "qa-legacy-authoring-v1": {
+            "family": "horse",
+            "source_id": "legacy-authoring-v1",
+            "recipe": "legacy-authoring-embedded-skin-v1",
+            "model_file": "assets/horse/model.glb",
+            "label": "Horse legacy New Animation (v1)"
+          }
+        }
+      }
+    },
+    "unknown_family": {
+      "resolve": null,
+      "list": []
+    },
+    "bogus_source": {
+      "resolve": null,
+      "variant_nonexistent": null
+    }
+  },
+  "historical": {
+    "per_family": {
+      "human": {
+        "reference": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "human",
+              "source_id": "reference",
+              "recipe": "template-rebind-v1",
+              "model_file": "assets/human/model.glb",
+              "template_file": "assets/human/skeleton.glb",
+              "label": "Human reference"
+            },
+            "expected_fingerprint": "1a167d80d91326d763af6c04914790d814010341d843008129ca2102d7f4c31d",
+            "expected_bone_count": 66,
+            "assets": [
+              {
+                "path": "assets/human/model.glb",
+                "sha256": "bce15f56f0ca4daf4e085337b2412116ab18d3165cb51ea672d1cb9f1194b37f"
+              },
+              {
+                "path": "assets/human/skeleton.glb",
+                "sha256": "1784d9aa20e24dee3233d97a8ac2f2e0d72cc74f0692b44fcded87d2d3e33f9c"
+              }
+            ]
+          }
+        },
+        "legacy": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "human",
+              "source_id": "legacy-authoring-v1",
+              "recipe": "legacy-authoring-embedded-skin-v1",
+              "model_file": "assets/human/variations/base.glb",
+              "label": "Human legacy New Animation (v1)"
+            },
+            "expected_fingerprint": "e02f544092433209e1360d242ed35e969bb50688d12cdc7136c5a51b61e4280a",
+            "expected_bone_count": 66,
+            "assets": [
+              {
+                "path": "assets/human/variations/base.glb",
+                "sha256": "0f4d69ed8c9a8b7ff4a4567c1ef8aa192a791837d00fc2944d3b9a68d1a475a6"
+              }
+            ]
+          }
+        }
+      },
+      "fox": {
+        "reference": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "fox",
+              "source_id": "reference",
+              "recipe": "template-rebind-v1",
+              "model_file": "assets/fox/model.glb",
+              "template_file": "assets/fox/skeleton.glb",
+              "label": "Fox reference"
+            },
+            "expected_fingerprint": "dc3d621ac079103eada734b0a5ca445716b0c3e2aab20176829bb5260ecd6b31",
+            "expected_bone_count": 53,
+            "assets": [
+              {
+                "path": "assets/fox/model.glb",
+                "sha256": "b4aa9fdfeb70e248681a289da6fdee5bc0884ad42403222e95ec2303f48f2edb"
+              },
+              {
+                "path": "assets/fox/skeleton.glb",
+                "sha256": "495e98bc3d36e103c1380d757ad816e12d6c7e21360e546df30af1c25c9ac257"
+              }
+            ]
+          }
+        },
+        "legacy": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "fox",
+              "source_id": "legacy-authoring-v1",
+              "recipe": "legacy-authoring-embedded-skin-v1",
+              "model_file": "assets/fox/variations/base.glb",
+              "label": "Fox legacy New Animation (v1)"
+            },
+            "expected_fingerprint": "acb90e453f0b16394b4b4f21ce899568fe650127a9e2fabb8f5e70ef14249c1f",
+            "expected_bone_count": 53,
+            "assets": [
+              {
+                "path": "assets/fox/variations/base.glb",
+                "sha256": "b49a8f74c53aa905f537e36b51c718c4bd84accd11c0da2b2b85290396f20c21"
+              }
+            ]
+          }
+        }
+      },
+      "bird": {
+        "reference": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "bird",
+              "source_id": "reference",
+              "recipe": "template-rebind-v1",
+              "model_file": "assets/bird/model.glb",
+              "template_file": "assets/bird/skeleton.glb",
+              "label": "Bird reference"
+            },
+            "expected_fingerprint": "f55158dc72fe7847eb409aae5fcc88fe3dbdb2017115933cf7d24ef71737a992",
+            "expected_bone_count": 55,
+            "assets": [
+              {
+                "path": "assets/bird/model.glb",
+                "sha256": "dd13844423b47525481fed32233f590465ef73384a1c06ca1954e09316a848e6"
+              },
+              {
+                "path": "assets/bird/skeleton.glb",
+                "sha256": "4b81a922c963a12af38270305fabaf4d7f57b5cb8266016f089cdbe8d424a081"
+              }
+            ]
+          }
+        },
+        "legacy": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "bird",
+              "source_id": "legacy-authoring-v1",
+              "recipe": "legacy-authoring-embedded-skin-v1",
+              "model_file": "assets/bird/variations/seagull.glb",
+              "label": "Bird legacy New Animation (v1)"
+            },
+            "expected_fingerprint": "34556e20ff3186ac03ed5a58346f06b28caf6fd24be5f5cf2f790a147eba82a2",
+            "expected_bone_count": 55,
+            "assets": [
+              {
+                "path": "assets/bird/variations/seagull.glb",
+                "sha256": "ece6abb2400c6267115fe0bb168b086491e2ce4ab25751e9759d957b3c70c4d5"
+              }
+            ]
+          }
+        }
+      },
+      "dragon": {
+        "reference": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "dragon",
+              "source_id": "reference",
+              "recipe": "template-rebind-v1",
+              "model_file": "assets/dragon/model.glb",
+              "template_file": "assets/dragon/skeleton.glb",
+              "label": "Dragon reference"
+            },
+            "expected_fingerprint": "70b6f58cb25cfca81b0cc0e432f9be36d12cc553d42dc206bc16449a50a2f445",
+            "expected_bone_count": 99,
+            "assets": [
+              {
+                "path": "assets/dragon/model.glb",
+                "sha256": "ef7210fa742197fc884e4f8df78f8472c1e42afd9d2f59698faa60cd1cbcb479"
+              },
+              {
+                "path": "assets/dragon/skeleton.glb",
+                "sha256": "612125877851828db8e514513fe7c693881be4ac32e8a5c036b603ca0ce1cf72"
+              }
+            ]
+          }
+        },
+        "legacy": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "dragon",
+              "source_id": "legacy-authoring-v1",
+              "recipe": "legacy-authoring-embedded-skin-v1",
+              "model_file": "assets/dragon/model.glb",
+              "label": "Dragon legacy New Animation (v1)"
+            },
+            "expected_fingerprint": "851d65bd5acd8775743ff5fb82d12c39530477f0c98fecebbdf3c8454aa6c5df",
+            "expected_bone_count": 99,
+            "assets": [
+              {
+                "path": "assets/dragon/model.glb",
+                "sha256": "ef7210fa742197fc884e4f8df78f8472c1e42afd9d2f59698faa60cd1cbcb479"
+              }
+            ]
+          }
+        }
+      },
+      "kaiju": {
+        "reference": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "kaiju",
+              "source_id": "reference",
+              "recipe": "template-rebind-v1",
+              "model_file": "assets/kaiju/model.glb",
+              "template_file": "assets/kaiju/skeleton.glb",
+              "label": "Kaiju reference"
+            },
+            "expected_fingerprint": "170c4a2fd6a3e10f3e6e426e408aef7a2f8d5bff835aa760b9bcd622ca5d6a9e",
+            "expected_bone_count": 58,
+            "assets": [
+              {
+                "path": "assets/kaiju/model.glb",
+                "sha256": "63dfb588899be26d94f496f72f4e9b55cb35d72a9b37aaa5b1b23aee48e850bf"
+              },
+              {
+                "path": "assets/kaiju/skeleton.glb",
+                "sha256": "3eb7888242c2eadac882e2d7a25ad0f9d714b9866fcc6dfad45a4336a7456ce9"
+              }
+            ]
+          }
+        },
+        "legacy": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "kaiju",
+              "source_id": "legacy-authoring-v1",
+              "recipe": "legacy-authoring-embedded-skin-v1",
+              "model_file": "assets/kaiju/variations/base.glb",
+              "label": "Kaiju legacy New Animation (v1)"
+            },
+            "expected_fingerprint": "39ba40fccd5ca15a89ee03760215c582c13fb5ea5f43ffe9d46f48e284fd1875",
+            "expected_bone_count": 58,
+            "assets": [
+              {
+                "path": "assets/kaiju/variations/base.glb",
+                "sha256": "e4789ffa51bc8adf6af12f58b37b3155a6bbe140968c5c1c52a13a68025f3d9a"
+              }
+            ]
+          }
+        }
+      },
+      "spider": {
+        "reference": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "spider",
+              "source_id": "reference",
+              "recipe": "template-rebind-v1",
+              "model_file": "assets/spider/model.glb",
+              "template_file": "assets/spider/skeleton.glb",
+              "label": "Spider reference"
+            },
+            "expected_fingerprint": "1d2930f9b052d5122c8a8a40892a2f278142c67f9ab2c093b352f2e4394beb3c",
+            "expected_bone_count": 56,
+            "assets": [
+              {
+                "path": "assets/spider/model.glb",
+                "sha256": "568d6284001bab00890aedec598f9db101db9610247edbdc3733dded3438ed2a"
+              },
+              {
+                "path": "assets/spider/skeleton.glb",
+                "sha256": "4e24af4e495ece1165b41f40495488ea6c864c542d9cc67a661bbaa1bc75a53a"
+              }
+            ]
+          }
+        },
+        "legacy": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "spider",
+              "source_id": "legacy-authoring-v1",
+              "recipe": "legacy-authoring-embedded-skin-v1",
+              "model_file": "assets/spider/model.glb",
+              "label": "Spider legacy New Animation (v1)"
+            },
+            "expected_fingerprint": "02c81bd77c9409b62937720fba06ee87f5fe0ea5d5c2006464ae3fc75bd9d6eb",
+            "expected_bone_count": 56,
+            "assets": [
+              {
+                "path": "assets/spider/model.glb",
+                "sha256": "568d6284001bab00890aedec598f9db101db9610247edbdc3733dded3438ed2a"
+              }
+            ]
+          }
+        }
+      },
+      "snake": {
+        "reference": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "snake",
+              "source_id": "reference",
+              "recipe": "template-rebind-v1",
+              "model_file": "assets/snake/model.glb",
+              "template_file": "assets/snake/skeleton.glb",
+              "label": "Snake reference"
+            },
+            "expected_fingerprint": "555e79ea80ad6cb965f5ac0d1959e78eef37b6dd5ec41045c676c4c802844210",
+            "expected_bone_count": 28,
+            "assets": [
+              {
+                "path": "assets/snake/model.glb",
+                "sha256": "265ee01b665e21650ede581659fda432b7827ba59454cbac6975c2169f984091"
+              },
+              {
+                "path": "assets/snake/skeleton.glb",
+                "sha256": "fe67536ed3d49d2f71988106bd2bf30960a4d860934b3f9c3143a34a1332c284"
+              }
+            ]
+          }
+        },
+        "legacy": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "snake",
+              "source_id": "legacy-authoring-v1",
+              "recipe": "legacy-authoring-embedded-skin-v1",
+              "model_file": "assets/snake/model.glb",
+              "label": "Snake legacy New Animation (v1)"
+            },
+            "expected_fingerprint": "60a1090f83658ac527d5a056fd381802c992839d972be2aefdd5a2d3ce344b31",
+            "expected_bone_count": 28,
+            "assets": [
+              {
+                "path": "assets/snake/model.glb",
+                "sha256": "265ee01b665e21650ede581659fda432b7827ba59454cbac6975c2169f984091"
+              }
+            ]
+          }
+        }
+      },
+      "fish": {
+        "reference": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "fish",
+              "source_id": "reference",
+              "recipe": "template-rebind-v1",
+              "model_file": "assets/shark/model.glb",
+              "template_file": "assets/shark/skeleton.glb",
+              "label": "Fish reference"
+            },
+            "expected_fingerprint": "308f1ffa7d89873de7e6db1ae17cbbc78faba1d8064118b2fd5f388a1568cc6c",
+            "expected_bone_count": 33,
+            "assets": [
+              {
+                "path": "assets/shark/model.glb",
+                "sha256": "7cd1436b8927fd6e9228dbc4ed5d4cd515044b8a30632f8eae2a3a8d1760cc46"
+              },
+              {
+                "path": "assets/shark/skeleton.glb",
+                "sha256": "ecec9ab1c5f13137010be0bbd554d904eb7152ba2cbab71755d1d4935d1f92f4"
+              }
+            ]
+          }
+        },
+        "legacy": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "fish",
+              "source_id": "legacy-authoring-v1",
+              "recipe": "legacy-authoring-embedded-skin-v1",
+              "model_file": "assets/shark/variations/shark.glb",
+              "label": "Fish legacy New Animation (v1)"
+            },
+            "expected_fingerprint": "d577cf9b447ee725d23441b9e173799800bb74548feaea3e515d8d9b88ccda33",
+            "expected_bone_count": 33,
+            "assets": [
+              {
+                "path": "assets/shark/variations/shark.glb",
+                "sha256": "7cd1436b8927fd6e9228dbc4ed5d4cd515044b8a30632f8eae2a3a8d1760cc46"
+              }
+            ]
+          }
+        }
+      },
+      "horse": {
+        "reference": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "horse",
+              "source_id": "reference",
+              "recipe": "template-rebind-v1",
+              "model_file": "assets/horse/model.glb",
+              "template_file": "assets/horse/skeleton.glb",
+              "label": "Horse reference"
+            },
+            "expected_fingerprint": "bbb764843bc4a6c8fdead1a6db2cbb3c53a7f9ebe71799038e67bf022e2ce3c4",
+            "expected_bone_count": 56,
+            "assets": [
+              {
+                "path": "assets/horse/model.glb",
+                "sha256": "7d783e721e611f3624bba5644907a7193c2c12266e328985ae1e4f5bab33af18"
+              },
+              {
+                "path": "assets/horse/skeleton.glb",
+                "sha256": "52205da7fe180af9644259d2c601c3b1b9aa26ccc018f2e878dedb0abadfdeec"
+              }
+            ]
+          }
+        },
+        "legacy": {
+          "status": "candidate",
+          "candidate": {
+            "source": {
+              "family": "horse",
+              "source_id": "legacy-authoring-v1",
+              "recipe": "legacy-authoring-embedded-skin-v1",
+              "model_file": "assets/horse/model.glb",
+              "label": "Horse legacy New Animation (v1)"
+            },
+            "expected_fingerprint": "2f121c5bbced42ebb513dd712603cf046230a6776ef379fa7aa4ca347a992808",
+            "expected_bone_count": 56,
+            "assets": [
+              {
+                "path": "assets/horse/model.glb",
+                "sha256": "7d783e721e611f3624bba5644907a7193c2c12266e328985ae1e4f5bab33af18"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "unknown_family": {
+      "status": "unknown-identity"
+    },
+    "wrong_fp": {
+      "status": "unknown-identity"
+    }
+  },
+  "preflight": {
+    "snake_reference_verified": {
+      "status": "verified",
+      "candidate": {
+        "source": {
+          "family": "snake",
+          "source_id": "reference",
+          "recipe": "template-rebind-v1",
+          "model_file": "assets/snake/model.glb",
+          "template_file": "assets/snake/skeleton.glb",
+          "label": "Snake reference"
+        },
+        "expected_fingerprint": "555e79ea80ad6cb965f5ac0d1959e78eef37b6dd5ec41045c676c4c802844210",
+        "expected_bone_count": 28,
+        "assets": [
+          {
+            "path": "assets/snake/model.glb",
+            "sha256": "265ee01b665e21650ede581659fda432b7827ba59454cbac6975c2169f984091"
+          },
+          {
+            "path": "assets/snake/skeleton.glb",
+            "sha256": "fe67536ed3d49d2f71988106bd2bf30960a4d860934b3f9c3143a34a1332c284"
+          }
+        ]
+      }
+    },
+    "snake_source_mismatch": {
+      "status": "source-mismatch"
+    },
+    "snake_asset_mismatch": {
+      "status": "asset-mismatch"
+    },
+    "snake_live_identity_mismatch": {
+      "status": "live-identity-mismatch"
+    },
+    "snake_bone_topology_mismatch": {
+      "status": "bone-topology-mismatch"
+    },
+    "snake_legacy_verified": {
+      "status": "verified",
+      "candidate": {
+        "source": {
+          "family": "snake",
+          "source_id": "legacy-authoring-v1",
+          "recipe": "legacy-authoring-embedded-skin-v1",
+          "model_file": "assets/snake/model.glb",
+          "label": "Snake legacy New Animation (v1)"
+        },
+        "expected_fingerprint": "60a1090f83658ac527d5a056fd381802c992839d972be2aefdd5a2d3ce344b31",
+        "expected_bone_count": 28,
+        "assets": [
+          {
+            "path": "assets/snake/model.glb",
+            "sha256": "265ee01b665e21650ede581659fda432b7827ba59454cbac6975c2169f984091"
+          }
+        ]
+      }
+    }
+  }
+}

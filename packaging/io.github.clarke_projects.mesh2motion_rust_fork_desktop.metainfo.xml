@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.clarke_projects.mesh2motion_rust_fork_desktop</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Mesh2Motion (Rust Fork Desktop)</name>
+  <summary>Rig and animate 3D characters with a native desktop editor</summary>
+  <description>
+    <p>An independent Rust and GTK desktop fork of Mesh2Motion by Scott Petrovic and contributors. Explore bundled animation references, import supported 3D files, work with skeletons, and prepare animations for export.</p>
+    <p>This native development version is prerelease software. Supported source formats and animation workflows are documented in the project.</p>
+  </description>
+  <launchable type="desktop-id">io.github.clarke_projects.mesh2motion_rust_fork_desktop.desktop</launchable>
+  <url type="homepage">https://github.com/Clarke-Projects/Mesh2Motion-Rust-Fork-Desktop</url>
+  <developer id="io.github.clarke_projects"><name>Clarke-Projects</name></developer>
+  <content_rating type="oars-1.1"/>
+</component>

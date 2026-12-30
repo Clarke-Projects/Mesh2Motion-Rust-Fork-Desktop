@@ -1,0 +1,38 @@
+{
+  "cloth_hang": {
+    "sha256": "08e4e783ca5d17a91c53ee4f96a9b8e6200847ab875115333903ef1ed02e405c",
+    "verts": 625,
+    "faces": 1152,
+    "tets": 0
+  },
+  "cloth_sphere": {
+    "sha256": "39af997de8aad4b9de45fd1122f97d5ce25f0d9b9dc837c09f7af028c0480999",
+    "verts": 625,
+    "faces": 1152,
+    "tets": 0
+  },
+  "jelly_tet": {
+    "sha256": "f3a374b0d08a2ae6595d39e78b9348b9821d8d5f9f743c0b62e1d683d81b019f",
+    "verts": 125,
+    "faces": 192,
+    "tets": 384
+  },
+  "cloth_capsule": {
+    "sha256": "60f2b85d1b8d0a978c7a945a46a8c7cf9c2021bb0680adb309da684d1e2746ae",
+    "verts": 529,
+    "faces": 968,
+    "tets": 0
+  },
+  "cloth_pin_drag": {
+    "sha256": "0998ec7b2264c3c63c845f52e6ef01c2c88e9c1f84e87eb2b99e53bba6995fef",
+    "verts": 441,
+    "faces": 800,
+    "tets": 0
+  },
+  "cloth_two_layer": {
+    "sha256": "e3bf1b5974edd5d633ffb46977027aed94c733868a8df41a0ec3fcb17935a5f7",
+    "verts": 722,
+    "faces": 1296,
+    "tets": 0
+  }
+}

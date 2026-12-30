@@ -1,0 +1,34 @@
+[package]
+name = "m2m-ui-gtk4"
+version = "0.2.0-dev.1"
+edition = "2021"
+license = "MIT"
+publish = false
+description = "Native GTK4 UI for Mesh2Motion Rust Fork Desktop"
+
+[dependencies]
+m2m-deform-physics = { path = "../m2m-deform-physics" }
+wgpu = "=22.1.0"
+gtk = { version = "0.9", package = "gtk4" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+m2m-rig-catalog = { path = "../m2m-rig-catalog" }
+m2m-document = { path = "../m2m-document" }
+m2m-persistence = { path = "../m2m-persistence" }
+m2m-scene = { path = "../m2m-scene" }
+m2m-skin-core = { path = "../m2m-skin-core" }
+mesh2motion-rust-fork-desktop-wgpu-renderer = { path = "../wgpu-renderer" }
+m2m-remix = { path = "../m2m-remix" }
+m2m-glb = { path = "../m2m-glb" }
+m2m-glb-animation-export = { path = "../m2m-glb-animation-export" }
+sha2 = "=0.11.1"
+m2m-skeleton-edit = { path = "../m2m-skeleton-edit" }
+m2m-glb-scene = { path = "../m2m-glb-scene" }
+m2m-fbx-transfer = { path = "../m2m-fbx-transfer" }
+m2m-retarget-map = { path = "../m2m-retarget-map" }
+mesh2motion-rust-fork-desktop-mcp = { path = "../mcp-server", default-features = false, features = ["desktop-lifecycle"] }
+tokio = { version = "=1.52.3", features = ["sync", "time", "rt"] }
+chrono = { version = "=0.4.44", default-features = false, features = ["std", "clock"] }
+base64 = "0.22"
+m2m-observation-geometry = { path = "../m2m-observation-geometry" }
+m2m-numeric = { path = "../m2m-numeric" }

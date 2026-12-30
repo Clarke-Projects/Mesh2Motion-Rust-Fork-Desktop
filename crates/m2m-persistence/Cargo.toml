@@ -1,0 +1,15 @@
+[package]
+name = "m2m-persistence"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[dependencies]
+m2m-document = { path = "../m2m-document" }
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = { version = "=1.0.150", features = ["raw_value", "float_roundtrip"] }
+sha2 = "=0.11.1"
+
+[lints.rust]
+unsafe_code = "forbid"

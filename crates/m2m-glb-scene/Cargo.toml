@@ -1,0 +1,14 @@
+[package]
+name = "m2m-glb-scene"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[dependencies]
+m2m-glb = { path = "../m2m-glb" }
+m2m-scene = { path = "../m2m-scene" }
+serde_json = { version = "=1.0.150", features = ["float_roundtrip"] }
+
+[lints.rust]
+unsafe_code = "forbid"

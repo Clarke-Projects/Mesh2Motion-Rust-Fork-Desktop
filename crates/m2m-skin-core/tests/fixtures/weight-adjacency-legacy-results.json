@@ -1,0 +1,385 @@
+{
+  "synthetic": [
+    {
+      "input": [
+        0.5,
+        0,
+        0,
+        0
+      ],
+      "output": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "before": [
+        0
+      ],
+      "after": [],
+      "sum": 1
+    },
+    {
+      "input": [
+        0.2,
+        0.2,
+        0,
+        0
+      ],
+      "output": [
+        0.5,
+        0.5,
+        0,
+        0
+      ],
+      "before": [
+        0
+      ],
+      "after": [],
+      "sum": 1
+    },
+    {
+      "input": [
+        0.1,
+        0.2,
+        0.3,
+        0
+      ],
+      "output": [
+        0.16666666666666666,
+        0.3333333333333333,
+        0.4999999999999999,
+        0
+      ],
+      "before": [
+        0
+      ],
+      "after": [],
+      "sum": 0.9999999999999999
+    },
+    {
+      "input": [
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "output": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "before": [
+        0
+      ],
+      "after": [],
+      "sum": 1
+    },
+    {
+      "input": [
+        0.9,
+        0.2,
+        0.001,
+        0.001
+      ],
+      "output": [
+        0.8166969147005446,
+        0.1814882032667877,
+        0.0009074410163339384,
+        0.0009074410163339384
+      ],
+      "before": [
+        0
+      ],
+      "after": [],
+      "sum": 1.0000000000000002
+    },
+    {
+      "input": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rejected": "NO_INFLUENCE"
+    },
+    {
+      "input": [
+        "NaN",
+        0,
+        0,
+        0
+      ],
+      "rejected": "NON_FINITE_WEIGHT"
+    },
+    {
+      "input": [
+        "Infinity",
+        0,
+        0,
+        0
+      ],
+      "rejected": "NON_FINITE_WEIGHT"
+    },
+    {
+      "input": [
+        1.2,
+        -0.2,
+        0,
+        0
+      ],
+      "rejected": "WEIGHT_OUT_OF_RANGE"
+    },
+    {
+      "input": [
+        -0.1,
+        0.1,
+        0,
+        0
+      ],
+      "rejected": "WEIGHT_OUT_OF_RANGE"
+    },
+    {
+      "input": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "rejected": "INVALID_WEIGHT_LENGTH"
+    },
+    {
+      "input": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "output": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "before": [],
+      "after": [],
+      "sum": 1
+    }
+  ],
+  "malformedAdj": [
+    [
+      1
+    ],
+    [
+      0
+    ],
+    [
+      3
+    ],
+    [
+      2
+    ]
+  ],
+  "models": [
+    {
+      "rig": "bird",
+      "mesh": 0,
+      "primitive": 0,
+      "vertices": 1797,
+      "triangles": 2166,
+      "activeSlots": [
+        0,
+        371,
+        557,
+        524,
+        345
+      ],
+      "maxError": 1.1827796697616577e-7,
+      "invalid": 0,
+      "duplicates": 0,
+      "legacyCorrects": 0,
+      "legacyLeftover": 0,
+      "adjacencyLinks": 7832
+    },
+    {
+      "rig": "dragon",
+      "mesh": 0,
+      "primitive": 0,
+      "vertices": 2905,
+      "triangles": 3498,
+      "activeSlots": [
+        0,
+        538,
+        1447,
+        425,
+        495
+      ],
+      "maxError": 1.0937219485640526e-7,
+      "invalid": 0,
+      "duplicates": 0,
+      "legacyCorrects": 0,
+      "legacyLeftover": 0,
+      "adjacencyLinks": 12462
+    },
+    {
+      "rig": "fox",
+      "mesh": 0,
+      "primitive": 0,
+      "vertices": 1250,
+      "triangles": 1654,
+      "activeSlots": [
+        0,
+        85,
+        449,
+        310,
+        406
+      ],
+      "maxError": 1.3364478945732117e-7,
+      "invalid": 0,
+      "duplicates": 0,
+      "legacyCorrects": 0,
+      "legacyLeftover": 0,
+      "adjacencyLinks": 5718
+    },
+    {
+      "rig": "horse",
+      "mesh": 0,
+      "primitive": 0,
+      "vertices": 2146,
+      "triangles": 3414,
+      "activeSlots": [
+        0,
+        281,
+        702,
+        672,
+        491
+      ],
+      "maxError": 1.0686926543712616e-7,
+      "invalid": 0,
+      "duplicates": 0,
+      "legacyCorrects": 0,
+      "legacyLeftover": 0,
+      "adjacencyLinks": 11098
+    },
+    {
+      "rig": "human",
+      "mesh": 0,
+      "primitive": 0,
+      "vertices": 7399,
+      "triangles": 13757,
+      "activeSlots": [
+        0,
+        2677,
+        3600,
+        450,
+        672
+      ],
+      "maxError": 1.0803341865539551e-7,
+      "invalid": 0,
+      "duplicates": 0,
+      "legacyCorrects": 0,
+      "legacyLeftover": 0,
+      "adjacencyLinks": 42078
+    },
+    {
+      "rig": "kaiju",
+      "mesh": 0,
+      "primitive": 0,
+      "vertices": 1561,
+      "triangles": 2318,
+      "activeSlots": [
+        0,
+        166,
+        539,
+        403,
+        453
+      ],
+      "maxError": 9.499490261077881e-8,
+      "invalid": 0,
+      "duplicates": 0,
+      "legacyCorrects": 0,
+      "legacyLeftover": 0,
+      "adjacencyLinks": 7724
+    },
+    {
+      "rig": "shark",
+      "mesh": 0,
+      "primitive": 0,
+      "vertices": 1936,
+      "triangles": 3528,
+      "activeSlots": [
+        0,
+        67,
+        440,
+        553,
+        876
+      ],
+      "maxError": 1.1548399925231934e-7,
+      "invalid": 0,
+      "duplicates": 0,
+      "legacyCorrects": 0,
+      "legacyLeftover": 0,
+      "adjacencyLinks": 10924
+    },
+    {
+      "rig": "shark",
+      "mesh": 1,
+      "primitive": 0,
+      "vertices": 1578,
+      "triangles": 3048,
+      "activeSlots": [
+        0,
+        0,
+        550,
+        400,
+        628
+      ],
+      "maxError": 9.872019290924072e-8,
+      "invalid": 0,
+      "duplicates": 0,
+      "legacyCorrects": 0,
+      "legacyLeftover": 0,
+      "adjacencyLinks": 9144
+    },
+    {
+      "rig": "snake",
+      "mesh": 0,
+      "primitive": 0,
+      "vertices": 995,
+      "triangles": 1130,
+      "activeSlots": [
+        0,
+        41,
+        714,
+        104,
+        136
+      ],
+      "maxError": 8.638016879558563e-8,
+      "invalid": 0,
+      "duplicates": 0,
+      "legacyCorrects": 0,
+      "legacyLeftover": 0,
+      "adjacencyLinks": 4146
+    },
+    {
+      "rig": "spider",
+      "mesh": 0,
+      "primitive": 0,
+      "vertices": 924,
+      "triangles": 1600,
+      "activeSlots": [
+        0,
+        332,
+        388,
+        92,
+        112
+      ],
+      "maxError": 1.043081283569336e-7,
+      "invalid": 0,
+      "duplicates": 0,
+      "legacyCorrects": 0,
+      "legacyLeftover": 0,
+      "adjacencyLinks": 5036
+    }
+  ]
+}

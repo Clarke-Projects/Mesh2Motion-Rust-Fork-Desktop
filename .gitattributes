@@ -1,0 +1,133 @@
+# Byte-exact frozen reference files and source-hash provenance preserve their current Git bytes on every OS.
+# Historical CRLF source witnesses use -text to retain their actual pinned bytes.
+/crates/m2m-glb-scene/tests/fixtures/reference-quaternion-source-results.jsonl text eol=lf
+/crates/m2m-rig-catalog/data/AssetManifest.original.ts.txt text eol=lf
+/crates/m2m-skin-core/tests/fixtures/RigConfig.original.ts.txt text eol=lf
+/crates/m2m-skin-core/tests/fixtures/BoneClassifier.original.ts.txt text eol=lf
+/crates/m2m-skin-core/tests/fixtures/HeadWeightCorrector.original.ts.txt -text
+/crates/m2m-skin-core/tests/fixtures/WeightNormalizer.original.ts.txt text eol=lf
+/native-assets/assets/manifest.json text eol=lf
+/crates/m2m-document/tests/fixtures/clip-import-oracle.json text eol=lf
+/crates/m2m-document/tests/fixtures/conventions-oracle.json text eol=lf
+/crates/m2m-document/tests/fixtures/conversion-oracle.json text eol=lf
+/crates/m2m-document/tests/fixtures/create-oracle.json text eol=lf
+/crates/m2m-document/tests/fixtures/frame-schedule-oracle.json text eol=lf
+/crates/m2m-document/tests/fixtures/js-wire-digest-oracle.json text eol=lf
+/crates/m2m-document/tests/fixtures/rig-identity-oracle.json text eol=lf
+/crates/m2m-document/tests/fixtures/owned-animation-documents/current.animation-document.json text eol=lf
+/crates/m2m-document/tests/fixtures/owned-animation-documents/legacy-compatible.animation-document.json text eol=lf
+/crates/m2m-document/tests/fixtures/owned-animation-documents/legacy.animation-document.json text eol=lf
+/crates/m2m-glb-scene/tests/fixtures/dynamic-morph-oracle.json text eol=lf
+/crates/m2m-glb-scene/tests/fixtures/wolf3d-morph-oracle.json text eol=lf
+/crates/m2m-glb/tests/fixtures/meshopt-quaternion-oracle.tsv text eol=lf
+/crates/m2m-remix/tests/fixtures/composer-real-sources.json text eol=lf
+/crates/m2m-remix/tests/fixtures/three-remix.json text eol=lf
+/crates/m2m-scene-render-plan/tests/fixtures/direction-oracle.json text eol=lf
+/crates/m2m-scene/tests/fixtures/skeleton-finalization-trs.txt text eol=lf
+/crates/m2m-scene/tests/fixtures/skeleton-translation-oracle.txt text eol=lf
+/crates/m2m-skin-core/tests/fixtures/bone-classifier-oracle.tsv text eol=lf
+/crates/m2m-skin-core/tests/fixtures/bone-midpoint-oracle.tsv text eol=lf
+/crates/m2m-skin-core/tests/fixtures/extremity-correction-oracle.json text eol=lf
+/crates/m2m-skin-core/tests/fixtures/head-weight-corrector-oracle.tsv text eol=lf
+/crates/m2m-skin-core/tests/fixtures/smoother-adjacency-oracle.json text eol=lf
+/crates/m2m-skin-core/tests/fixtures/smoother-grouping-oracle.json text eol=lf
+/crates/m2m-skin-core/tests/fixtures/smoother-kernel-oracle.json text eol=lf
+/crates/m2m-skin-core/tests/fixtures/weight-calculator-oracle.tsv text eol=lf
+/crates/m2m-skin-core/tests/fixtures/weight-normalizer-oracle.json text eol=lf
+/crates/m2m-retarget-map/tests/fixtures/ts-oracle.json text eol=lf
+/crates/m2m-retarget-map/tests/fixtures/hand-bone-oracle.json text eol=lf
+
+/crates/m2m-observation-geometry/tests/fixtures/three-geometry.json text eol=lf
+/crates/m2m-observation-geometry/tests/fixtures/three-rig-frame.json text eol=lf
+
+/crates/m2m-skin-core/tests/fixtures/ExtremityWeightCorrector.original.ts.txt text eol=lf
+
+/crates/m2m-skin-core/tests/fixtures/WeightCalculator.original.ts.txt text eol=lf
+
+/crates/m2m-skin-core/tests/fixtures/WeightSmoother.original.ts.txt text eol=lf
+
+/crates/m2m-skin-core/tests/fixtures/SkinningAlgorithm.original.ts.txt text eol=lf
+/crates/m2m-skin-core/tests/fixtures/skinning-pipeline-synthetic-oracle.tsv text eol=lf
+
+/crates/m2m-skin-core/tests/fixtures/VertexAdjacency.original.ts.txt text eol=lf
+/crates/m2m-skin-core/tests/fixtures/paint-adjacency-oracle.json text eol=lf
+
+/crates/m2m-skin-core/tests/fixtures/WeightPaintManager.original.ts.txt text eol=lf
+/crates/m2m-skin-core/tests/fixtures/paint-mirror-oracle.json text eol=lf
+/crates/m2m-skin-core/tests/fixtures/paint-normalization-oracle.json text eol=lf
+/crates/m2m-skin-core/tests/fixtures/paint-influence-oracle.json text eol=lf
+/crates/m2m-skin-core/tests/fixtures/paint-smooth-oracle.json text eol=lf
+/crates/m2m-skin-core/tests/fixtures/paint-slots-oracle.json text eol=lf
+/crates/m2m-skin-core/tests/fixtures/Utilities.paint-names.original.ts.txt text eol=lf
+/crates/m2m-skin-core/tests/fixtures/StepEditSkeleton.paint-names.original.ts.txt text eol=lf
+/crates/m2m-skin-core/tests/fixtures/paint-names-oracle.json text eol=lf
+/crates/m2m-skin-core/tests/fixtures/WeightPaintBrush.original.ts.txt text eol=lf
+/crates/m2m-skin-core/tests/fixtures/paint-brush-oracle.json text eol=lf
+/crates/m2m-skin-core/tests/fixtures/StepWeightPainting.paint-controls.original.ts.txt text eol=lf
+/crates/m2m-skin-core/tests/fixtures/Utilities.paint-controls.original.ts.txt text eol=lf
+/crates/m2m-skin-core/tests/fixtures/WeightPaintEditTools.original.ts.txt text eol=lf
+/crates/m2m-skin-core/tests/fixtures/paint-controls-oracle.json text eol=lf
+/crates/m2m-rig-catalog/data/HandHelper.original.ts.txt text eol=lf
+/crates/m2m-rig-catalog/tests/fixtures/hand-helper-hierarchy-oracle.json text eol=lf
+/crates/m2m-document/tests/fixtures/ModelAnalysisReport.original.ts.txt text eol=lf
+/crates/m2m-document/tests/fixtures/model-analysis-number-exact-oracle.json text eol=lf
+/crates/m2m-document/tests/fixtures/ModelAnalysisReport.diagnostics.original.ts.txt text eol=lf
+/crates/m2m-document/tests/fixtures/model-analysis-diagnostics-exact-oracle.json text eol=lf
+/crates/m2m-skin-core/tests/fixtures/StepWeightPainting.picker-heat.original.ts.txt text eol=lf
+/crates/m2m-skin-core/tests/fixtures/paint-picker-heat-oracle.json text eol=lf
+crates/m2m-skeleton-edit/tests/fixtures/UndoRedoSystem.original.ts.txt text eol=lf
+/crates/m2m-document/tests/fixtures/ImportArtifacts.original.ts.txt text eol=lf
+/crates/m2m-document/tests/fixtures/ModelAnalysisReport.presentation.original.ts.txt text eol=lf
+/crates/m2m-document/tests/fixtures/model_analysis_presentation_oracle_frozen.json text eol=lf
+/crates/m2m-document/tests/fixtures/ReplayLedger.original.ts.txt text eol=lf
+/crates/m2m-document/tests/fixtures/Authoring-types.original.ts.txt text eol=lf
+/crates/m2m-document/tests/fixtures/Authoring-dispatcher.original.ts.txt text eol=lf
+/crates/m2m-document/tests/fixtures/Authoring-attach.original.ts.txt text eol=lf
+/crates/m2m-document/tests/fixtures/PoseObservation-service.original.ts.txt text eol=lf
+/crates/m2m-document/tests/fixtures/PoseObservation-types.original.ts.txt text eol=lf
+/crates/m2m-retarget-map/tests/fixtures/bow-contact-kernel-oracle.json text eol=lf
+/crates/m2m-retarget-map/data/bow-contact-profiles.bin -text
+
+/crates/m2m-retarget-map/tests/fixtures/HumanChainConfig.original.ts.txt text eol=lf
+/crates/m2m-retarget-map/tests/fixtures/retarget_humanchainconfig_oracle_frozen.json text eol=lf
+
+/crates/m2m-retarget-map/tests/fixtures/AxisAdditive.original.ts.txt text eol=lf
+/crates/m2m-retarget-map/tests/fixtures/retarget_axis_additive_oracle.json text eol=lf
+
+/crates/m2m-rig-catalog/tests/fixtures/historicalRigEvidence.original.ts.txt text eol=lf
+/crates/m2m-rig-catalog/tests/fixtures/historical_evidence_frozen.json text eol=lf
+
+/crates/m2m-rig-catalog/tests/fixtures/rigSourceSpec.original.ts.txt text eol=lf
+/crates/m2m-rig-catalog/tests/fixtures/rig_source_spec_frozen.json text eol=lf
+
+/crates/m2m-rig-catalog/tests/fixtures/privateRigSourceQA.original.ts.txt text eol=lf
+
+/crates/m2m-document/tests/fixtures/keyframeEditor.original.ts.txt text eol=lf
+/crates/m2m-document/tests/fixtures/keyframe-editor-original-oracle.json text eol=lf
+
+# Public historical parity witnesses and explicit raw ASCII FBX files.
+/crates/m2m-document/tests/fixtures/owned-animation-documents/VALIDATION.json text eol=lf
+/crates/m2m-fbx-transfer/tests/fixtures/PUBLIC-FBX-PATH-NORMALIZATION.json text eol=lf
+/crates/fbx-loader/tests/fixtures/fixture-ascii-bind-twin.fbx -text
+/crates/fbx-loader/tests/fixtures/fixture-ascii-distinct-video-identity-twin.fbx -text
+/crates/fbx-loader/tests/fixtures/fixture-ascii-layered-twin.fbx -text
+/crates/fbx-loader/tests/fixtures/fixture-ascii-multi-uv-twin.fbx -text
+/crates/fbx-loader/tests/fixtures/fixture-ascii-transform-shared-twin.fbx -text
+/crates/m2m-fbx-transfer/tests/fixtures/ascii-layered-skin.fbx -text
+/crates/m2m-fbx-transfer/tests/fixtures/ascii-rotated-textured-skin.fbx -text
+/crates/m2m-fbx-transfer/tests/fixtures/ascii-static.fbx -text
+/crates/m2m-fbx-transfer/tests/fixtures/ascii-step.fbx -text
+/reference/legacy/oracle-source/PROVENANCE.json -text
+/reference/legacy/oracle-source/document/clipImport.ts.txt -text
+/reference/legacy/oracle-source/document/conventions.ts.txt -text
+/reference/legacy/oracle-source/document/conversion.ts.txt -text
+/reference/legacy/oracle-source/document/create.ts.txt -text
+/reference/legacy/oracle-source/document/poseEvaluation.ts.txt -text
+/reference/legacy/oracle-source/document/rigIdentity.ts.txt -text
+/reference/legacy/oracle-source/document/sha256.ts.txt -text
+/reference/legacy/oracle-source/document/types.ts.txt -text
+/reference/legacy/oracle-source/document/validation.ts.txt -text
+/reference/legacy/oracle-source/skin/BoneTransformState.ts.txt -text
+/reference/legacy/oracle-source/skin/IntersectionPointData.ts.txt -text
+/crates/m2m-document/tests/fixtures/evaluation-parity-v1.json -text
+/crates/m2m-document/tests/fixtures/validation-parity-v1.json -text

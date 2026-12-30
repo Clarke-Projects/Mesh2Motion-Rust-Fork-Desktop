@@ -1,0 +1,166 @@
+import { RigConfig } from '../RigConfig.ts'
+import { type SkeletonType } from '../enums/SkeletonType.ts'
+import { type AnimationDocument } from '../../animation-document/types.ts'
+import { type RigBoneCatalog } from '../../animation-document/liveRigAdapter.ts'
+import { HISTORICAL_RIG_EVIDENCE } from './historicalRigEvidence.ts'
+
+/** Internal preparation IDs, not new public MCP tool arguments. */
+export const REFERENCE_SOURCE_ID = 'reference' as const
+export const LEGACY_AUTHORING_SOURCE_ID = 'legacy-authoring-v1' as const
+
+interface SourceBase {
+  family: SkeletonType
+  model_file: string
+  label: string
+}
+
+export interface ReferenceSourceSpec extends SourceBase {
+  source_id: typeof REFERENCE_SOURCE_ID
+  recipe: 'template-rebind-v1'
+  template_file: string
+}
+
+export interface VariantSourceSpec extends SourceBase {
+  source_id: `variant/${string}`
+  recipe: 'embedded-skin-reparent-v1'
+  variation_id: string
+  // The actual Explore variation uses these playback adjustments, not a change
+  // to the embedded skin bind itself. They are explicitly selected, not inferred.
+  expand_arms: number
+  pelvis_position_scale: number
+}
+
+export interface LegacyAuthoringSourceSpec extends SourceBase {
+  source_id: typeof LEGACY_AUTHORING_SOURCE_ID
+  recipe: 'legacy-authoring-embedded-skin-v1'
+}
+
+export type RigSourceSpec = ReferenceSourceSpec | VariantSourceSpec | LegacyAuthoringSourceSpec
+
+interface AssetDigest {
+  path: string
+  sha256: string
+}
+
+type EvidenceFamily = keyof typeof HISTORICAL_RIG_EVIDENCE
+
+function evidence_for (family: string): (typeof HISTORICAL_RIG_EVIDENCE)[EvidenceFamily] | undefined {
+  if (!Object.prototype.hasOwnProperty.call(HISTORICAL_RIG_EVIDENCE, family)) return undefined
+  return HISTORICAL_RIG_EVIDENCE[family as EvidenceFamily]
+}
+
+/** Exact current family and explicit source choice. Never falls back to "base" or first variation. */
+export function resolve_rig_source (family: string, source_id: string): RigSourceSpec | undefined {
+  const rig = RigConfig.by_key(family)
+  if (rig === undefined) return undefined
+  if (source_id === REFERENCE_SOURCE_ID) {
+    return {
+      family: rig.skeleton_type, source_id: REFERENCE_SOURCE_ID, recipe: 'template-rebind-v1',
+      model_file: rig.model_file, template_file: rig.rig_file, label: `${rig.rig_display_name} reference`
+    }
+  }
+  if (source_id === LEGACY_AUTHORING_SOURCE_ID) {
+    const evidence = evidence_for(family)
+    if (evidence === undefined) return undefined
+    // Historical authoring did not apply variation playback offsets. Preserve
+    // the exact former concrete model path even if the current visual variant
+    // is renamed/reordered; historical byte proof is checked on staged load.
+    return {
+      family: rig.skeleton_type, source_id: LEGACY_AUTHORING_SOURCE_ID, recipe: 'legacy-authoring-embedded-skin-v1',
+      model_file: evidence.legacy_model.path, label: `${rig.rig_display_name} legacy New Animation (v1)`
+    }
+  }
+  if (!source_id.startsWith('variant/')) return undefined
+  const variation_id = source_id.slice('variant/'.length)
+  const variation = rig.model_variations.find(item => item.name === variation_id)
+  if (variation === undefined) return undefined
+  return {
+    family: rig.skeleton_type, source_id: `variant/${variation.name}`, recipe: 'embedded-skin-reparent-v1',
+    variation_id: variation.name, model_file: variation.model_file, label: variation.display_name,
+    expand_arms: variation.expandArms, pelvis_position_scale: variation.pelvis_position_scale
+  }
+}
+
+/** Only selectable current manifest variations plus the two explicit reference/legacy routes. */
+export function list_rig_sources (family: string): RigSourceSpec[] {
+  const rig = RigConfig.by_key(family)
+  if (rig === undefined) return []
+  const ids = [REFERENCE_SOURCE_ID, ...rig.model_variations.map(item => `variant/${item.name}`), LEGACY_AUTHORING_SOURCE_ID]
+  return ids.flatMap(id => {
+    const spec = resolve_rig_source(family, id)
+    return spec === undefined ? [] : [spec]
+  })
+}
+
+export interface HistoricalCandidate {
+  /** Expected identity from real historical observation, never from a caller-selected hash override. */
+  expected_fingerprint: string
+  expected_bone_count: number
+  source: ReferenceSourceSpec | LegacyAuthoringSourceSpec
+  assets: readonly AssetDigest[]
+}
+
+export type HistoricalResolution =
+  | { status: 'candidate', candidate: HistoricalCandidate }
+  | { status: 'unknown-identity' | 'source-unavailable' }
+
+/** Exact observed historical family + hash only. Unknown/custom saved rigs are not redirected. */
+export function resolve_historical_rig (family: string, fingerprint: string): HistoricalResolution {
+  const evidence = evidence_for(family)
+  if (evidence === undefined) return { status: 'unknown-identity' }
+  if (fingerprint === evidence.reference_fingerprint) {
+    const source = resolve_rig_source(family, REFERENCE_SOURCE_ID)
+    // If a future manifest changes this reference path, do not claim new
+    // geometry is the historical source. Historical files may require a pinned
+    // package; a missing legacy source is explicitly unavailable.
+    if (source?.source_id !== REFERENCE_SOURCE_ID || source.model_file !== evidence.reference_model.path || source.template_file !== evidence.reference_template.path) {
+      return { status: 'source-unavailable' }
+    }
+    return { status: 'candidate', candidate: { source, expected_fingerprint: fingerprint, expected_bone_count: evidence.bone_count, assets: [{ ...evidence.reference_model }, { ...evidence.reference_template }] } }
+  }
+  if (fingerprint === evidence.legacy_fingerprint) {
+    const source = resolve_rig_source(family, LEGACY_AUTHORING_SOURCE_ID)
+    if (source?.source_id !== LEGACY_AUTHORING_SOURCE_ID || source.model_file !== evidence.legacy_model.path) return { status: 'source-unavailable' }
+    return { status: 'candidate', candidate: { source, expected_fingerprint: fingerprint, expected_bone_count: evidence.bone_count, assets: [{ ...evidence.legacy_model }] } }
+  }
+  return { status: 'unknown-identity' }
+}
+
+export interface StagedHistoricalRig {
+  /** Actual source chosen and prepared by the application, not inferred from the saved name. */
+  source: RigSourceSpec
+  /** SHA-256 digests of the exact owned asset buffers used by the loader. */
+  asset_digests: ReadonlyMap<string, string>
+  /** Actual measured catalog (read_live_rig of staged Skeleton), never supplied by a saved document. */
+  catalog: RigBoneCatalog
+}
+
+export type HistoricalPreflight =
+  | { status: 'verified', candidate: HistoricalCandidate }
+  | { status: 'unknown-identity' | 'source-unavailable' | 'source-mismatch' | 'asset-mismatch' | 'live-identity-mismatch' | 'bone-topology-mismatch' }
+
+/**
+ * Identity-only preflight for an explicitly selected original rig. This does
+ * not open, rewrite or validate the authored document payload. On success the
+ * existing same-rig saved-open/validation still checks channels/rest values;
+ * on any failure retain the original document unchanged and allow export.
+ * No numeric tolerances, no topology remap, no saved-hash substitution.
+ */
+export function preflight_historical_rig (saved: Pick<AnimationDocument, 'rig' | 'bones'>, staged: StagedHistoricalRig): HistoricalPreflight {
+  const historical = resolve_historical_rig(saved.rig.identifier, saved.rig.fingerprint)
+  if (historical.status !== 'candidate') return { status: historical.status }
+  const { candidate } = historical
+  const a = candidate.source
+  const b = staged.source
+  if (a.family !== b.family || a.source_id !== b.source_id || a.recipe !== b.recipe || a.model_file !== b.model_file ||
+      (a.source_id === REFERENCE_SOURCE_ID && (b.source_id !== REFERENCE_SOURCE_ID || a.template_file !== b.template_file))) return { status: 'source-mismatch' }
+  if (candidate.assets.length !== staged.asset_digests.size || candidate.assets.some(asset => staged.asset_digests.get(asset.path) !== asset.sha256)) return { status: 'asset-mismatch' }
+  if (staged.catalog.rig.identifier !== saved.rig.identifier || staged.catalog.rig.fingerprint !== candidate.expected_fingerprint) return { status: 'live-identity-mismatch' }
+  if (saved.bones.length !== candidate.expected_bone_count || staged.catalog.bones.length !== candidate.expected_bone_count) return { status: 'bone-topology-mismatch' }
+  for (let index = 0; index < candidate.expected_bone_count; index++) {
+    const bone = saved.bones[index]
+    const live = staged.catalog.bones[index]
+    if (bone == null || live == null || bone.id !== live.id || bone.index !== index || live.index !== index || bone.parent_id !== live.parent_id || bone.display_name !== live.display_name) return { status: 'bone-topology-mismatch' }
+  }
+  return { status: 'verified', candidate }
+}

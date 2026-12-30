@@ -1,0 +1,51 @@
+{
+  "generic-static-rate-ntsc-drop.fbx": {
+    "mode": 8,
+    "raw_custom": 24.0,
+    "blender_fps": 30,
+    "blender_fps_base": 1.0010000467300415,
+    "expected": 29.970029970029973
+  },
+  "generic-static-rate-ntsc.fbx": {
+    "mode": 9,
+    "raw_custom": 24.0,
+    "blender_fps": 30,
+    "blender_fps_base": 1.0010000467300415,
+    "expected": 29.970029970029973
+  },
+  "generic-static-rate-film-ntsc.fbx": {
+    "mode": 13,
+    "raw_custom": 24.0,
+    "blender_fps": 24,
+    "blender_fps_base": 1.0010000467300415,
+    "expected": 23.976023976023978
+  },
+  "generic-static-rate-ntsc60.fbx": {
+    "mode": 17,
+    "raw_custom": 24.0,
+    "blender_fps": 60,
+    "blender_fps_base": 1.0010000467300415,
+    "expected": 59.940059940059946
+  },
+  "generic-static-rate-custom-decimal.fbx": {
+    "mode": 14,
+    "raw_custom": 25.5,
+    "blender_fps": 26,
+    "blender_fps_base": 1.0196079015731812,
+    "expected": 25.5
+  },
+  "generic-static-rate-ntsc120.fbx": {
+    "mode": 18,
+    "raw_custom": 120.0,
+    "blender_fps": 120,
+    "blender_fps_base": 1.0010000467300415,
+    "expected": 119.88011988011989
+  },
+  "generic-static-rate-unsupported-mode19.fbx": {
+    "mode": 19,
+    "raw_custom": 24.0,
+    "blender_fps": 24,
+    "blender_fps_base": 1.0,
+    "expected": 24.0
+  }
+}

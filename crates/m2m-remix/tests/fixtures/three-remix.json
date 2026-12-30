@@ -1,0 +1,4506 @@
+{
+  "composer_sha256": "b88633fd202ee66096f90b622a3c8d2ded5cda8bf99ec0d3319f17bd2bf8cec5",
+  "frame_schedule_sha256": "118bc34bc63ebd091448c22cbb7714964d8e2f3da803db567b20ac129bbb59a6",
+  "three_revision": "187",
+  "rig": {
+    "identifier": "human",
+    "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "bones": [
+      {
+        "id": "human:bone:000",
+        "display_name": "root",
+        "index": 0,
+        "parent_id": null
+      },
+      {
+        "id": "human:bone:001",
+        "display_name": "pelvis",
+        "index": 1,
+        "parent_id": "human:bone:000"
+      },
+      {
+        "id": "human:bone:002",
+        "display_name": "spine_01",
+        "index": 2,
+        "parent_id": "human:bone:001"
+      },
+      {
+        "id": "human:bone:003",
+        "display_name": "upperarm_l",
+        "index": 3,
+        "parent_id": "human:bone:002"
+      },
+      {
+        "id": "human:bone:004",
+        "display_name": "thigh_l",
+        "index": 4,
+        "parent_id": "human:bone:001"
+      },
+      {
+        "id": "human:bone:005",
+        "display_name": "calf_l",
+        "index": 5,
+        "parent_id": "human:bone:004"
+      }
+    ],
+    "rest": [
+      {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "upper_root": "human:bone:002",
+  "fixtures": [
+    {
+      "name": "fractional-duration-shortest-arc",
+      "fps": 10,
+      "upper": {
+        "rig": {
+          "identifier": "human",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bones": [
+            {
+              "id": "human:bone:000",
+              "display_name": "root",
+              "index": 0,
+              "parent_id": null
+            },
+            {
+              "id": "human:bone:001",
+              "display_name": "pelvis",
+              "index": 1,
+              "parent_id": "human:bone:000"
+            },
+            {
+              "id": "human:bone:002",
+              "display_name": "spine_01",
+              "index": 2,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:003",
+              "display_name": "upperarm_l",
+              "index": 3,
+              "parent_id": "human:bone:002"
+            },
+            {
+              "id": "human:bone:004",
+              "display_name": "thigh_l",
+              "index": 4,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:005",
+              "display_name": "calf_l",
+              "index": 5,
+              "parent_id": "human:bone:004"
+            }
+          ],
+          "rest": [
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "duration": 1.04,
+        "tracks": [
+          {
+            "bone_id": "human:bone:002",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0,
+              0.3100000023841858,
+              1.0399999618530273
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              0.699999988079071,
+              1,
+              0,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "bone_id": "human:bone:003",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              1.0399999618530273
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              -0.7071067690849304,
+              0,
+              -0.7071067690849304
+            ]
+          },
+          {
+            "bone_id": "human:bone:000",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0,
+              1.0399999618530273
+            ],
+            "values": [
+              90,
+              0,
+              0,
+              91,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "rig": {
+          "identifier": "human",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bones": [
+            {
+              "id": "human:bone:000",
+              "display_name": "root",
+              "index": 0,
+              "parent_id": null
+            },
+            {
+              "id": "human:bone:001",
+              "display_name": "pelvis",
+              "index": 1,
+              "parent_id": "human:bone:000"
+            },
+            {
+              "id": "human:bone:002",
+              "display_name": "spine_01",
+              "index": 2,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:003",
+              "display_name": "upperarm_l",
+              "index": 3,
+              "parent_id": "human:bone:002"
+            },
+            {
+              "id": "human:bone:004",
+              "display_name": "thigh_l",
+              "index": 4,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:005",
+              "display_name": "calf_l",
+              "index": 5,
+              "parent_id": "human:bone:004"
+            }
+          ],
+          "rest": [
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "duration": 0.25,
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0,
+              0.25
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "bone_id": "human:bone:001",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0,
+              0.25
+            ],
+            "values": [
+              0,
+              1,
+              0,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "bone_id": "human:bone:002",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0,
+              0.25
+            ],
+            "values": [
+              80,
+              0,
+              0,
+              81,
+              0,
+              0
+            ]
+          },
+          {
+            "bone_id": "human:bone:004",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              0.25
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.0004999999655410647,
+              0,
+              0.9999998807907104
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "duration": 1.04,
+        "frame_times": [
+          0,
+          0.10000000149011612,
+          0.20000000298023224,
+          0.30000001192092896,
+          0.4000000059604645,
+          0.5,
+          0.6000000238418579,
+          0.699999988079071,
+          0.800000011920929,
+          0.8999999761581421,
+          1,
+          1.0399999618530273
+        ],
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.30000001192092896,
+              0.4000000059604645,
+              0.5,
+              0.6000000238418579,
+              0.699999988079071,
+              0.800000011920929,
+              0.8999999761581421,
+              1,
+              1.0399999618530273
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0.2884615361690521,
+              0,
+              0,
+              0.5769230723381042,
+              0,
+              0,
+              0.8653846383094788,
+              0,
+              0,
+              1.1538461446762085,
+              0,
+              0,
+              1.442307710647583,
+              0,
+              0,
+              1.7307692766189575,
+              0,
+              0,
+              2.019230842590332,
+              0,
+              0,
+              2.307692289352417,
+              0,
+              0,
+              2.596153736114502,
+              0,
+              0,
+              2.884615421295166,
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "bone_id": "human:bone:001",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.30000001192092896,
+              0.4000000059604645,
+              0.5,
+              0.6000000238418579,
+              0.699999988079071,
+              0.800000011920929,
+              0.8999999761581421,
+              1,
+              1.0399999618530273
+            ],
+            "values": [
+              0,
+              1,
+              0,
+              0,
+              1.0961538553237915,
+              0,
+              0,
+              1.192307710647583,
+              0,
+              0,
+              1.2884615659713745,
+              0,
+              0,
+              1.384615421295166,
+              0,
+              0,
+              1.4807692766189575,
+              0,
+              0,
+              1.576923131942749,
+              0,
+              0,
+              1.673076868057251,
+              0,
+              0,
+              1.7692307233810425,
+              0,
+              0,
+              1.865384578704834,
+              0,
+              0,
+              1.9615384340286255,
+              0,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "bone_id": "human:bone:004",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.30000001192092896,
+              0.4000000059604645,
+              0.5,
+              0.6000000238418579,
+              0.699999988079071,
+              0.800000011920929,
+              0.8999999761581421,
+              1,
+              1.0399999618530273
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.000048076919483719394,
+              0,
+              1,
+              0,
+              0.0000961538462433964,
+              0,
+              1,
+              0,
+              0.0001442307693650946,
+              0,
+              1,
+              0,
+              0.0001923076924867928,
+              0,
+              1,
+              0,
+              0.00024038460105657578,
+              0,
+              1,
+              0,
+              0.0002884615387301892,
+              0,
+              0.9999999403953552,
+              0,
+              0.0003365384472999722,
+              0,
+              0.9999999403953552,
+              0,
+              0.0003846153849735856,
+              0,
+              0.9999999403953552,
+              0,
+              0.0004326922644395381,
+              0,
+              0.9999998807907104,
+              0,
+              0.00048076920211315155,
+              0,
+              0.9999998807907104,
+              0,
+              0.0004999999655410647,
+              0,
+              0.9999998807907104
+            ]
+          },
+          {
+            "bone_id": "human:bone:002",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.30000001192092896,
+              0.4000000059604645,
+              0.5,
+              0.6000000238418579,
+              0.699999988079071,
+              0.800000011920929,
+              0.8999999761581421,
+              1,
+              1.0399999618530273
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              0.22580644488334656,
+              0.32258063554763794,
+              0,
+              0.4516128897666931,
+              0.6451612710952759,
+              0,
+              0.6774193644523621,
+              0.9677419662475586,
+              0,
+              1.1068493127822876,
+              0.8767123222351074,
+              0,
+              1.5589041709899902,
+              0.7397260069847107,
+              0,
+              2.0109591484069824,
+              0.602739691734314,
+              0,
+              2.4630136489868164,
+              0.4657534062862396,
+              0,
+              2.9150686264038086,
+              0.3287670612335205,
+              0,
+              3.3671233654022217,
+              0.19178080558776855,
+              0,
+              3.819178342819214,
+              0.054794471710920334,
+              0,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "bone_id": "human:bone:003",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.30000001192092896,
+              0.4000000059604645,
+              0.5,
+              0.6000000238418579,
+              0.699999988079071,
+              0.800000011920929,
+              0.8999999761581421,
+              1,
+              1.0399999618530273
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.07544729858636856,
+              0,
+              0.9971497654914856,
+              0,
+              0.1504645049571991,
+              0,
+              0.9886153936386108,
+              0,
+              0.22462402284145355,
+              0,
+              0.9744455218315125,
+              0,
+              0.2975030541419983,
+              0,
+              0.9547208547592163,
+              0,
+              0.3686862289905548,
+              0,
+              0.9295539259910583,
+              0,
+              0.43776774406433105,
+              0,
+              0.8990880846977234,
+              0,
+              0.5043537616729736,
+              0,
+              0.8634971380233765,
+              0,
+              0.5680647492408752,
+              0,
+              0.8229838609695435,
+              0,
+              0.6285375356674194,
+              0,
+              0.777779221534729,
+              0,
+              0.6854274272918701,
+              0,
+              0.7281409502029419,
+              0,
+              -0.7071067690849304,
+              0,
+              -0.7071067690849304
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "zero-pose-and-discrete-grid",
+      "fps": 10,
+      "upper": {
+        "rig": {
+          "identifier": "human",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bones": [
+            {
+              "id": "human:bone:000",
+              "display_name": "root",
+              "index": 0,
+              "parent_id": null
+            },
+            {
+              "id": "human:bone:001",
+              "display_name": "pelvis",
+              "index": 1,
+              "parent_id": "human:bone:000"
+            },
+            {
+              "id": "human:bone:002",
+              "display_name": "spine_01",
+              "index": 2,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:003",
+              "display_name": "upperarm_l",
+              "index": 3,
+              "parent_id": "human:bone:002"
+            },
+            {
+              "id": "human:bone:004",
+              "display_name": "thigh_l",
+              "index": 4,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:005",
+              "display_name": "calf_l",
+              "index": 5,
+              "parent_id": "human:bone:004"
+            }
+          ],
+          "rest": [
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "duration": 0,
+        "tracks": [
+          {
+            "bone_id": "human:bone:002",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0
+            ],
+            "values": [
+              0,
+              0.19866932928562164,
+              0,
+              0.9800665974617004
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "rig": {
+          "identifier": "human",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bones": [
+            {
+              "id": "human:bone:000",
+              "display_name": "root",
+              "index": 0,
+              "parent_id": null
+            },
+            {
+              "id": "human:bone:001",
+              "display_name": "pelvis",
+              "index": 1,
+              "parent_id": "human:bone:000"
+            },
+            {
+              "id": "human:bone:002",
+              "display_name": "spine_01",
+              "index": 2,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:003",
+              "display_name": "upperarm_l",
+              "index": 3,
+              "parent_id": "human:bone:002"
+            },
+            {
+              "id": "human:bone:004",
+              "display_name": "thigh_l",
+              "index": 4,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:005",
+              "display_name": "calf_l",
+              "index": 5,
+              "parent_id": "human:bone:004"
+            }
+          ],
+          "rest": [
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "duration": 0.35,
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "position",
+            "mode": "step",
+            "times": [
+              0,
+              0.1599999964237213,
+              0.3499999940395355
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              1,
+              2,
+              3,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "bone_id": "human:bone:004",
+            "property": "scale",
+            "mode": "linear",
+            "times": [
+              0,
+              0.3499999940395355
+            ],
+            "values": [
+              1,
+              1,
+              1,
+              2,
+              1.5,
+              0.5
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "duration": 0.35,
+        "frame_times": [
+          0,
+          0.10000000149011612,
+          0.20000000298023224,
+          0.30000001192092896,
+          0.3499999940395355
+        ],
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "position",
+            "mode": "step",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.30000001192092896,
+              0.3499999940395355
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              2,
+              3,
+              1,
+              2,
+              3,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "bone_id": "human:bone:004",
+            "property": "scale",
+            "mode": "linear",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.30000001192092896,
+              0.3499999940395355
+            ],
+            "values": [
+              1,
+              1,
+              1,
+              1.2857142686843872,
+              1.1428571939468384,
+              0.8571428656578064,
+              1.5714285373687744,
+              1.2857142686843872,
+              0.7142857313156128,
+              1.8571429252624512,
+              1.4285714626312256,
+              0.5714285373687744,
+              2,
+              1.5,
+              0.5
+            ]
+          },
+          {
+            "bone_id": "human:bone:002",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.30000001192092896,
+              0.3499999940395355
+            ],
+            "values": [
+              0,
+              0.19866932928562164,
+              0,
+              0.9800665974617004,
+              0,
+              0.19866932928562164,
+              0,
+              0.9800665974617004,
+              0,
+              0.19866932928562164,
+              0,
+              0.9800665974617004,
+              0,
+              0.19866932928562164,
+              0,
+              0.9800665974617004,
+              0,
+              0.19866932928562164,
+              0,
+              0.9800665974617004
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "both-static",
+      "fps": 60,
+      "upper": {
+        "rig": {
+          "identifier": "human",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bones": [
+            {
+              "id": "human:bone:000",
+              "display_name": "root",
+              "index": 0,
+              "parent_id": null
+            },
+            {
+              "id": "human:bone:001",
+              "display_name": "pelvis",
+              "index": 1,
+              "parent_id": "human:bone:000"
+            },
+            {
+              "id": "human:bone:002",
+              "display_name": "spine_01",
+              "index": 2,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:003",
+              "display_name": "upperarm_l",
+              "index": 3,
+              "parent_id": "human:bone:002"
+            },
+            {
+              "id": "human:bone:004",
+              "display_name": "thigh_l",
+              "index": 4,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:005",
+              "display_name": "calf_l",
+              "index": 5,
+              "parent_id": "human:bone:004"
+            }
+          ],
+          "rest": [
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "duration": 0,
+        "tracks": [
+          {
+            "bone_id": "human:bone:002",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0
+            ],
+            "values": [
+              3,
+              2,
+              1
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "rig": {
+          "identifier": "human",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bones": [
+            {
+              "id": "human:bone:000",
+              "display_name": "root",
+              "index": 0,
+              "parent_id": null
+            },
+            {
+              "id": "human:bone:001",
+              "display_name": "pelvis",
+              "index": 1,
+              "parent_id": "human:bone:000"
+            },
+            {
+              "id": "human:bone:002",
+              "display_name": "spine_01",
+              "index": 2,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:003",
+              "display_name": "upperarm_l",
+              "index": 3,
+              "parent_id": "human:bone:002"
+            },
+            {
+              "id": "human:bone:004",
+              "display_name": "thigh_l",
+              "index": 4,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:005",
+              "display_name": "calf_l",
+              "index": 5,
+              "parent_id": "human:bone:004"
+            }
+          ],
+          "rest": [
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "duration": 0,
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0
+            ],
+            "values": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "duration": 0,
+        "frame_times": [
+          0
+        ],
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0
+            ],
+            "values": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "bone_id": "human:bone:002",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0
+            ],
+            "values": [
+              3,
+              2,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "endpoint-rounds-up",
+      "fps": 10,
+      "upper": {
+        "rig": {
+          "identifier": "human",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bones": [
+            {
+              "id": "human:bone:000",
+              "display_name": "root",
+              "index": 0,
+              "parent_id": null
+            },
+            {
+              "id": "human:bone:001",
+              "display_name": "pelvis",
+              "index": 1,
+              "parent_id": "human:bone:000"
+            },
+            {
+              "id": "human:bone:002",
+              "display_name": "spine_01",
+              "index": 2,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:003",
+              "display_name": "upperarm_l",
+              "index": 3,
+              "parent_id": "human:bone:002"
+            },
+            {
+              "id": "human:bone:004",
+              "display_name": "thigh_l",
+              "index": 4,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:005",
+              "display_name": "calf_l",
+              "index": 5,
+              "parent_id": "human:bone:004"
+            }
+          ],
+          "rest": [
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "duration": 1.06,
+        "tracks": [
+          {
+            "bone_id": "human:bone:002",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0,
+              1.059999942779541
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "rig": {
+          "identifier": "human",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bones": [
+            {
+              "id": "human:bone:000",
+              "display_name": "root",
+              "index": 0,
+              "parent_id": null
+            },
+            {
+              "id": "human:bone:001",
+              "display_name": "pelvis",
+              "index": 1,
+              "parent_id": "human:bone:000"
+            },
+            {
+              "id": "human:bone:002",
+              "display_name": "spine_01",
+              "index": 2,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:003",
+              "display_name": "upperarm_l",
+              "index": 3,
+              "parent_id": "human:bone:002"
+            },
+            {
+              "id": "human:bone:004",
+              "display_name": "thigh_l",
+              "index": 4,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:005",
+              "display_name": "calf_l",
+              "index": 5,
+              "parent_id": "human:bone:004"
+            }
+          ],
+          "rest": [
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "duration": 0.04,
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0,
+              0.03999999910593033
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "duration": 1.06,
+        "frame_times": [
+          0,
+          0.10000000149011612,
+          0.20000000298023224,
+          0.30000001192092896,
+          0.4000000059604645,
+          0.5,
+          0.6000000238418579,
+          0.699999988079071,
+          0.800000011920929,
+          0.8999999761581421,
+          1,
+          1.059999942779541
+        ],
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.30000001192092896,
+              0.4000000059604645,
+              0.5,
+              0.6000000238418579,
+              0.699999988079071,
+              0.800000011920929,
+              0.8999999761581421,
+              1,
+              1.059999942779541
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              0.37735849618911743,
+              0.471698135137558,
+              0.5660377740859985,
+              0.7547169923782349,
+              0.943396270275116,
+              1.132075548171997,
+              1.132075548171997,
+              1.4150943756103516,
+              1.6981133222579956,
+              1.5094339847564697,
+              1.886792540550232,
+              2.264151096343994,
+              1.886792540550232,
+              2.3584907054901123,
+              2.830188751220703,
+              2.264151096343994,
+              2.830188751220703,
+              3.396226644515991,
+              2.641509532928467,
+              3.301886796951294,
+              3.962264060974121,
+              3.0188679695129395,
+              3.773585081100464,
+              4.528302192687988,
+              3.396226406097412,
+              4.245283126831055,
+              5.094339370727539,
+              3.773585081100464,
+              4.716981410980225,
+              5.660377502441406,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "bone_id": "human:bone:002",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.30000001192092896,
+              0.4000000059604645,
+              0.5,
+              0.6000000238418579,
+              0.699999988079071,
+              0.800000011920929,
+              0.8999999761581421,
+              1,
+              1.059999942779541
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              0.09433963149785995,
+              0.1886792629957199,
+              0.28301888704299927,
+              0.1886792629957199,
+              0.3773585259914398,
+              0.5660377740859985,
+              0.28301888704299927,
+              0.5660377740859985,
+              0.8490566611289978,
+              0.3773585259914398,
+              0.7547170519828796,
+              1.132075548171997,
+              0.471698135137558,
+              0.943396270275116,
+              1.4150943756103516,
+              0.5660377740859985,
+              1.132075548171997,
+              1.6981133222579956,
+              0.6603773832321167,
+              1.3207547664642334,
+              1.98113214969635,
+              0.7547170519828796,
+              1.5094341039657593,
+              2.264151096343994,
+              0.849056601524353,
+              1.698113203048706,
+              2.5471699237823486,
+              0.943396270275116,
+              1.886792540550232,
+              2.830188751220703,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "upright_fixtures": [
+    {
+      "name": "multiple-parents-fractional-existing-root",
+      "fps": 10,
+      "upper_root": "human:bone:003",
+      "chain": [
+        "human:bone:001",
+        "human:bone:002"
+      ],
+      "upper": {
+        "rig": {
+          "identifier": "human",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bones": [
+            {
+              "id": "human:bone:000",
+              "display_name": "root",
+              "index": 0,
+              "parent_id": null
+            },
+            {
+              "id": "human:bone:001",
+              "display_name": "pelvis",
+              "index": 1,
+              "parent_id": "human:bone:000"
+            },
+            {
+              "id": "human:bone:002",
+              "display_name": "spine_01",
+              "index": 2,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:003",
+              "display_name": "upperarm_l",
+              "index": 3,
+              "parent_id": "human:bone:002"
+            },
+            {
+              "id": "human:bone:004",
+              "display_name": "thigh_l",
+              "index": 4,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:005",
+              "display_name": "calf_l",
+              "index": 5,
+              "parent_id": "human:bone:004"
+            }
+          ],
+          "rest": [
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0.20845989984609956,
+                0,
+                0,
+                0.9780309147241483
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0.11474668839366382,
+                0.9933947843142158
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                -0.1543800992911434,
+                0,
+                0,
+                0.9880115307742399
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0.1345903110073483,
+                0,
+                0.9909013312045479
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "duration": 1.04,
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              1.0399999618530273
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              1,
+              0.7512804269790649,
+              0,
+              0,
+              0.6599831581115723
+            ]
+          },
+          {
+            "bone_id": "human:bone:001",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              1.0399999618530273
+            ],
+            "values": [
+              0,
+              0,
+              0.11474668979644775,
+              0.9933947920799255,
+              0,
+              0,
+              -0.4349655210971832,
+              -0.9004471302032471
+            ]
+          },
+          {
+            "bone_id": "human:bone:003",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              1.0399999618530273
+            ],
+            "values": [
+              0,
+              0.13459031283855438,
+              0,
+              0.9909013509750366,
+              0,
+              -0.5646424889564514,
+              0,
+              -0.8253356218338013
+            ]
+          },
+          {
+            "bone_id": "human:bone:003",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0,
+              1.0399999618530273
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "rig": {
+          "identifier": "human",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bones": [
+            {
+              "id": "human:bone:000",
+              "display_name": "root",
+              "index": 0,
+              "parent_id": null
+            },
+            {
+              "id": "human:bone:001",
+              "display_name": "pelvis",
+              "index": 1,
+              "parent_id": "human:bone:000"
+            },
+            {
+              "id": "human:bone:002",
+              "display_name": "spine_01",
+              "index": 2,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:003",
+              "display_name": "upperarm_l",
+              "index": 3,
+              "parent_id": "human:bone:002"
+            },
+            {
+              "id": "human:bone:004",
+              "display_name": "thigh_l",
+              "index": 4,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:005",
+              "display_name": "calf_l",
+              "index": 5,
+              "parent_id": "human:bone:004"
+            }
+          ],
+          "rest": [
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0.20845989984609956,
+                0,
+                0,
+                0.9780309147241483
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0.11474668839366382,
+                0.9933947843142158
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                -0.1543800992911434,
+                0,
+                0,
+                0.9880115307742399
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0.1345903110073483,
+                0,
+                0.9909013312045479
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "duration": 0.35,
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              0.3499999940395355
+            ],
+            "values": [
+              0.20845989882946014,
+              0,
+              0,
+              0.9780309200286865,
+              -0.681638777256012,
+              0,
+              0,
+              0.7316888570785522
+            ]
+          },
+          {
+            "bone_id": "human:bone:002",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              0.3499999940395355
+            ],
+            "values": [
+              -0.15438009798526764,
+              0,
+              0,
+              0.9880115389823914,
+              0.34289780259132385,
+              0,
+              0,
+              0.939372718334198
+            ]
+          },
+          {
+            "bone_id": "human:bone:001",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0,
+              0.3499999940395355
+            ],
+            "values": [
+              0,
+              1,
+              0,
+              0,
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "duration": 1.04,
+        "frame_times": [
+          0,
+          0.10000000149011612,
+          0.20000000298023224,
+          0.30000001192092896,
+          0.4000000059604645,
+          0.5,
+          0.6000000238418579,
+          0.699999988079071,
+          0.800000011920929,
+          0.8999999761581421,
+          1,
+          1.0399999618530273
+        ],
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.30000001192092896,
+              0.4000000059604645,
+              0.5,
+              0.6000000238418579,
+              0.699999988079071,
+              0.800000011920929,
+              0.8999999761581421,
+              1,
+              1.0399999618530273
+            ],
+            "values": [
+              0.20845989882946014,
+              0,
+              0,
+              0.9780309200286865,
+              0.11742078512907028,
+              0,
+              0,
+              0.9930822849273682,
+              0.02538187801837921,
+              0,
+              0,
+              0.999677836894989,
+              -0.06687315553426743,
+              0,
+              0,
+              0.9977614879608154,
+              -0.15855877101421356,
+              0,
+              0,
+              0.9873495697975159,
+              -0.2488943189382553,
+              0,
+              0,
+              0.9685306549072266,
+              -0.33711063861846924,
+              0,
+              0,
+              0.9414650201797485,
+              -0.4224565327167511,
+              0,
+              0,
+              0.906383216381073,
+              -0.5042054057121277,
+              0,
+              0,
+              0.8635838031768799,
+              -0.5816610455513,
+              0,
+              0,
+              0.8134312629699707,
+              -0.6541641354560852,
+              0,
+              0,
+              0.7563526034355164,
+              -0.681638777256012,
+              0,
+              0,
+              0.7316888570785522
+            ]
+          },
+          {
+            "bone_id": "human:bone:002",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.30000001192092896,
+              0.4000000059604645,
+              0.5,
+              0.6000000238418579,
+              0.699999988079071,
+              0.800000011920929,
+              0.8999999761581421,
+              1,
+              1.0399999618530273
+            ],
+            "values": [
+              -0.15438009798526764,
+              0,
+              0,
+              0.9880115389823914,
+              -0.10624141991138458,
+              0,
+              0,
+              0.9943403601646423,
+              -0.05785229429602623,
+              0,
+              0,
+              0.9983251690864563,
+              -0.009326780214905739,
+              0,
+              0,
+              0.999956488609314,
+              0.03922071307897568,
+              0,
+              0,
+              0.9992305636405945,
+              0.08767574280500412,
+              0,
+              0,
+              0.9961490631103516,
+              0.1359241008758545,
+              0,
+              0,
+              0.9907192587852478,
+              0.18385201692581177,
+              0,
+              0,
+              0.9829539656639099,
+              0.23134654760360718,
+              0,
+              0,
+              0.9728714227676392,
+              0.2782956659793854,
+              0,
+              0,
+              0.9604954719543457,
+              0.3245887756347656,
+              0,
+              0,
+              0.9458552598953247,
+              0.34289780259132385,
+              0,
+              0,
+              0.939372718334198
+            ]
+          },
+          {
+            "bone_id": "human:bone:001",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.30000001192092896,
+              0.4000000059604645,
+              0.5,
+              0.6000000238418579,
+              0.699999988079071,
+              0.800000011920929,
+              0.8999999761581421,
+              1,
+              1.0399999618530273
+            ],
+            "values": [
+              0,
+              1,
+              0,
+              0,
+              1.0961538553237915,
+              0,
+              0,
+              1.192307710647583,
+              0,
+              0,
+              1.2884615659713745,
+              0,
+              0,
+              1.384615421295166,
+              0,
+              0,
+              1.4807692766189575,
+              0,
+              0,
+              1.576923131942749,
+              0,
+              0,
+              1.673076868057251,
+              0,
+              0,
+              1.769230842590332,
+              0,
+              0,
+              1.865384578704834,
+              0,
+              0,
+              1.9615384340286255,
+              0,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "bone_id": "human:bone:003",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.30000001192092896,
+              0.4000000059604645,
+              0.5,
+              0.6000000238418579,
+              0.699999988079071,
+              0.800000011920929,
+              0.8999999761581421,
+              1,
+              1.0399999618530273
+            ],
+            "values": [
+              0,
+              0.13459031283855438,
+              0,
+              0.9909013509750366,
+              -0.053293194621801376,
+              0.17025212943553925,
+              0.021938927471637726,
+              0.9837137460708618,
+              -0.10833875834941864,
+              0.2077750414609909,
+              0.03981349244713783,
+              0.9713429808616638,
+              -0.16458936035633087,
+              0.24663811922073364,
+              0.0533408522605896,
+              0.9535380005836487,
+              -0.2214638590812683,
+              0.28628629446029663,
+              0.062303025275468826,
+              0.9301140904426575,
+              -0.27835553884506226,
+              0.3261384069919586,
+              0.06655094772577286,
+              0.9009566903114319,
+              -0.3346409797668457,
+              0.36559608578681946,
+              0.06600748747587204,
+              0.8660241961479187,
+              -0.3896888792514801,
+              0.4040527939796448,
+              0.060669299215078354,
+              0.8253503441810608,
+              -0.442869633436203,
+              0.440902978181839,
+              0.05060761049389839,
+              0.7790442705154419,
+              -0.493564248085022,
+              0.47555115818977356,
+              0.035967931151390076,
+              0.727290689945221,
+              -0.5411738753318787,
+              0.5074214935302734,
+              0.016968298703432083,
+              0.6703478693962097,
+              -0.5592251420021057,
+              0.5192680358886719,
+              0.00820992887020111,
+              0.646189272403717
+            ]
+          },
+          {
+            "bone_id": "human:bone:003",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.30000001192092896,
+              0.4000000059604645,
+              0.5,
+              0.6000000238418579,
+              0.699999988079071,
+              0.800000011920929,
+              0.8999999761581421,
+              1,
+              1.0399999618530273
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              0.09615384787321091,
+              0.19230769574642181,
+              0.2884615659713745,
+              0.19230769574642181,
+              0.38461539149284363,
+              0.576923131942749,
+              0.2884615659713745,
+              0.576923131942749,
+              0.8653846979141235,
+              0.38461539149284363,
+              0.7692307829856873,
+              1.153846263885498,
+              0.48076924681663513,
+              0.9615384936332703,
+              1.442307710647583,
+              0.576923131942749,
+              1.153846263885498,
+              1.730769395828247,
+              0.6730769276618958,
+              1.3461538553237915,
+              2.019230842590332,
+              0.7692307829856873,
+              1.5384615659713745,
+              2.307692527770996,
+              0.8653846383094788,
+              1.7307692766189575,
+              2.596153974533081,
+              0.9615384936332703,
+              1.9230769872665405,
+              2.884615421295166,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "missing-upper-root-static-nonidentity-rest",
+      "fps": 10,
+      "upper_root": "human:bone:003",
+      "chain": [
+        "human:bone:001",
+        "human:bone:002"
+      ],
+      "upper": {
+        "rig": {
+          "identifier": "human",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bones": [
+            {
+              "id": "human:bone:000",
+              "display_name": "root",
+              "index": 0,
+              "parent_id": null
+            },
+            {
+              "id": "human:bone:001",
+              "display_name": "pelvis",
+              "index": 1,
+              "parent_id": "human:bone:000"
+            },
+            {
+              "id": "human:bone:002",
+              "display_name": "spine_01",
+              "index": 2,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:003",
+              "display_name": "upperarm_l",
+              "index": 3,
+              "parent_id": "human:bone:002"
+            },
+            {
+              "id": "human:bone:004",
+              "display_name": "thigh_l",
+              "index": 4,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:005",
+              "display_name": "calf_l",
+              "index": 5,
+              "parent_id": "human:bone:004"
+            }
+          ],
+          "rest": [
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0.20845989984609956,
+                0,
+                0,
+                0.9780309147241483
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0.11474668839366382,
+                0.9933947843142158
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                -0.1543800992911434,
+                0,
+                0,
+                0.9880115307742399
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0.1345903110073483,
+                0,
+                0.9909013312045479
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "duration": 0,
+        "tracks": [
+          {
+            "bone_id": "human:bone:003",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0
+            ],
+            "values": [
+              3,
+              2,
+              1
+            ]
+          },
+          {
+            "bone_id": "human:bone:002",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0
+            ],
+            "values": [
+              0.30981647968292236,
+              0,
+              0,
+              0.950796365737915
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "rig": {
+          "identifier": "human",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bones": [
+            {
+              "id": "human:bone:000",
+              "display_name": "root",
+              "index": 0,
+              "parent_id": null
+            },
+            {
+              "id": "human:bone:001",
+              "display_name": "pelvis",
+              "index": 1,
+              "parent_id": "human:bone:000"
+            },
+            {
+              "id": "human:bone:002",
+              "display_name": "spine_01",
+              "index": 2,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:003",
+              "display_name": "upperarm_l",
+              "index": 3,
+              "parent_id": "human:bone:002"
+            },
+            {
+              "id": "human:bone:004",
+              "display_name": "thigh_l",
+              "index": 4,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:005",
+              "display_name": "calf_l",
+              "index": 5,
+              "parent_id": "human:bone:004"
+            }
+          ],
+          "rest": [
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0.20845989984609956,
+                0,
+                0,
+                0.9780309147241483
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0.11474668839366382,
+                0.9933947843142158
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                -0.1543800992911434,
+                0,
+                0,
+                0.9880115307742399
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0.1345903110073483,
+                0,
+                0.9909013312045479
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "duration": 0.25,
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              0.25
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              6.123234262925839e-17
+            ]
+          },
+          {
+            "bone_id": "human:bone:001",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              0.25
+            ],
+            "values": [
+              0,
+              0,
+              0.11474668979644775,
+              0.9933947920799255,
+              0,
+              0,
+              -0.34289780259132385,
+              0.939372718334198
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "duration": 0.25,
+        "frame_times": [
+          0,
+          0.10000000149011612,
+          0.20000000298023224,
+          0.25
+        ],
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.25
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5877852439880371,
+              0,
+              0.80901700258255,
+              0,
+              0.9510565400123596,
+              0,
+              0.30901697278022766,
+              0,
+              1,
+              0,
+              6.123234262925839e-17
+            ]
+          },
+          {
+            "bone_id": "human:bone:001",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.25
+            ],
+            "values": [
+              0,
+              0,
+              0.11474668979644775,
+              0.9933947920799255,
+              0,
+              0,
+              -0.07094036042690277,
+              0.997480571269989,
+              0,
+              0,
+              -0.2541802227497101,
+              0.9671568870544434,
+              0,
+              0,
+              -0.34289780259132385,
+              0.939372718334198
+            ]
+          },
+          {
+            "bone_id": "human:bone:003",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.25
+            ],
+            "values": [
+              3,
+              2,
+              1,
+              3,
+              2,
+              1,
+              3,
+              2,
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          {
+            "bone_id": "human:bone:003",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.25
+            ],
+            "values": [
+              0.4487656354904175,
+              0.11999645084142685,
+              0.060954105108976364,
+              0.8834561705589294,
+              0.41645345091819763,
+              0.14712128043174744,
+              0.24080896377563477,
+              0.8642528057098389,
+              0.36977511644363403,
+              0.16917096078395844,
+              0.41235679388046265,
+              0.8152357935905457,
+              0.341533899307251,
+              0.178047314286232,
+              0.49314936995506287,
+              0.7800368070602417
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "all-missing-rotations-zero-pose",
+      "fps": 60,
+      "upper_root": "human:bone:003",
+      "chain": [
+        "human:bone:001",
+        "human:bone:002"
+      ],
+      "upper": {
+        "rig": {
+          "identifier": "human",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bones": [
+            {
+              "id": "human:bone:000",
+              "display_name": "root",
+              "index": 0,
+              "parent_id": null
+            },
+            {
+              "id": "human:bone:001",
+              "display_name": "pelvis",
+              "index": 1,
+              "parent_id": "human:bone:000"
+            },
+            {
+              "id": "human:bone:002",
+              "display_name": "spine_01",
+              "index": 2,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:003",
+              "display_name": "upperarm_l",
+              "index": 3,
+              "parent_id": "human:bone:002"
+            },
+            {
+              "id": "human:bone:004",
+              "display_name": "thigh_l",
+              "index": 4,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:005",
+              "display_name": "calf_l",
+              "index": 5,
+              "parent_id": "human:bone:004"
+            }
+          ],
+          "rest": [
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0.20845989984609956,
+                0,
+                0,
+                0.9780309147241483
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0.11474668839366382,
+                0.9933947843142158
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                -0.1543800992911434,
+                0,
+                0,
+                0.9880115307742399
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0.1345903110073483,
+                0,
+                0.9909013312045479
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "duration": 0,
+        "tracks": [
+          {
+            "bone_id": "human:bone:003",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0
+            ],
+            "values": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "rig": {
+          "identifier": "human",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bones": [
+            {
+              "id": "human:bone:000",
+              "display_name": "root",
+              "index": 0,
+              "parent_id": null
+            },
+            {
+              "id": "human:bone:001",
+              "display_name": "pelvis",
+              "index": 1,
+              "parent_id": "human:bone:000"
+            },
+            {
+              "id": "human:bone:002",
+              "display_name": "spine_01",
+              "index": 2,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:003",
+              "display_name": "upperarm_l",
+              "index": 3,
+              "parent_id": "human:bone:002"
+            },
+            {
+              "id": "human:bone:004",
+              "display_name": "thigh_l",
+              "index": 4,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:005",
+              "display_name": "calf_l",
+              "index": 5,
+              "parent_id": "human:bone:004"
+            }
+          ],
+          "rest": [
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0.20845989984609956,
+                0,
+                0,
+                0.9780309147241483
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0.11474668839366382,
+                0.9933947843142158
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                -0.1543800992911434,
+                0,
+                0,
+                0.9880115307742399
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0.1345903110073483,
+                0,
+                0.9909013312045479
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "duration": 0,
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0
+            ],
+            "values": [
+              3,
+              2,
+              1
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "duration": 0,
+        "frame_times": [
+          0
+        ],
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0
+            ],
+            "values": [
+              3,
+              2,
+              1
+            ]
+          },
+          {
+            "bone_id": "human:bone:003",
+            "property": "position",
+            "mode": "linear",
+            "times": [
+              0
+            ],
+            "values": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "bone_id": "human:bone:003",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0
+            ],
+            "values": [
+              0,
+              0.13459031283855438,
+              0,
+              0.9909013509750366
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "direct-skeleton-child-root-excluded",
+      "fps": 10,
+      "upper_root": "human:bone:001",
+      "chain": [],
+      "upper": {
+        "rig": {
+          "identifier": "human",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bones": [
+            {
+              "id": "human:bone:000",
+              "display_name": "root",
+              "index": 0,
+              "parent_id": null
+            },
+            {
+              "id": "human:bone:001",
+              "display_name": "pelvis",
+              "index": 1,
+              "parent_id": "human:bone:000"
+            },
+            {
+              "id": "human:bone:002",
+              "display_name": "spine_01",
+              "index": 2,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:003",
+              "display_name": "upperarm_l",
+              "index": 3,
+              "parent_id": "human:bone:002"
+            },
+            {
+              "id": "human:bone:004",
+              "display_name": "thigh_l",
+              "index": 4,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:005",
+              "display_name": "calf_l",
+              "index": 5,
+              "parent_id": "human:bone:004"
+            }
+          ],
+          "rest": [
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0.20845989984609956,
+                0,
+                0,
+                0.9780309147241483
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0.11474668839366382,
+                0.9933947843142158
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                -0.1543800992911434,
+                0,
+                0,
+                0.9880115307742399
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0.1345903110073483,
+                0,
+                0.9909013312045479
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "duration": 1.06,
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              1.059999942779541
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.8414709568023682,
+              0,
+              0.5403022766113281
+            ]
+          },
+          {
+            "bone_id": "human:bone:001",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              1.059999942779541
+            ],
+            "values": [
+              0,
+              0,
+              0.11474668979644775,
+              0.9933947920799255,
+              0,
+              0,
+              -0.32876917719841003,
+              -0.9444103240966797
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "rig": {
+          "identifier": "human",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bones": [
+            {
+              "id": "human:bone:000",
+              "display_name": "root",
+              "index": 0,
+              "parent_id": null
+            },
+            {
+              "id": "human:bone:001",
+              "display_name": "pelvis",
+              "index": 1,
+              "parent_id": "human:bone:000"
+            },
+            {
+              "id": "human:bone:002",
+              "display_name": "spine_01",
+              "index": 2,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:003",
+              "display_name": "upperarm_l",
+              "index": 3,
+              "parent_id": "human:bone:002"
+            },
+            {
+              "id": "human:bone:004",
+              "display_name": "thigh_l",
+              "index": 4,
+              "parent_id": "human:bone:001"
+            },
+            {
+              "id": "human:bone:005",
+              "display_name": "calf_l",
+              "index": 5,
+              "parent_id": "human:bone:004"
+            }
+          ],
+          "rest": [
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0.20845989984609956,
+                0,
+                0,
+                0.9780309147241483
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0.11474668839366382,
+                0.9933947843142158
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                -0.1543800992911434,
+                0,
+                0,
+                0.9880115307742399
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0.1345903110073483,
+                0,
+                0.9909013312045479
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "quaternion": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "duration": 0.04,
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              0.03999999910593033
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              -0.8414709568023682,
+              0,
+              0.5403022766113281
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "duration": 1.06,
+        "frame_times": [
+          0,
+          0.10000000149011612,
+          0.20000000298023224,
+          0.30000001192092896,
+          0.4000000059604645,
+          0.5,
+          0.6000000238418579,
+          0.699999988079071,
+          0.800000011920929,
+          0.8999999761581421,
+          1,
+          1.059999942779541
+        ],
+        "tracks": [
+          {
+            "bone_id": "human:bone:000",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.30000001192092896,
+              0.4000000059604645,
+              0.5,
+              0.6000000238418579,
+              0.699999988079071,
+              0.800000011920929,
+              0.8999999761581421,
+              1,
+              1.059999942779541
+            ],
+            "values": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              -0.09419974684715271,
+              0,
+              0.9955533146858215,
+              0,
+              -0.1875617504119873,
+              0,
+              0.982252836227417,
+              0,
+              -0.2792556881904602,
+              0,
+              0.960216760635376,
+              0,
+              -0.3684661090373993,
+              0,
+              0.9296411871910095,
+              0,
+              -0.45439961552619934,
+              0,
+              0.8907979130744934,
+              0,
+              -0.5362920165061951,
+              0,
+              0.8440324664115906,
+              0,
+              -0.6134148836135864,
+              0,
+              0.7897607684135437,
+              0,
+              -0.6850825548171997,
+              0,
+              0.7284654378890991,
+              0,
+              -0.7506574392318726,
+              0,
+              0.6606915593147278,
+              0,
+              -0.8095564842224121,
+              0,
+              0.5870419144630432,
+              0,
+              -0.8414709568023682,
+              0,
+              0.5403022766113281
+            ]
+          },
+          {
+            "bone_id": "human:bone:001",
+            "property": "quaternion",
+            "mode": "slerp",
+            "times": [
+              0,
+              0.10000000149011612,
+              0.20000000298023224,
+              0.30000001192092896,
+              0.4000000059604645,
+              0.5,
+              0.6000000238418579,
+              0.699999988079071,
+              0.800000011920929,
+              0.8999999761581421,
+              1,
+              1.059999942779541
+            ],
+            "values": [
+              0,
+              0,
+              0.11474668979644775,
+              0.9933947920799255,
+              0,
+              0,
+              0.13533812761306763,
+              0.9907994866371155,
+              0,
+              0,
+              0.15587127208709717,
+              0.9877773523330688,
+              0,
+              0,
+              0.17633727192878723,
+              0.9843298196792603,
+              0,
+              0,
+              0.19672730565071106,
+              0.9804582595825195,
+              0,
+              0,
+              0.21703261137008667,
+              0.9761643409729004,
+              0,
+              0,
+              0.23724444210529327,
+              0.9714499711990356,
+              0,
+              0,
+              0.2573540508747101,
+              0.9663171768188477,
+              0,
+              0,
+              0.27735283970832825,
+              0.9607681632041931,
+              0,
+              0,
+              0.29723215103149414,
+              0.9548052549362183,
+              0,
+              0,
+              0.3169834315776825,
+              0.9484310746192932,
+              0,
+              0,
+              0.32876917719841003,
+              0.9444103240966797
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1983 @@
+{
+  "source": "mesh2motion-app/src/lib/processes/load-model/ModelAnalysisReport.ts (pure diagnostic kernel)",
+  "version": 2,
+  "format_number": [
+    {
+      "input": "0",
+      "digits": 3,
+      "output": "0"
+    },
+    {
+      "input": "0",
+      "digits": 3,
+      "output": "0"
+    },
+    {
+      "input": "1e-7",
+      "digits": 3,
+      "output": "0"
+    },
+    {
+      "input": "0.000001",
+      "digits": 3,
+      "output": "1.00e-6"
+    },
+    {
+      "input": "9e-7",
+      "digits": 3,
+      "output": "0"
+    },
+    {
+      "input": "0.0001",
+      "digits": 3,
+      "output": "1.00e-4"
+    },
+    {
+      "input": "0.0005",
+      "digits": 3,
+      "output": "5.00e-4"
+    },
+    {
+      "input": "0.000999",
+      "digits": 3,
+      "output": "9.99e-4"
+    },
+    {
+      "input": "0.001",
+      "digits": 3,
+      "output": "0.001"
+    },
+    {
+      "input": "0.0015",
+      "digits": 3,
+      "output": "0.002"
+    },
+    {
+      "input": "0.002",
+      "digits": 3,
+      "output": "0.002"
+    },
+    {
+      "input": "0.0025",
+      "digits": 3,
+      "output": "0.003"
+    },
+    {
+      "input": "0.01",
+      "digits": 3,
+      "output": "0.01"
+    },
+    {
+      "input": "0.1",
+      "digits": 3,
+      "output": "0.1"
+    },
+    {
+      "input": "0.5",
+      "digits": 3,
+      "output": "0.5"
+    },
+    {
+      "input": "1",
+      "digits": 3,
+      "output": "1"
+    },
+    {
+      "input": "1.5",
+      "digits": 3,
+      "output": "1.5"
+    },
+    {
+      "input": "2.3456",
+      "digits": 3,
+      "output": "2.346"
+    },
+    {
+      "input": "-1",
+      "digits": 3,
+      "output": "-1"
+    },
+    {
+      "input": "-1.5",
+      "digits": 3,
+      "output": "-1.5"
+    },
+    {
+      "input": "-2.3456",
+      "digits": 3,
+      "output": "-2.346"
+    },
+    {
+      "input": "100",
+      "digits": 3,
+      "output": "100"
+    },
+    {
+      "input": "100",
+      "digits": 3,
+      "output": "100"
+    },
+    {
+      "input": "999.999",
+      "digits": 3,
+      "output": "999.999"
+    },
+    {
+      "input": "999.9994",
+      "digits": 3,
+      "output": "999.999"
+    },
+    {
+      "input": "999.9995",
+      "digits": 3,
+      "output": "1000"
+    },
+    {
+      "input": "1000",
+      "digits": 3,
+      "output": "1000"
+    },
+    {
+      "input": "1234.5678",
+      "digits": 3,
+      "output": "1234.568"
+    },
+    {
+      "input": "99999",
+      "digits": 3,
+      "output": "99999"
+    },
+    {
+      "input": "99999.4999",
+      "digits": 3,
+      "output": "99999.5"
+    },
+    {
+      "input": "100000",
+      "digits": 3,
+      "output": "1.00e+5"
+    },
+    {
+      "input": "123456",
+      "digits": 3,
+      "output": "1.23e+5"
+    },
+    {
+      "input": "100000000000000000000",
+      "digits": 3,
+      "output": "1.00e+20"
+    },
+    {
+      "input": "-123456",
+      "digits": 3,
+      "output": "-1.23e+5"
+    },
+    {
+      "input": "-100000000000000000000",
+      "digits": 3,
+      "output": "-1.00e+20"
+    },
+    {
+      "input": "9.99e-7",
+      "digits": 3,
+      "output": "0"
+    },
+    {
+      "input": "3.14159",
+      "digits": 3,
+      "output": "3.142"
+    },
+    {
+      "input": "-0.0005",
+      "digits": 3,
+      "output": "-5.00e-4"
+    },
+    {
+      "input": "Infinity",
+      "digits": 3,
+      "output": "-"
+    },
+    {
+      "input": "-Infinity",
+      "digits": 3,
+      "output": "-"
+    },
+    {
+      "input": "NaN",
+      "digits": 3,
+      "output": "-"
+    },
+    {
+      "input": "1.23456",
+      "digits": 2,
+      "output": "1.23"
+    },
+    {
+      "input": "1.23456",
+      "digits": 0,
+      "output": "1"
+    },
+    {
+      "input": "0.0005",
+      "digits": 3,
+      "output": "5.00e-4"
+    }
+  ],
+  "describe_material_side": [
+    {
+      "input": 0,
+      "output": "front faces"
+    },
+    {
+      "input": 1,
+      "output": "back faces"
+    },
+    {
+      "input": 2,
+      "output": "double sided"
+    },
+    {
+      "input": 3,
+      "output": "front faces"
+    },
+    {
+      "input": -1,
+      "output": "front faces"
+    },
+    {
+      "input": 1.5,
+      "output": "front faces"
+    },
+    {
+      "input": 2.0000001,
+      "output": "front faces"
+    }
+  ],
+  "material_label": [
+    {
+      "input": {
+        "name": "",
+        "type": "MeshPhongMaterial"
+      },
+      "output": "Material (MeshPhongMaterial)"
+    },
+    {
+      "input": {
+        "name": "Body",
+        "type": "MeshStandardMaterial"
+      },
+      "output": "Material \"Body\""
+    },
+    {
+      "input": {
+        "name": "",
+        "type": ""
+      },
+      "output": "Material ()"
+    },
+    {
+      "input": {
+        "name": "x\"y",
+        "type": "T"
+      },
+      "output": "Material \"x\"y\""
+    }
+  ],
+  "is_uniform_scale": [
+    {
+      "input": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x": 2,
+        "y": 2,
+        "z": 2
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x": -1,
+        "y": 1,
+        "z": 1
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x": 1,
+        "y": 2,
+        "z": 3
+      },
+      "output": false
+    },
+    {
+      "input": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x": 1,
+        "y": 1,
+        "z": 1.00005
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x": -2,
+        "y": 2,
+        "z": -2
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x": 1,
+        "y": 1.0001,
+        "z": 1
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x": -1,
+        "y": -1,
+        "z": -1
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x": 3,
+        "y": 3.00005,
+        "z": 3
+      },
+      "output": true
+    }
+  ],
+  "collect_material_warnings": [
+    {
+      "input": {
+        "name": "A",
+        "type": "MeshPhongMaterial",
+        "color_hex": "#ffffff",
+        "emissive_hex": "#000000",
+        "emissive_intensity": 1,
+        "emissive_strength": 0,
+        "exports_emissive_intensity": false,
+        "specular_hex": null,
+        "metalness": null,
+        "roughness": null,
+        "shininess": null,
+        "opacity": 1,
+        "transparent": false,
+        "vertex_colors": false,
+        "side": "front faces",
+        "texture_slots": []
+      },
+      "output": []
+    },
+    {
+      "input": {
+        "name": "A",
+        "type": "MeshPhongMaterial",
+        "color_hex": "#ffffff",
+        "emissive_hex": "#000000",
+        "emissive_intensity": 1,
+        "emissive_strength": 0.01,
+        "exports_emissive_intensity": false,
+        "specular_hex": null,
+        "metalness": null,
+        "roughness": null,
+        "shininess": null,
+        "opacity": 1,
+        "transparent": false,
+        "vertex_colors": false,
+        "side": "front faces",
+        "texture_slots": []
+      },
+      "output": []
+    },
+    {
+      "input": {
+        "name": "A",
+        "type": "MeshPhongMaterial",
+        "color_hex": "#ffffff",
+        "emissive_hex": "#ff0000",
+        "emissive_intensity": 1,
+        "emissive_strength": 0.011,
+        "exports_emissive_intensity": false,
+        "specular_hex": null,
+        "metalness": null,
+        "roughness": null,
+        "shininess": null,
+        "opacity": 1,
+        "transparent": false,
+        "vertex_colors": false,
+        "side": "front faces",
+        "texture_slots": []
+      },
+      "output": [
+        "Material \"A\" has an emissive (glow) color of #ff0000. A GLB export writes that color into emissiveFactor, so the model glows no matter how it is lit. Emissive should usually be black (#000000) unless the part is meant to light up."
+      ]
+    },
+    {
+      "input": {
+        "name": "",
+        "type": "MeshStandardMaterial",
+        "color_hex": "#ffffff",
+        "emissive_hex": "#00ff00",
+        "emissive_intensity": 0.5,
+        "emissive_strength": 0.5,
+        "exports_emissive_intensity": false,
+        "specular_hex": null,
+        "metalness": null,
+        "roughness": null,
+        "shininess": null,
+        "opacity": 1,
+        "transparent": false,
+        "vertex_colors": false,
+        "side": "front faces",
+        "texture_slots": []
+      },
+      "output": [
+        "Material (MeshStandardMaterial) has an emissive (glow) color of #00ff00. A GLB export writes that color into emissiveFactor, so the model glows no matter how it is lit. Emissive should usually be black (#000000) unless the part is meant to light up.",
+        "Material (MeshStandardMaterial) dims that glow with an emissive intensity of 0.5, but only standard (PBR) materials can store intensity in a GLB. This one is a MeshStandardMaterial, so the export keeps the full emissive color and drops the intensity - the exported model will glow more than it does here."
+      ]
+    },
+    {
+      "input": {
+        "name": "Glow",
+        "type": "MeshStandardMaterial",
+        "color_hex": "#ffffff",
+        "emissive_hex": "#0000ff",
+        "emissive_intensity": 0.5,
+        "emissive_strength": 0.5,
+        "exports_emissive_intensity": true,
+        "specular_hex": null,
+        "metalness": null,
+        "roughness": null,
+        "shininess": null,
+        "opacity": 1,
+        "transparent": false,
+        "vertex_colors": false,
+        "side": "front faces",
+        "texture_slots": []
+      },
+      "output": [
+        "Material \"Glow\" has an emissive (glow) color of #0000ff. A GLB export writes that color into emissiveFactor, so the model glows no matter how it is lit. Emissive should usually be black (#000000) unless the part is meant to light up."
+      ]
+    },
+    {
+      "input": {
+        "name": "A",
+        "type": "MeshPhongMaterial",
+        "color_hex": "#ffffff",
+        "emissive_hex": null,
+        "emissive_intensity": 2,
+        "emissive_strength": 0.5,
+        "exports_emissive_intensity": false,
+        "specular_hex": null,
+        "metalness": null,
+        "roughness": null,
+        "shininess": null,
+        "opacity": 1,
+        "transparent": false,
+        "vertex_colors": false,
+        "side": "front faces",
+        "texture_slots": []
+      },
+      "output": [
+        "Material \"A\" has an emissive (glow) color of -. A GLB export writes that color into emissiveFactor, so the model glows no matter how it is lit. Emissive should usually be black (#000000) unless the part is meant to light up.",
+        "Material \"A\" dims that glow with an emissive intensity of 2, but only standard (PBR) materials can store intensity in a GLB. This one is a MeshPhongMaterial, so the export keeps the full emissive color and drops the intensity - the exported model will glow more than it does here."
+      ]
+    },
+    {
+      "input": {
+        "name": "A",
+        "type": "MeshPhongMaterial",
+        "color_hex": "#ffffff",
+        "emissive_hex": "#fff",
+        "emissive_intensity": 1.01,
+        "emissive_strength": 0.5,
+        "exports_emissive_intensity": false,
+        "specular_hex": null,
+        "metalness": null,
+        "roughness": null,
+        "shininess": null,
+        "opacity": 1,
+        "transparent": false,
+        "vertex_colors": false,
+        "side": "front faces",
+        "texture_slots": []
+      },
+      "output": [
+        "Material \"A\" has an emissive (glow) color of #fff. A GLB export writes that color into emissiveFactor, so the model glows no matter how it is lit. Emissive should usually be black (#000000) unless the part is meant to light up.",
+        "Material \"A\" dims that glow with an emissive intensity of 1.01, but only standard (PBR) materials can store intensity in a GLB. This one is a MeshPhongMaterial, so the export keeps the full emissive color and drops the intensity - the exported model will glow more than it does here."
+      ]
+    }
+  ],
+  "collect_object_warnings": [
+    {
+      "input": {
+        "name": "M",
+        "type": "Mesh",
+        "parent_name": "root",
+        "depth": 1,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation_degrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "world_scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "world_size": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "transformed_ancestors": [],
+        "vertex_count": 10,
+        "triangle_count": 5,
+        "materials": [],
+        "has_uvs": true,
+        "has_normals": true,
+        "has_skin_weights": false,
+        "warnings": []
+      },
+      "output": []
+    },
+    {
+      "input": {
+        "name": "nonuniform",
+        "type": "Mesh",
+        "parent_name": "root",
+        "depth": 1,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation_degrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 2,
+          "z": 1
+        },
+        "world_scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "world_size": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "transformed_ancestors": [],
+        "vertex_count": 10,
+        "triangle_count": 5,
+        "materials": [],
+        "has_uvs": true,
+        "has_normals": true,
+        "has_skin_weights": false,
+        "warnings": []
+      },
+      "output": [
+        "Object scale is non-uniform (different per axis). The mesh is stretched on one axis, which carries through to the skinning."
+      ]
+    },
+    {
+      "input": {
+        "name": "mirrored_uniform",
+        "type": "Mesh",
+        "parent_name": "root",
+        "depth": 1,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation_degrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": -1,
+          "y": 1,
+          "z": 1
+        },
+        "world_scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "world_size": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "transformed_ancestors": [],
+        "vertex_count": 10,
+        "triangle_count": 5,
+        "materials": [],
+        "has_uvs": true,
+        "has_normals": true,
+        "has_skin_weights": false,
+        "warnings": []
+      },
+      "output": [
+        "Object is mirrored (negative scale). Import applies the mirror and reverses the face winding to compensate, so double check this part looks right."
+      ]
+    },
+    {
+      "input": {
+        "name": "nonuniform2",
+        "type": "Mesh",
+        "parent_name": "root",
+        "depth": 1,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation_degrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 2,
+          "z": 3
+        },
+        "world_scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "world_size": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "transformed_ancestors": [],
+        "vertex_count": 10,
+        "triangle_count": 5,
+        "materials": [],
+        "has_uvs": true,
+        "has_normals": true,
+        "has_skin_weights": false,
+        "warnings": []
+      },
+      "output": [
+        "Object scale is non-uniform (different per axis). The mesh is stretched on one axis, which carries through to the skinning."
+      ]
+    },
+    {
+      "input": {
+        "name": "mirrored_all",
+        "type": "Mesh",
+        "parent_name": "root",
+        "depth": 1,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation_degrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": -1,
+          "y": -1,
+          "z": -1
+        },
+        "world_scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "world_size": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "transformed_ancestors": [],
+        "vertex_count": 10,
+        "triangle_count": 5,
+        "materials": [],
+        "has_uvs": true,
+        "has_normals": true,
+        "has_skin_weights": false,
+        "warnings": []
+      },
+      "output": [
+        "Object is mirrored (negative scale). Import applies the mirror and reverses the face winding to compensate, so double check this part looks right."
+      ]
+    },
+    {
+      "input": {
+        "name": "noverts",
+        "type": "Mesh",
+        "parent_name": "root",
+        "depth": 1,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation_degrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "world_scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "world_size": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "transformed_ancestors": [],
+        "vertex_count": 0,
+        "triangle_count": 5,
+        "materials": [],
+        "has_uvs": true,
+        "has_normals": true,
+        "has_skin_weights": false,
+        "warnings": []
+      },
+      "output": [
+        "Mesh has no vertex data."
+      ]
+    },
+    {
+      "input": {
+        "name": "nonormals",
+        "type": "Mesh",
+        "parent_name": "root",
+        "depth": 1,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation_degrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "world_scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "world_size": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "transformed_ancestors": [],
+        "vertex_count": 10,
+        "triangle_count": 5,
+        "materials": [],
+        "has_uvs": true,
+        "has_normals": false,
+        "has_skin_weights": false,
+        "warnings": []
+      },
+      "output": [
+        "Mesh has no normals, so it will shade incorrectly."
+      ]
+    },
+    {
+      "input": {
+        "name": "nouvs",
+        "type": "Mesh",
+        "parent_name": "root",
+        "depth": 1,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation_degrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "world_scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "world_size": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "transformed_ancestors": [],
+        "vertex_count": 10,
+        "triangle_count": 5,
+        "materials": [],
+        "has_uvs": false,
+        "has_normals": true,
+        "has_skin_weights": false,
+        "warnings": []
+      },
+      "output": [
+        "Mesh has no UV coordinates, so textures cannot be applied."
+      ]
+    },
+    {
+      "input": {
+        "name": "skinned",
+        "type": "SkinnedMesh",
+        "parent_name": "root",
+        "depth": 1,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation_degrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "world_scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "world_size": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "transformed_ancestors": [],
+        "vertex_count": 10,
+        "triangle_count": 5,
+        "materials": [],
+        "has_uvs": true,
+        "has_normals": true,
+        "has_skin_weights": false,
+        "warnings": []
+      },
+      "output": [
+        "Mesh is already rigged. This workflow drops the existing skeleton - use \"Use Your Rigged Model\" to keep it."
+      ]
+    },
+    {
+      "input": {
+        "name": "many",
+        "type": "SkinnedMesh",
+        "parent_name": "root",
+        "depth": 1,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation_degrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 2,
+          "z": 1
+        },
+        "world_scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "world_size": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "transformed_ancestors": [],
+        "vertex_count": 0,
+        "triangle_count": 5,
+        "materials": [],
+        "has_uvs": false,
+        "has_normals": false,
+        "has_skin_weights": false,
+        "warnings": []
+      },
+      "output": [
+        "Object scale is non-uniform (different per axis). The mesh is stretched on one axis, which carries through to the skinning.",
+        "Mesh has no vertex data.",
+        "Mesh has no normals, so it will shade incorrectly.",
+        "Mesh has no UV coordinates, so textures cannot be applied.",
+        "Mesh is already rigged. This workflow drops the existing skeleton - use \"Use Your Rigged Model\" to keep it."
+      ]
+    },
+    {
+      "input": {
+        "name": "withmat",
+        "type": "Mesh",
+        "parent_name": "root",
+        "depth": 1,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation_degrees": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "world_scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "world_size": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "transformed_ancestors": [],
+        "vertex_count": 10,
+        "triangle_count": 5,
+        "materials": [
+          {
+            "name": "A",
+            "type": "MeshPhongMaterial",
+            "color_hex": "#ffffff",
+            "emissive_hex": "#f00",
+            "emissive_intensity": 0.4,
+            "emissive_strength": 0.5,
+            "exports_emissive_intensity": false,
+            "specular_hex": null,
+            "metalness": null,
+            "roughness": null,
+            "shininess": null,
+            "opacity": 1,
+            "transparent": false,
+            "vertex_colors": false,
+            "side": "front faces",
+            "texture_slots": []
+          }
+        ],
+        "has_uvs": true,
+        "has_normals": true,
+        "has_skin_weights": false,
+        "warnings": []
+      },
+      "output": [
+        "Material \"A\" has an emissive (glow) color of #f00. A GLB export writes that color into emissiveFactor, so the model glows no matter how it is lit. Emissive should usually be black (#000000) unless the part is meant to light up.",
+        "Material \"A\" dims that glow with an emissive intensity of 0.4, but only standard (PBR) materials can store intensity in a GLB. This one is a MeshPhongMaterial, so the export keeps the full emissive color and drops the intensity - the exported model will glow more than it does here."
+      ]
+    }
+  ],
+  "collect_scene_warnings": [
+    {
+      "label": "empty",
+      "input": {
+        "source_name": "model.fbx",
+        "imported": {
+          "objects": [],
+          "type_counts": {},
+          "mesh_count": 0,
+          "skinned_mesh_count": 0,
+          "vertex_count": 0,
+          "triangle_count": 0,
+          "world_size": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "world_min": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "world_max": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        },
+        "processed": {
+          "objects": [],
+          "type_counts": {},
+          "mesh_count": 0,
+          "skinned_mesh_count": 0,
+          "vertex_count": 0,
+          "triangle_count": 0,
+          "world_size": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "world_min": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "world_max": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        }
+      },
+      "output": [
+        "No meshes were found in the file."
+      ]
+    },
+    {
+      "label": "tall",
+      "input": {
+        "source_name": "model.fbx",
+        "imported": {
+          "objects": [
+            {
+              "name": "M",
+              "type": "Mesh",
+              "parent_name": "root",
+              "depth": 1,
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "rotation_degrees": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_size": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "transformed_ancestors": [],
+              "vertex_count": 10,
+              "triangle_count": 5,
+              "materials": [],
+              "has_uvs": true,
+              "has_normals": true,
+              "has_skin_weights": false,
+              "warnings": []
+            }
+          ],
+          "type_counts": {},
+          "mesh_count": 1,
+          "skinned_mesh_count": 0,
+          "vertex_count": 0,
+          "triangle_count": 0,
+          "world_size": {
+            "x": 1,
+            "y": 3,
+            "z": 1
+          },
+          "world_min": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "world_max": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        },
+        "processed": {
+          "objects": [
+            {
+              "name": "M",
+              "type": "Mesh",
+              "parent_name": "root",
+              "depth": 1,
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "rotation_degrees": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_size": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "transformed_ancestors": [],
+              "vertex_count": 10,
+              "triangle_count": 5,
+              "materials": [],
+              "has_uvs": true,
+              "has_normals": true,
+              "has_skin_weights": false,
+              "warnings": []
+            }
+          ],
+          "type_counts": {},
+          "mesh_count": 1,
+          "skinned_mesh_count": 0,
+          "vertex_count": 0,
+          "triangle_count": 0,
+          "world_size": {
+            "x": 1,
+            "y": 3,
+            "z": 1
+          },
+          "world_min": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "world_max": {
+            "x": 1,
+            "y": 3,
+            "z": 1
+          }
+        }
+      },
+      "output": [
+        "Model came in at 3 units tall, so import auto-scaled it to a workable size."
+      ]
+    },
+    {
+      "label": "deep",
+      "input": {
+        "source_name": "model.fbx",
+        "imported": {
+          "objects": [
+            {
+              "name": "M",
+              "type": "Mesh",
+              "parent_name": "root",
+              "depth": 1,
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "rotation_degrees": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_size": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "transformed_ancestors": [],
+              "vertex_count": 10,
+              "triangle_count": 5,
+              "materials": [],
+              "has_uvs": true,
+              "has_normals": true,
+              "has_skin_weights": false,
+              "warnings": []
+            }
+          ],
+          "type_counts": {},
+          "mesh_count": 1,
+          "skinned_mesh_count": 0,
+          "vertex_count": 0,
+          "triangle_count": 0,
+          "world_size": {
+            "x": 1,
+            "y": 1,
+            "z": 2
+          },
+          "world_min": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "world_max": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        },
+        "processed": {
+          "objects": [
+            {
+              "name": "M",
+              "type": "Mesh",
+              "parent_name": "root",
+              "depth": 1,
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "rotation_degrees": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_size": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "transformed_ancestors": [],
+              "vertex_count": 10,
+              "triangle_count": 5,
+              "materials": [],
+              "has_uvs": true,
+              "has_normals": true,
+              "has_skin_weights": false,
+              "warnings": []
+            }
+          ],
+          "type_counts": {},
+          "mesh_count": 1,
+          "skinned_mesh_count": 0,
+          "vertex_count": 0,
+          "triangle_count": 0,
+          "world_size": {
+            "x": 1,
+            "y": 1,
+            "z": 2
+          },
+          "world_min": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "world_max": {
+            "x": 1,
+            "y": 1,
+            "z": 2
+          }
+        }
+      },
+      "output": [
+        "Model is deeper than it is tall, which usually means it is Z-up or lying down. Use the rotate buttons to stand it up."
+      ]
+    },
+    {
+      "label": "offset",
+      "input": {
+        "source_name": "model.fbx",
+        "imported": {
+          "objects": [
+            {
+              "name": "M",
+              "type": "Mesh",
+              "parent_name": "root",
+              "depth": 1,
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "rotation_degrees": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_size": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "transformed_ancestors": [],
+              "vertex_count": 10,
+              "triangle_count": 5,
+              "materials": [],
+              "has_uvs": true,
+              "has_normals": true,
+              "has_skin_weights": false,
+              "warnings": []
+            }
+          ],
+          "type_counts": {},
+          "mesh_count": 1,
+          "skinned_mesh_count": 0,
+          "vertex_count": 0,
+          "triangle_count": 0,
+          "world_size": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "world_min": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "world_max": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        },
+        "processed": {
+          "objects": [
+            {
+              "name": "M",
+              "type": "Mesh",
+              "parent_name": "root",
+              "depth": 1,
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "rotation_degrees": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_size": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "transformed_ancestors": [],
+              "vertex_count": 10,
+              "triangle_count": 5,
+              "materials": [],
+              "has_uvs": true,
+              "has_normals": true,
+              "has_skin_weights": false,
+              "warnings": []
+            }
+          ],
+          "type_counts": {},
+          "mesh_count": 1,
+          "skinned_mesh_count": 0,
+          "vertex_count": 0,
+          "triangle_count": 0,
+          "world_size": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "world_min": {
+            "x": -5,
+            "y": 0,
+            "z": 0
+          },
+          "world_max": {
+            "x": -5,
+            "y": 1,
+            "z": 0
+          }
+        }
+      },
+      "output": [
+        "Model sits about 5 units away from the origin, which is where the skeleton loads. Use \"Reset position\" or the move gizmo to bring it back."
+      ]
+    },
+    {
+      "label": "mesh_mismatch",
+      "input": {
+        "source_name": "model.fbx",
+        "imported": {
+          "objects": [
+            {
+              "name": "M",
+              "type": "Mesh",
+              "parent_name": "root",
+              "depth": 1,
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "rotation_degrees": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_size": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "transformed_ancestors": [],
+              "vertex_count": 10,
+              "triangle_count": 5,
+              "materials": [],
+              "has_uvs": true,
+              "has_normals": true,
+              "has_skin_weights": false,
+              "warnings": []
+            }
+          ],
+          "type_counts": {},
+          "mesh_count": 2,
+          "skinned_mesh_count": 1,
+          "vertex_count": 0,
+          "triangle_count": 0,
+          "world_size": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "world_min": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "world_max": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        },
+        "processed": {
+          "objects": [
+            {
+              "name": "M",
+              "type": "Mesh",
+              "parent_name": "root",
+              "depth": 1,
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "rotation_degrees": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_size": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "transformed_ancestors": [],
+              "vertex_count": 10,
+              "triangle_count": 5,
+              "materials": [],
+              "has_uvs": true,
+              "has_normals": true,
+              "has_skin_weights": false,
+              "warnings": []
+            }
+          ],
+          "type_counts": {},
+          "mesh_count": 1,
+          "skinned_mesh_count": 0,
+          "vertex_count": 0,
+          "triangle_count": 0,
+          "world_size": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "world_min": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "world_max": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      "output": [
+        "File contained 3 meshes but 1 made it through import."
+      ]
+    },
+    {
+      "label": "clean_small",
+      "input": {
+        "source_name": "model.fbx",
+        "imported": {
+          "objects": [
+            {
+              "name": "M",
+              "type": "Mesh",
+              "parent_name": "root",
+              "depth": 1,
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "rotation_degrees": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_size": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "transformed_ancestors": [],
+              "vertex_count": 10,
+              "triangle_count": 5,
+              "materials": [],
+              "has_uvs": true,
+              "has_normals": true,
+              "has_skin_weights": false,
+              "warnings": []
+            }
+          ],
+          "type_counts": {},
+          "mesh_count": 1,
+          "skinned_mesh_count": 0,
+          "vertex_count": 0,
+          "triangle_count": 0,
+          "world_size": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "world_min": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "world_max": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        },
+        "processed": {
+          "objects": [
+            {
+              "name": "M",
+              "type": "Mesh",
+              "parent_name": "root",
+              "depth": 1,
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "rotation_degrees": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_scale": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "world_size": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "transformed_ancestors": [],
+              "vertex_count": 10,
+              "triangle_count": 5,
+              "materials": [],
+              "has_uvs": true,
+              "has_normals": true,
+              "has_skin_weights": false,
+              "warnings": []
+            }
+          ],
+          "type_counts": {},
+          "mesh_count": 1,
+          "skinned_mesh_count": 0,
+          "vertex_count": 0,
+          "triangle_count": 0,
+          "world_size": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "world_min": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "world_max": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      "output": []
+    }
+  ],
+  "group_object_warnings": [
+    {
+      "input": {
+        "objects": [
+          {
+            "name": "A",
+            "type": "Mesh",
+            "parent_name": "root",
+            "depth": 1,
+            "position": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rotation_degrees": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "world_scale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "world_size": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "transformed_ancestors": [],
+            "vertex_count": 10,
+            "triangle_count": 5,
+            "materials": [],
+            "has_uvs": true,
+            "has_normals": true,
+            "has_skin_weights": false,
+            "warnings": [
+              "W1"
+            ]
+          },
+          {
+            "name": "B",
+            "type": "Mesh",
+            "parent_name": "root",
+            "depth": 1,
+            "position": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rotation_degrees": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "world_scale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "world_size": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "transformed_ancestors": [],
+            "vertex_count": 10,
+            "triangle_count": 5,
+            "materials": [],
+            "has_uvs": true,
+            "has_normals": true,
+            "has_skin_weights": false,
+            "warnings": [
+              "W1",
+              "W2"
+            ]
+          },
+          {
+            "name": "C",
+            "type": "Mesh",
+            "parent_name": "root",
+            "depth": 1,
+            "position": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rotation_degrees": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "world_scale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "world_size": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "transformed_ancestors": [],
+            "vertex_count": 10,
+            "triangle_count": 5,
+            "materials": [],
+            "has_uvs": true,
+            "has_normals": true,
+            "has_skin_weights": false,
+            "warnings": [
+              "W1"
+            ]
+          },
+          {
+            "name": "D",
+            "type": "Mesh",
+            "parent_name": "root",
+            "depth": 1,
+            "position": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "rotation_degrees": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            },
+            "scale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "world_scale": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "world_size": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            },
+            "transformed_ancestors": [],
+            "vertex_count": 10,
+            "triangle_count": 5,
+            "materials": [],
+            "has_uvs": true,
+            "has_normals": true,
+            "has_skin_weights": false,
+            "warnings": []
+          }
+        ],
+        "type_counts": {},
+        "mesh_count": 0,
+        "skinned_mesh_count": 0,
+        "vertex_count": 0,
+        "triangle_count": 0,
+        "world_size": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "world_min": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "world_max": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "output": [
+        {
+          "message": "W1",
+          "object_names": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        {
+          "message": "W2",
+          "object_names": [
+            "B"
+          ]
+        }
+      ]
+    }
+  ]
+}

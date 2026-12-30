@@ -1,0 +1,6085 @@
+{
+  "source_sha256": "5c5d697b52789705500ed87e123ee89a2813ace5935a8cde04afb45de33382b4",
+  "cases": [
+    {
+      "case": {
+        "name": "move-0.5-1.4",
+        "operation": "move",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "from": 0.5,
+        "time": 1.4
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1.4,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe moved to 1.400 s",
+      "selected": 1.4
+    },
+    {
+      "case": {
+        "name": "move-0.5-1.00001",
+        "operation": "move",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "from": 0.5,
+        "time": 1.00001
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [],
+      "status": "Keyframe would overlap another keyframe; move it to a free time.",
+      "selected": null
+    },
+    {
+      "case": {
+        "name": "move-0.5-0.99001",
+        "operation": "move",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "from": 0.5,
+        "time": 0.99001
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.99,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe moved to 0.990 s",
+      "selected": 0.99
+    },
+    {
+      "case": {
+        "name": "move-0.5-1.01001",
+        "operation": "move",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "from": 0.5,
+        "time": 1.01001
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1.01,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe moved to 1.010 s",
+      "selected": 1.01
+    },
+    {
+      "case": {
+        "name": "move-0.5--1",
+        "operation": "move",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "from": 0.5,
+        "time": -1
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [],
+      "status": "Keyframe would overlap another keyframe; move it to a free time.",
+      "selected": null
+    },
+    {
+      "case": {
+        "name": "move-0.5-3",
+        "operation": "move",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "from": 0.5,
+        "time": 3
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 2,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe moved to 2.000 s",
+      "selected": 2
+    },
+    {
+      "case": {
+        "name": "move-0.5-1.23445",
+        "operation": "move",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "from": 0.5,
+        "time": 1.23445
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1.2345,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe moved to 1.234 s",
+      "selected": 1.2345
+    },
+    {
+      "case": {
+        "name": "move-0.5-1.23455",
+        "operation": "move",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "from": 0.5,
+        "time": 1.23455
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1.2346,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe moved to 1.235 s",
+      "selected": 1.2346
+    },
+    {
+      "case": {
+        "name": "move-0.5-1.99995",
+        "operation": "move",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "from": 0.5,
+        "time": 1.99995
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1.9999,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe moved to 2.000 s",
+      "selected": 1.9999
+    },
+    {
+      "case": {
+        "name": "move-0.5000005-1.2",
+        "operation": "move",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "from": 0.5000005,
+        "time": 1.2
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1.2,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe moved to 1.200 s",
+      "selected": 1.2
+    },
+    {
+      "case": {
+        "name": "move-0.7-1.4",
+        "operation": "move",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "from": 0.7,
+        "time": 1.4
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe moved to 1.400 s",
+      "selected": 1.4
+    },
+    {
+      "case": {
+        "name": "move-1-1.00005",
+        "operation": "move",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "from": 1,
+        "time": 1.00005
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1.0001,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe moved to 1.000 s",
+      "selected": 1.0001
+    },
+    {
+      "case": {
+        "name": "remove-0",
+        "operation": "remove",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe removed",
+      "selected": null
+    },
+    {
+      "case": {
+        "name": "upsert-quaternion-0",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to quaternion at 0.000 s",
+      "selected": 0
+    },
+    {
+      "case": {
+        "name": "add-quaternion-0",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 0.000 s written at revision 2",
+      "selected": 0
+    },
+    {
+      "case": {
+        "name": "upsert-position-0",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to position at 0.000 s",
+      "selected": 0
+    },
+    {
+      "case": {
+        "name": "add-position-0",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 0.000 s written at revision 2",
+      "selected": 0
+    },
+    {
+      "case": {
+        "name": "remove-5e-7",
+        "operation": "remove",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 5e-7
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe removed",
+      "selected": null
+    },
+    {
+      "case": {
+        "name": "upsert-quaternion-5e-7",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 5e-7,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 5e-7,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to quaternion at 0.000 s",
+      "selected": 5e-7
+    },
+    {
+      "case": {
+        "name": "add-quaternion-5e-7",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 5e-7,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 5e-7,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 0.000 s written at revision 2",
+      "selected": 5e-7
+    },
+    {
+      "case": {
+        "name": "upsert-position-5e-7",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 5e-7,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 5e-7,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to position at 0.000 s",
+      "selected": 5e-7
+    },
+    {
+      "case": {
+        "name": "add-position-5e-7",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 5e-7,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 5e-7,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 0.000 s written at revision 2",
+      "selected": 5e-7
+    },
+    {
+      "case": {
+        "name": "remove-0.000002",
+        "operation": "remove",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.000002
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe removed",
+      "selected": null
+    },
+    {
+      "case": {
+        "name": "upsert-quaternion-0.000002",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.000002,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.000002,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to quaternion at 0.000 s",
+      "selected": 0.000002
+    },
+    {
+      "case": {
+        "name": "add-quaternion-0.000002",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.000002,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.000002,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 0.000 s written at revision 2",
+      "selected": 0.000002
+    },
+    {
+      "case": {
+        "name": "upsert-position-0.000002",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.000002,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                1,
+                2
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.000002,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to position at 0.000 s",
+      "selected": 0.000002
+    },
+    {
+      "case": {
+        "name": "add-position-0.000002",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.000002,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                1,
+                2
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.000002,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 0.000 s written at revision 2",
+      "selected": 0.000002
+    },
+    {
+      "case": {
+        "name": "remove-0.25",
+        "operation": "remove",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.25
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe removed",
+      "selected": null
+    },
+    {
+      "case": {
+        "name": "upsert-quaternion-0.25",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.25,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.25,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to quaternion at 0.250 s",
+      "selected": 0.25
+    },
+    {
+      "case": {
+        "name": "add-quaternion-0.25",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.25,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.25,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 0.250 s written at revision 2",
+      "selected": 0.25
+    },
+    {
+      "case": {
+        "name": "upsert-position-0.25",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.25,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                1,
+                2
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.25,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to position at 0.250 s",
+      "selected": 0.25
+    },
+    {
+      "case": {
+        "name": "add-position-0.25",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.25,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                1,
+                2
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.25,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 0.250 s written at revision 2",
+      "selected": 0.25
+    },
+    {
+      "case": {
+        "name": "remove-0.250000001",
+        "operation": "remove",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.250000001
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe removed",
+      "selected": null
+    },
+    {
+      "case": {
+        "name": "upsert-quaternion-0.250000001",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.250000001,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.250000001,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to quaternion at 0.250 s",
+      "selected": 0.250000001
+    },
+    {
+      "case": {
+        "name": "add-quaternion-0.250000001",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.250000001,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.250000001,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 0.250 s written at revision 2",
+      "selected": 0.250000001
+    },
+    {
+      "case": {
+        "name": "upsert-position-0.250000001",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.250000001,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                1,
+                2
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.250000001,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to position at 0.250 s",
+      "selected": 0.250000001
+    },
+    {
+      "case": {
+        "name": "add-position-0.250000001",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.250000001,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                1,
+                2
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.250000001,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 0.250 s written at revision 2",
+      "selected": 0.250000001
+    },
+    {
+      "case": {
+        "name": "remove-0.75",
+        "operation": "remove",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.75
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe removed",
+      "selected": null
+    },
+    {
+      "case": {
+        "name": "upsert-quaternion-0.75",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.75,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 0.75,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to quaternion at 0.750 s",
+      "selected": 0.75
+    },
+    {
+      "case": {
+        "name": "add-quaternion-0.75",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.75,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 0.75,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 0.750 s written at revision 2",
+      "selected": 0.75
+    },
+    {
+      "case": {
+        "name": "upsert-position-0.75",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.75,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                1,
+                2
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 0.75,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to position at 0.750 s",
+      "selected": 0.75
+    },
+    {
+      "case": {
+        "name": "add-position-0.75",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.75,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                1,
+                2
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 0.75,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 0.750 s written at revision 2",
+      "selected": 0.75
+    },
+    {
+      "case": {
+        "name": "remove-0.499998",
+        "operation": "remove",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.499998
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe removed",
+      "selected": null
+    },
+    {
+      "case": {
+        "name": "upsert-quaternion-0.499998",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.499998,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.499998,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to quaternion at 0.500 s",
+      "selected": 0.499998
+    },
+    {
+      "case": {
+        "name": "add-quaternion-0.499998",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.499998,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.499998,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 0.500 s written at revision 2",
+      "selected": 0.499998
+    },
+    {
+      "case": {
+        "name": "upsert-position-0.499998",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.499998,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                1,
+                2
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.499998,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to position at 0.500 s",
+      "selected": 0.499998
+    },
+    {
+      "case": {
+        "name": "add-position-0.499998",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.499998,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                1,
+                2
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.499998,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 0.500 s written at revision 2",
+      "selected": 0.499998
+    },
+    {
+      "case": {
+        "name": "remove-0.5000005",
+        "operation": "remove",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.5000005
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe removed",
+      "selected": null
+    },
+    {
+      "case": {
+        "name": "upsert-quaternion-0.5000005",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.5000005,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5000005,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to quaternion at 0.500 s",
+      "selected": 0.5000005
+    },
+    {
+      "case": {
+        "name": "add-quaternion-0.5000005",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.5000005,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5000005,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 0.500 s written at revision 2",
+      "selected": 0.5000005
+    },
+    {
+      "case": {
+        "name": "upsert-position-0.5000005",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.5000005,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                1,
+                2
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5000005,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to position at 0.500 s",
+      "selected": 0.5000005
+    },
+    {
+      "case": {
+        "name": "add-position-0.5000005",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.5000005,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                1,
+                2
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5000005,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 0.500 s written at revision 2",
+      "selected": 0.5000005
+    },
+    {
+      "case": {
+        "name": "remove-2",
+        "operation": "remove",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 2
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe removed",
+      "selected": null
+    },
+    {
+      "case": {
+        "name": "upsert-quaternion-2",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 2,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 2,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to quaternion at 2.000 s",
+      "selected": 2
+    },
+    {
+      "case": {
+        "name": "add-quaternion-2",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 2,
+        "property": "quaternion"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 2,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 2.000 s written at revision 2",
+      "selected": 2
+    },
+    {
+      "case": {
+        "name": "upsert-position-2",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 2,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                1,
+                2
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 2,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to position at 2.000 s",
+      "selected": 2
+    },
+    {
+      "case": {
+        "name": "add-position-2",
+        "operation": "add",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 2,
+        "property": "position"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                1,
+                2
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 2,
+              "values": [
+                0.123456,
+                -3,
+                8
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 2.000 s written at revision 2",
+      "selected": 2
+    },
+    {
+      "case": {
+        "name": "remove-selected-not-playhead",
+        "operation": "remove",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0,
+        "selected": 0.5
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe removed",
+      "selected": null
+    },
+    {
+      "case": {
+        "name": "upsert-selected-not-playhead",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0,
+        "selected": 0.5
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to quaternion at 0.000 s",
+      "selected": 0.5
+    },
+    {
+      "case": {
+        "name": "upsert-stale-selection",
+        "operation": "upsert",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.75,
+        "selected": 0.25
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 0.75,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to quaternion at 0.750 s",
+      "selected": 0.75
+    },
+    {
+      "case": {
+        "name": "remove-empty",
+        "operation": "remove",
+        "times": [],
+        "time": 0.3
+      },
+      "before": [],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [],
+      "status": "",
+      "selected": null
+    },
+    {
+      "case": {
+        "name": "upsert-empty",
+        "operation": "upsert",
+        "times": [],
+        "time": 0.3
+      },
+      "before": [],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0.3,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Gizmo edit written to quaternion at 0.300 s",
+      "selected": 0.3
+    },
+    {
+      "case": {
+        "name": "add-empty",
+        "operation": "add",
+        "times": [],
+        "time": 0.3
+      },
+      "before": [],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0.3,
+              "values": [
+                0.1,
+                0.2,
+                0.3,
+                0.9
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Keyframe at 0.300 s written at revision 2",
+      "selected": 0.3
+    },
+    {
+      "case": {
+        "name": "interpolation-quaternion-step",
+        "operation": "interpolation",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.5,
+        "selected": 0.5,
+        "property": "quaternion",
+        "interpolation": "step"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Interpolation set to step",
+      "selected": 0.5
+    },
+    {
+      "case": {
+        "name": "interpolation-quaternion-linear",
+        "operation": "interpolation",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.5,
+        "selected": 0.5,
+        "property": "quaternion",
+        "interpolation": "linear"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Interpolation set to linear",
+      "selected": 0.5
+    },
+    {
+      "case": {
+        "name": "interpolation-quaternion-slerp",
+        "operation": "interpolation",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.5,
+        "selected": 0.5,
+        "property": "quaternion",
+        "interpolation": "slerp"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interpolation": "slerp"
+        }
+      ],
+      "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.9
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "quaternion",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "interpolation": "slerp"
+            }
+          ]
+        }
+      ],
+      "status": "Interpolation set to slerp",
+      "selected": 0.5
+    },
+    {
+      "case": {
+        "name": "interpolation-position-step",
+        "operation": "interpolation",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.5,
+        "selected": 0.5,
+        "property": "position",
+        "interpolation": "step"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                1,
+                2
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "step"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Interpolation set to step",
+      "selected": 0.5
+    },
+    {
+      "case": {
+        "name": "interpolation-position-linear",
+        "operation": "interpolation",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.5,
+        "selected": 0.5,
+        "property": "position",
+        "interpolation": "linear"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                1,
+                2
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Interpolation set to linear",
+      "selected": 0.5
+    },
+    {
+      "case": {
+        "name": "interpolation-position-slerp",
+        "operation": "interpolation",
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "time": 0.5,
+        "selected": 0.5,
+        "property": "position",
+        "interpolation": "slerp"
+      },
+      "before": [
+        {
+          "time_seconds": 0,
+          "values": [
+            0,
+            1,
+            2
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "time_seconds": 0.5,
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "interpolation": "step"
+        },
+        {
+          "time_seconds": 1,
+          "values": [
+            2,
+            3,
+            4
+          ],
+          "interpolation": "linear"
+        }
+      ],
+      "values": [
+        0.123456,
+        -3,
+        8
+      ],
+      "writes": [
+        {
+          "revision": 1,
+          "bone": "human:bone:000",
+          "property": "position",
+          "keyframes": [
+            {
+              "time_seconds": 0,
+              "values": [
+                0,
+                1,
+                2
+              ],
+              "interpolation": "linear"
+            },
+            {
+              "time_seconds": 0.5,
+              "values": [
+                1,
+                2,
+                3
+              ],
+              "interpolation": "slerp"
+            },
+            {
+              "time_seconds": 1,
+              "values": [
+                2,
+                3,
+                4
+              ],
+              "interpolation": "linear"
+            }
+          ]
+        }
+      ],
+      "status": "Interpolation set to slerp",
+      "selected": 0.5
+    }
+  ]
+}

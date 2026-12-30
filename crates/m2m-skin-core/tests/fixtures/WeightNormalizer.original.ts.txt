@@ -1,0 +1,102 @@
+import { type BufferGeometry } from 'three'
+
+export type SkinWeightErrorCode = 'INVALID_VERTEX_COUNT' | 'INVALID_WEIGHT_LENGTH' |
+  'INVALID_JOINT_COUNT' | 'INVALID_JOINT_LENGTH' | 'JOINT_OUT_OF_RANGE' |
+  'NON_FINITE_WEIGHT' | 'WEIGHT_OUT_OF_RANGE' | 'NO_INFLUENCE'
+
+/** Typed refusal: never invent a fallback bone for malformed solver data. */
+export class SkinWeightError extends Error {
+  readonly code: SkinWeightErrorCode
+
+  constructor (code: SkinWeightErrorCode, detail: string) {
+    super(`RIG_UNAVAILABLE: invalid skin weights (${code}): ${detail}`)
+    this.name = 'SkinWeightError'
+    this.code = code
+  }
+}
+
+interface JointValidation {
+  indices: readonly number[]
+  count: number
+}
+
+/**
+ * Validates all four skin slots per vertex before correcting any of them.
+ * Preserves normalized rows, joint IDs/order and zero-weight slots exactly.
+ */
+export class WeightNormalizer {
+  private readonly geometry: BufferGeometry
+  private static readonly epsilon = 1e-4
+
+  constructor (geometry: BufferGeometry) {
+    this.geometry = geometry
+  }
+
+  private validated_corrections (skin_weights: readonly number[], joints?: JointValidation): Array<{ vertex: number, sum: number }> {
+    const vertex_count = this.geometry.attributes.position?.count
+    if (vertex_count === undefined || !Number.isSafeInteger(vertex_count) || vertex_count < 0) {
+      throw new SkinWeightError('INVALID_VERTEX_COUNT', 'invalid geometry position count')
+    }
+    const expected = vertex_count * 4
+    if (!Number.isSafeInteger(expected) || skin_weights.length !== expected) {
+      throw new SkinWeightError('INVALID_WEIGHT_LENGTH', `expected ${expected} slots, got ${skin_weights.length}`)
+    }
+    if (joints !== undefined) {
+      // The live geometry stores skinIndex in a Uint16BufferAttribute.
+      if (!Number.isSafeInteger(joints.count) || joints.count < 1 || joints.count > 65536) {
+        throw new SkinWeightError('INVALID_JOINT_COUNT', `unsupported skeleton joint count ${joints.count}`)
+      }
+      if (joints.indices.length !== expected) {
+        throw new SkinWeightError('INVALID_JOINT_LENGTH', `expected ${expected} slots, got ${joints.indices.length}`)
+      }
+    }
+    const corrections: Array<{ vertex: number, sum: number }> = []
+    for (let vertex = 0; vertex < vertex_count; vertex++) {
+      const offset = vertex * 4
+      let sum = 0
+      for (let slot = 0; slot < 4; slot++) {
+        const index = offset + slot
+        const weight = skin_weights[index]
+        if (!Number.isFinite(weight)) {
+          throw new SkinWeightError('NON_FINITE_WEIGHT', `vertex ${vertex} slot ${slot}`)
+        }
+        if (weight < 0 || weight > 1) {
+          throw new SkinWeightError('WEIGHT_OUT_OF_RANGE', `vertex ${vertex} slot ${slot}: ${weight}`)
+        }
+        if (joints !== undefined) {
+          const joint = joints.indices[index]
+          if (!Number.isInteger(joint) || joint < 0 || joint >= joints.count) {
+            throw new SkinWeightError('JOINT_OUT_OF_RANGE', `vertex ${vertex} slot ${slot}: ${joint}`)
+          }
+        }
+        sum += weight
+      }
+      if (sum <= 0) {
+        throw new SkinWeightError('NO_INFLUENCE', `vertex ${vertex}`)
+      }
+      if (Math.abs(sum - 1.0) > WeightNormalizer.epsilon) {
+        corrections.push({ vertex, sum })
+      }
+    }
+    return corrections
+  }
+
+  /** Lists valid rows needing correction; malformed data is a typed error. */
+  public find_vertices_with_incorrect_weight_sum (skin_weights: readonly number[], joints?: JointValidation): number[] {
+    return this.validated_corrections(skin_weights, joints).map(row => row.vertex)
+  }
+
+  /**
+   * Proportional normalization preserves the contribution ratio of each bone.
+   * The original `/3` adjustment fails for one, two or four nonzero slots and
+   * can create negative weights. Validate the entire input before mutation.
+   */
+  public normalize_weights (skin_weights: number[], joints?: JointValidation): void {
+    for (const { vertex, sum } of this.validated_corrections(skin_weights, joints)) {
+      const offset = vertex * 4
+      for (let slot = 0; slot < 4; slot++) {
+        skin_weights[offset + slot] /= sum
+      }
+    }
+  }
+}

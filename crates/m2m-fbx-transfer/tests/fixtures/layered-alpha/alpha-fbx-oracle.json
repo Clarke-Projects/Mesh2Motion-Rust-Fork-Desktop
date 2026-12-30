@@ -1,0 +1,476 @@
+{
+ "schema": "m2m-fbx-layered-alpha-fbx-oracle/v1",
+ "color_space": "common-linear (sRGB->linear at sample time; kernels space-agnostic)",
+ "composition": "Cnext = Cdst*(1-a) + Csrc*a with a = image_coverage * authored_layer_alpha; back-to-front; destination opaque (base alpha 255 * Alphas[0]=1.0)",
+ "positives": {
+  "source-over-a0": {
+   "sampled": {
+    "base_texel_rgba8": [
+     200,
+     60,
+     30,
+     255
+    ],
+    "top_texel_rgba8": [
+     0,
+     200,
+     100,
+     0
+    ],
+    "uv_centroids": [
+     [
+      0.25,
+      0.25
+     ],
+     [
+      0.75,
+      0.25
+     ]
+    ],
+    "flipY_bottom_row": true
+   },
+   "effective_coverage_a": 0.0,
+   "expected_linear_rgb": [
+    0.5775804404296506,
+    0.04518620438567554,
+    0.012983032342173012
+   ],
+   "expected_alpha": 1.0,
+   "derivation": "a=(0/255)*1.0=0.0; Cdst=linear(200, 60, 30)=[0.5775804404296506, 0.04518620438567554, 0.01298303234217301]; Csrc=linear(0, 200, 100)=[0.0, 0.5775804404296506, 0.12743768043564743]; Cnext=Cdst*(1-a)+Csrc*a=[0.5775804404296506, 0.04518620438567554, 0.01298303234217301]; dest opaque => alpha=1"
+  },
+  "source-over-a127": {
+   "sampled": {
+    "base_texel_rgba8": [
+     200,
+     60,
+     30,
+     255
+    ],
+    "top_texel_rgba8": [
+     0,
+     200,
+     100,
+     127
+    ],
+    "uv_centroids": [
+     [
+      0.25,
+      0.25
+     ],
+     [
+      0.75,
+      0.25
+     ]
+    ],
+    "flipY_bottom_row": true
+   },
+   "effective_coverage_a": 0.4980392156862745,
+   "expected_linear_rgb": [
+    0.28992273088233445,
+    0.31033941214091015,
+    0.06998593551029557
+   ],
+   "expected_alpha": 1.0,
+   "derivation": "a=(127/255)*1.0=0.4980392156862745; Cdst=linear(200, 60, 30)=[0.5775804404296506, 0.04518620438567554, 0.01298303234217301]; Csrc=linear(0, 200, 100)=[0.0, 0.5775804404296506, 0.12743768043564743]; Cnext=Cdst*(1-a)+Csrc*a=[0.28992273088233445, 0.31033941214091015, 0.06998593551029557]; dest opaque => alpha=1"
+  },
+  "source-over-a255": {
+   "sampled": {
+    "base_texel_rgba8": [
+     200,
+     60,
+     30,
+     255
+    ],
+    "top_texel_rgba8": [
+     0,
+     200,
+     100,
+     255
+    ],
+    "uv_centroids": [
+     [
+      0.25,
+      0.25
+     ],
+     [
+      0.75,
+      0.25
+     ]
+    ],
+    "flipY_bottom_row": true
+   },
+   "effective_coverage_a": 1.0,
+   "expected_linear_rgb": [
+    0.0,
+    0.5775804404296506,
+    0.12743768043564743
+   ],
+   "expected_alpha": 1.0,
+   "derivation": "a=(255/255)*1.0=1.0; Cdst=linear(200, 60, 30)=[0.5775804404296506, 0.04518620438567554, 0.01298303234217301]; Csrc=linear(0, 200, 100)=[0.0, 0.5775804404296506, 0.12743768043564743]; Cnext=Cdst*(1-a)+Csrc*a=[0.0, 0.5775804404296506, 0.12743768043564743]; dest opaque => alpha=1"
+  }
+ },
+ "negatives": {
+  "negative-base-alpha": {
+   "authored": {
+    "BlendModes": [
+     0,
+     0
+    ],
+    "Alphas": [
+     0.5,
+     1.0
+    ]
+   },
+   "expected_rust": "Unsupported 'layered first opacity must be opaque' (layered_sample_plan.rs:237-243)",
+   "why": "first/base layer authored opacity 0.5 != 1.0; destination must remain opaque"
+  },
+  "negative-screen-partial": {
+   "authored": {
+    "BlendModes": [
+     0,
+     12
+    ],
+    "Alphas": [
+     1.0,
+     0.5
+    ]
+   },
+   "expected_rust": "Unsupported 'unqualified layered blend mode or opacity' (layered_sample_plan.rs:244-250)",
+   "why": "screen (12) requires full opacity; 0.5 < 1"
+  },
+  "negative-multiply-partial": {
+   "authored": {
+    "BlendModes": [
+     0,
+     2
+    ],
+    "Alphas": [
+     1.0,
+     0.5
+    ]
+   },
+   "expected_rust": "Unsupported 'unqualified layered blend mode or opacity' (layered_sample_plan.rs:244-250)",
+   "why": "multiply (2) requires full opacity; 0.5 < 1"
+  },
+  "N16-alphasource1": {
+   "authored": {
+    "object_overrides": {
+     "AlphaSource": 1
+    },
+    "top_image": "fully-opaque"
+   },
+   "expected_rust": "Unsupported 'unqualified layered file sampler flags or alpha source' (layered_sample_plan.rs:122,129)",
+   "why": "genuine wrong-flag negative: fully opaque top image so the sampler FLAG gate is reached (not the varying-image gate); AlphaSource=1 stays refused, never coerced to 0",
+   "fixture_sha256": "0c8f815e01637e81454386cba3ccc7e81aff52b196eae103a841cf8d75935089"
+  },
+  "N17-premultiply2": {
+   "authored": {
+    "object_overrides": {
+     "PremultiplyAlpha": 2
+    },
+    "top_image": "fully-opaque"
+   },
+   "expected_rust": "Unsupported 'unqualified layered file sampler flags or alpha source' (layered_sample_plan.rs:123,129)",
+   "why": "genuine wrong-flag negative: fully opaque top image; PremultiplyAlpha=2 out of domain, refused not accepted",
+   "fixture_sha256": "43770dd32d57a5504dc84f15d963cc93689a6e3962e02f7b7e779e9417005a4d"
+  },
+  "N18-varying-premultiplied": {
+   "fixture": "alpha-source-over-a0/a127.fbx",
+   "expected_rust": "Unsupported 'varying layered image alpha not yet qualified' (:215,216)",
+   "why": "straight-alpha data + PremultiplyAlpha=1 template flag = mismatch; stays refused after any straight-alpha patch"
+  },
+  "negative-as1-varying": {
+   "authored": {
+    "object_overrides": {
+     "PremultiplyAlpha": 0,
+     "AlphaSource": 1
+    },
+    "top_image": "varying-alpha"
+   },
+   "expected_rust": "Unsupported 'varying layered image alpha not yet qualified' (attestation boundary, patch layered_sample_plan.rs)",
+   "why": "genuine negative wrong flag on the varying path: PM=0 explicit but AlphaSource=1 ambiguous (SDK labels unverified) -> straight-alpha attestation fails, typed refusal, no inference",
+   "fixture_sha256": "af80f56dcec532df74b17da5c25476da63088c899b55b1b3dd3ecdd23d957309"
+  }
+ },
+ "fixtures": {
+  "source-over-a0": {
+   "sha256": "dce1613399fde9f3e77367fd0d76f868bfce10d97d684cd05e0b11ce03034049",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "d47420de8c111f48a68f31bca90f610fdf5713ac869584f329365f260a68261d",
+   "blend_modes": [
+    0,
+    0
+   ],
+   "alphas": [
+    1.0,
+    1.0
+   ],
+   "top_sampled_alpha": 0,
+   "bytes": 25836,
+   "binary_sha256": "dce1613399fde9f3e77367fd0d76f868bfce10d97d684cd05e0b11ce03034049",
+   "ascii_twin_sha256": "44012b7fe87912ad93a64e53c8cc59134e82fae8be190940938175d26537ed55",
+   "ascii_twin_graph": {},
+   "ascii_twin_note": "graph-equivalent ASCII source graph via pinned fbx-rs 0.1.4 syntax layer; embedded binary Content has no ASCII form and is dropped by design (M2M-035-R1 ascii-twin-generator) \u2014 PNG bytes proven in the binary fixture only"
+  },
+  "source-over-a127": {
+   "sha256": "526d1f38eb00ef0226e3212e78cede8edc2c3467ea2e5d676db273f8182a5ee6",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "8ec0acd1d868f9a9300402209da0916af04e3466cef287fda7f12f37e9b7c1d9",
+   "blend_modes": [
+    0,
+    0
+   ],
+   "alphas": [
+    1.0,
+    1.0
+   ],
+   "top_sampled_alpha": 127,
+   "bytes": 25836,
+   "binary_sha256": "526d1f38eb00ef0226e3212e78cede8edc2c3467ea2e5d676db273f8182a5ee6",
+   "ascii_twin_sha256": "44012b7fe87912ad93a64e53c8cc59134e82fae8be190940938175d26537ed55",
+   "ascii_twin_graph": {},
+   "ascii_twin_note": "graph-equivalent ASCII source graph via pinned fbx-rs 0.1.4 syntax layer; embedded binary Content has no ASCII form and is dropped by design (M2M-035-R1 ascii-twin-generator) \u2014 PNG bytes proven in the binary fixture only"
+  },
+  "source-over-a255": {
+   "sha256": "352eed12f40a7e4fbf256d9420a6410cfaf5b123dcc6cffc5b7f9fa1594625e6",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "fb7ee339b7b7a094055e83604cd3d9c0ef82b69071c69555c4b5e3c176b94236",
+   "blend_modes": [
+    0,
+    0
+   ],
+   "alphas": [
+    1.0,
+    1.0
+   ],
+   "top_sampled_alpha": 255,
+   "bytes": 25836,
+   "binary_sha256": "352eed12f40a7e4fbf256d9420a6410cfaf5b123dcc6cffc5b7f9fa1594625e6",
+   "ascii_twin_sha256": "44012b7fe87912ad93a64e53c8cc59134e82fae8be190940938175d26537ed55",
+   "ascii_twin_graph": {},
+   "ascii_twin_note": "graph-equivalent ASCII source graph via pinned fbx-rs 0.1.4 syntax layer; embedded binary Content has no ASCII form and is dropped by design (M2M-035-R1 ascii-twin-generator) \u2014 PNG bytes proven in the binary fixture only"
+  },
+  "negative-base-alpha": {
+   "sha256": "5f31107f9defb9ba632ccf2eedd53ccc1e7822a461aeeaaa6674644d1e45a528",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "fb7ee339b7b7a094055e83604cd3d9c0ef82b69071c69555c4b5e3c176b94236",
+   "blend_modes": [
+    0,
+    0
+   ],
+   "alphas": [
+    0.5,
+    1.0
+   ],
+   "top_sampled_alpha": 255,
+   "bytes": 25836,
+   "binary_sha256": "5f31107f9defb9ba632ccf2eedd53ccc1e7822a461aeeaaa6674644d1e45a528",
+   "ascii_twin_sha256": "330c214f78d54fa72aac151700f23739a50cc967ba0c8985f80e83c8042e8404",
+   "ascii_twin_graph": {},
+   "ascii_twin_note": "graph-equivalent ASCII source graph via pinned fbx-rs 0.1.4 syntax layer; embedded binary Content has no ASCII form and is dropped by design (M2M-035-R1 ascii-twin-generator) \u2014 PNG bytes proven in the binary fixture only"
+  },
+  "negative-screen-partial": {
+   "sha256": "98c7f61fe80015e4a3e76ac8cd5b36e024ea6add4a815a58e1bc08780eb23f94",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "fb7ee339b7b7a094055e83604cd3d9c0ef82b69071c69555c4b5e3c176b94236",
+   "blend_modes": [
+    0,
+    12
+   ],
+   "alphas": [
+    1.0,
+    0.5
+   ],
+   "top_sampled_alpha": 255,
+   "bytes": 25836,
+   "binary_sha256": "98c7f61fe80015e4a3e76ac8cd5b36e024ea6add4a815a58e1bc08780eb23f94",
+   "ascii_twin_sha256": "414a93c4762f7ce21c6e91c8a2df715c9cb4ac91ea23024b1bdc02d581d691bb",
+   "ascii_twin_graph": {},
+   "ascii_twin_note": "graph-equivalent ASCII source graph via pinned fbx-rs 0.1.4 syntax layer; embedded binary Content has no ASCII form and is dropped by design (M2M-035-R1 ascii-twin-generator) \u2014 PNG bytes proven in the binary fixture only"
+  },
+  "negative-multiply-partial": {
+   "sha256": "f037af13af65bdd84097287408502d2454de443b798f47bc71edcb70ecf0020a",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "fb7ee339b7b7a094055e83604cd3d9c0ef82b69071c69555c4b5e3c176b94236",
+   "blend_modes": [
+    0,
+    2
+   ],
+   "alphas": [
+    1.0,
+    0.5
+   ],
+   "top_sampled_alpha": 255,
+   "bytes": 25836,
+   "binary_sha256": "f037af13af65bdd84097287408502d2454de443b798f47bc71edcb70ecf0020a",
+   "ascii_twin_sha256": "8f991ab7c8ea48f61490f41bd0c35ddae91c7652c39c9c76faac6e1f2847180a",
+   "ascii_twin_graph": {},
+   "ascii_twin_note": "graph-equivalent ASCII source graph via pinned fbx-rs 0.1.4 syntax layer; embedded binary Content has no ASCII form and is dropped by design (M2M-035-R1 ascii-twin-generator) \u2014 PNG bytes proven in the binary fixture only"
+  },
+  "alpha-straight-a0": {
+   "sha256": "0adee043dec3369bc3e1c9bc1ae65442b5a97ad7ca53116fcd7909a21d2954bd",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "d47420de8c111f48a68f31bca90f610fdf5713ac869584f329365f260a68261d",
+   "blend_modes": [
+    0,
+    0
+   ],
+   "alphas": [
+    1.0,
+    1.0
+   ],
+   "top_sampled_alpha": 0,
+   "bytes": 26188,
+   "binary_sha256": "0adee043dec3369bc3e1c9bc1ae65442b5a97ad7ca53116fcd7909a21d2954bd",
+   "top_image_class": "varying-alpha"
+  },
+  "alpha-straight-a127": {
+   "sha256": "3367b9f4ede85f0f0e5514fd6b67f7bb961325ac131826fbafd4ce1da1baafb9",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "8ec0acd1d868f9a9300402209da0916af04e3466cef287fda7f12f37e9b7c1d9",
+   "blend_modes": [
+    0,
+    0
+   ],
+   "alphas": [
+    1.0,
+    1.0
+   ],
+   "top_sampled_alpha": 127,
+   "bytes": 26188,
+   "binary_sha256": "3367b9f4ede85f0f0e5514fd6b67f7bb961325ac131826fbafd4ce1da1baafb9",
+   "top_image_class": "varying-alpha"
+  },
+  "alpha-straight-a255": {
+   "sha256": "217ae42a32ce524976079fc2a0244f26d10f24d890f7de3dc486f3a499954517",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "fb7ee339b7b7a094055e83604cd3d9c0ef82b69071c69555c4b5e3c176b94236",
+   "blend_modes": [
+    0,
+    0
+   ],
+   "alphas": [
+    1.0,
+    1.0
+   ],
+   "top_sampled_alpha": 255,
+   "bytes": 26188,
+   "binary_sha256": "217ae42a32ce524976079fc2a0244f26d10f24d890f7de3dc486f3a499954517",
+   "top_image_class": "varying-alpha"
+  },
+  "alpha-negative-alphasource1": {
+   "sha256": "0c8f815e01637e81454386cba3ccc7e81aff52b196eae103a841cf8d75935089",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "4b29431385249bbb572920ae4cedfc7bb43fd0670caf7c99af19c19e960c55b4",
+   "blend_modes": [
+    0,
+    0
+   ],
+   "alphas": [
+    1.0,
+    1.0
+   ],
+   "top_sampled_alpha": 255,
+   "bytes": 25932,
+   "binary_sha256": "0c8f815e01637e81454386cba3ccc7e81aff52b196eae103a841cf8d75935089",
+   "top_image_class": "fully-opaque"
+  },
+  "alpha-negative-premultiply2": {
+   "sha256": "43770dd32d57a5504dc84f15d963cc93689a6e3962e02f7b7e779e9417005a4d",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "4b29431385249bbb572920ae4cedfc7bb43fd0670caf7c99af19c19e960c55b4",
+   "blend_modes": [
+    0,
+    0
+   ],
+   "alphas": [
+    1.0,
+    1.0
+   ],
+   "top_sampled_alpha": 255,
+   "bytes": 25948,
+   "binary_sha256": "43770dd32d57a5504dc84f15d963cc93689a6e3962e02f7b7e779e9417005a4d",
+   "top_image_class": "fully-opaque"
+  },
+  "alpha-negative-as1-varying": {
+   "sha256": "af80f56dcec532df74b17da5c25476da63088c899b55b1b3dd3ecdd23d957309",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "fb7ee339b7b7a094055e83604cd3d9c0ef82b69071c69555c4b5e3c176b94236",
+   "blend_modes": [
+    0,
+    0
+   ],
+   "alphas": [
+    1.0,
+    1.0
+   ],
+   "top_sampled_alpha": 255,
+   "bytes": 26060,
+   "binary_sha256": "af80f56dcec532df74b17da5c25476da63088c899b55b1b3dd3ecdd23d957309",
+   "top_image_class": "varying-alpha"
+  }
+ },
+ "proof_chain": [
+  "binary fixture re-parsed with Blender io_scene_fbx parse_fbx: exact source IDs, 2 Video nodes with byte-exact Content, exact BlendModes/Alphas, retargeted OO (videoA->base kept, videoB->top), geometry/UV subtree tree_eq-identical to base",
+  "embedded PNGs independently decoded: chunk CRCs valid, filter bytes 0, sampled texels exact, varying-alpha texels (row0col1 a=0, row1col0 a=127) proven",
+  "ASCII twins parsed with the SAME pinned fbx-rs 0.1.4 syntax layer (binary fixtures consumed by the twin generator prove pinned-layer parseability): videos/modes/alphas/oo/op_diffuse extracted per variant",
+  "per-sample expected linear results derived independently in Python closed-form (sRGB->linear + Cnext=Cdst*(1-a)+Csrc*a), NOT Rust re-runs"
+ ],
+ "tools": {
+  "generator": "generate-alpha-fbx-fixtures.py (Blender io_scene_fbx raw writer; run: blender --background --python ... -- <outdir>)",
+  "ascii_twin": "coordination/reports/M2M-035-r1-fbx/ascii-twin-generator.rs (QA tooling, fbx-rs =0.1.4 scratch cargo project)",
+  "twin_verifier": "verify_twin.rs (copied into this report dir; rebuild: cargo build --release --bin verify_twin in a scratch project with fbx-rs =0.1.4)"
+ },
+ "flag_resolution": {
+  "template": "Definitions PropertyTemplate FbxFileTexture (Blender exporter defaults): AlphaSource=2, Texture alpha=1.0, PremultiplyAlpha=1, UseMipMap=0, UVSwap=0, CurrentMappingType=0, TextureTypeUse=0, placement vectors present; object-level UseMaterial=1/UVSet/WrapMode=1 win in sampler() prop() object-first",
+  "sampler_gate_result": "flag gate PASSES for all alpha fixtures via template fallback; varying tops refused at image gate :214-216 (typed, kept)",
+  "authority": {
+   "AlphaSource=2": "Blender exporter default (export_fbx_bin.py:400, comment 'texture's alpha', name guessed); phong route requires ==2 (phong_scene.rs:312); editor_raw.rs:1848 template; sampler allows {0,2} (layered_sample_plan.rs:122)",
+   "PremultiplyAlpha=1": "Blender exporter default True (export_fbx_bin.py:402); phong route requires ==1 (phong_scene.rs:313); sampler allows {0,1} (:123); SDK plain-boolean: true = premultiplied",
+   "Texture alpha=1.0": "neutral multiplier; fbx-rs default 1.0 (scene_material.rs:1784); sampler requires ==1.0 (:127)",
+   "verification_item": "FBX SDK EAlphaSource/EBlendMode enum LABELS absent from pinned sources; values qualified by project routes; labels pending FBX SDK 2020 headers"
+  },
+  "neutrality_proof": "PremultiplyAlpha=1 neutral ONLY for proven-opaque images (a255: rgb*1==rgb); varying tops are straight-alpha data => template PM=1 misdescribes them => mismatch kept refused (:215); candidates carry explicit object-level PM=0",
+  "docs": [
+   "ALPHA-FLAG-RESOLUTION.md",
+   "PATCH-PROPOSAL.md"
+  ],
+  "negative_rebuild": "first-tranche wrong-flag negatives used the varying top PNG and were refused at the varying-image gate (:215) before reaching the sampler flag gate; rebuilt with a fully opaque top PNG so AlphaSource=1 / PremultiplyAlpha=2 genuinely exercise :122/:123; the varying path keeps its own boundary refusal (N18 + as1-varying attestation)",
+  "attestation_design": "straight_alpha_attestation() reuses sampler()'s object-first/template-fallback resolution; PremultiplyAlpha==1 with varying alpha returns None -> typed refusal 'varying layered image alpha not yet qualified' (N18 pin, message unchanged); object-level PM=0 over template PM=1 is the resolution witness (straight candidates carry provenance 'object')"
+ },
+ "patch": {
+  "status": "scratch patch, report-only scope per HAL 6930; HAL owns overlapping native Rust FBX/WGPU files and live gates; integration after GLB compression gate or isolated claim transfer",
+  "base_revision": "ae0adc87f67cc45b2633e13ecca3360ccf5bae82",
+  "base_identity": "patched files verified byte-identical between 884a3a14 and ae0adc87",
+  "files": {
+   "src-tauri/m2m-fbx-transfer/src/layered_sample_plan.rs": "patch/layered_sample_plan.rs.patch",
+   "src-tauri/m2m-scene-render-plan/src/layered_glsl.rs": "patch/layered_glsl.rs.patch",
+   "src-tauri/m2m-fbx-transfer/tests/layered_alpha_straight.rs": "patch/tests/layered_alpha_straight.rs (new file, drop-in, public API only)",
+   "src-tauri/m2m-fbx-transfer/src/layered_composite.rs": "UNCHANGED (kernel already computes a = rgba[3] * opacity; opaque oracle tests remain valid)",
+   "src-tauri/m2m-ui-gtk4/tests/layered_native_coverage_witness.rs": "patch/tests/layered_native_coverage_witness.rs (scratch scaffold per HAL 7020: source leg + Vulkan A/B/W readback witness + raw roundtrip; [POST-INTEGRATION] asserts marked; see NATIVE-WGSL-INTEGRATION.md)"
+  },
+  "verification_without_cargo": [
+   "rustfmt --edition 2021 parse check: 0 errors on both patched files and the test file",
+   "git apply --check against fresh git-archive extraction of ae0adc87: BOTH CLEAN",
+   "diff audit: 6 removed lines in sample_plan (all intentional replacements), 0 removed in glsl (purely additive), module tests untouched",
+   "no heavy cargo build per HAL 6930; compile+test gate deferred to HAL slot"
+  ],
+  "bounded_subset": "explicit straight alpha PremultiplyAlpha==0 (object-level or template), AlphaSource in {0,2}, Texture alpha==1.0, opaque base image proven, modes {0,4} only, coverage*opacity in common-linear space; no ambiguity relaxation; SDK enum labels unverified -> ambiguous sources stay refused",
+  "opaque_gates_preserved": "existing callers delegate with coverage 1.0; opaque path bit-for-bit unchanged; opaque_images/OpaqueImageProof untouched; existing module tests unmodified",
+  "native_wgsl_proposal": "NATIVE-WGSL-INTEGRATION.md (commit 789b5db0): additive proof carrier in LayeredEditorTransfer + OpaqueLayer.coverage + cov_layer WGSL flag-selected beside untouched opaque_layer; GLSL twin reference/validation only; program generation alone not qualified render",
+  "implementation_series_7042": {
+   "base": "3ac44403 (current HAL candidate with clearcoat vec4 tail)",
+   "prerequisite": "layered_sample_plan.rs.patch + layered_glsl.rs.patch (commit 4a5f8423) land first",
+   "files": {
+    "src-tauri/m2m-fbx-transfer/src/layered_editor_transfer.rs": "patch/layered_editor_transfer.rs.patch (VaryingAlphaTransfer carrier + draw flag + boundary gates + opaque test pins)",
+    "src-tauri/wgpu-renderer/src/gltf.rs": "patch/gltf.rs.patch (OpaqueLayer.coverage, additive)",
+    "src-tauri/wgpu-renderer/src/nonordinary_scene.rs": "patch/nonordinary_scene.rs.patch (coverage:false literal)",
+    "src-tauri/m2m-ui-gtk4/src/native_materials.rs": "patch/native_materials.rs.patch (proof consumption + coverage field)",
+    "src-tauri/wgpu-renderer/src/skinned.rs": "patch/skinned.rs.patch (WGSL layer_cov_a/b + cov_layer/layered_diffuse + call-site flag selection + cov_params + gates + uniform 52->60)"
+   },
+   "uniform_layout": "cov tail BEFORE clearcoat in struct; explicit_shader anchors on clearcoat line -> ordinary+explicit consistent with one packing point; shadow struct untouched; limits +60 floats both sites; bindings/caps unchanged",
+   "opaque_exactness": "layered_diffuse cov<=0.5 calls unchanged opaque_layer with identical args; emissive/specular single samples keep .rgb bindings for vec3f consumers",
+   "verification": "all 5 git apply --check clean vs fresh 3ac44403 extraction; rustfmt parse clean (gltf needs sibling gltf_projection_tests.rs in scratch dir only); no cargo per 7042"
+  }
+ }
+}

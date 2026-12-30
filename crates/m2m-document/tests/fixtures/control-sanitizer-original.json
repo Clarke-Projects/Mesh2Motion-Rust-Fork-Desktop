@@ -1,0 +1,7393 @@
+{
+  "source_sha256": "a3ea39498a62648de3bf43d891b30eea58889355f51c2e324d9bcf12eddfc629",
+  "fixtures": [
+    {
+      "name": "relative",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "animations/human-base-animations.glb",
+          "build": "animations/human-base-animations.glb",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "animations/human-base-animations.glb"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "animations/human-base-animations.glb",
+            "renderer": "animations/human-base-animations.glb",
+            "version": "animations/human-base-animations.glb"
+          },
+          "last_error": "animations/human-base-animations.glb"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "animations/human-base-animations.glb",
+            "model_asset": "animations/human-base-animations.glb",
+            "rig_asset": "animations/human-base-animations.glb",
+            "animation_assets": [
+              "animations/human-base-animations.glb"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "animations/human-base-animations.glb",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "animations/human-base-animations.glb"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "animations/human-base-animations.glb"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "animations/human-base-animations.glb",
+          "build": "animations/human-base-animations.glb",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "animations/human-base-animations.glb"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "animations/human-base-animations.glb",
+            "renderer": "animations/human-base-animations.glb",
+            "version": "animations/human-base-animations.glb"
+          },
+          "last_error": "animations/human-base-animations.glb"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "animations/human-base-animations.glb",
+            "model_asset": "animations/human-base-animations.glb",
+            "rig_asset": "animations/human-base-animations.glb",
+            "animation_assets": [
+              "animations/human-base-animations.glb"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "animations/human-base-animations.glb",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "animations/human-base-animations.glb"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "animations/human-base-animations.glb"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "relative_simple",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "rigs/rig-human.glb",
+          "build": "rigs/rig-human.glb",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "rigs/rig-human.glb"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "rigs/rig-human.glb",
+            "renderer": "rigs/rig-human.glb",
+            "version": "rigs/rig-human.glb"
+          },
+          "last_error": "rigs/rig-human.glb"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "rigs/rig-human.glb",
+            "model_asset": "rigs/rig-human.glb",
+            "rig_asset": "rigs/rig-human.glb",
+            "animation_assets": [
+              "rigs/rig-human.glb"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "rigs/rig-human.glb",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "rigs/rig-human.glb"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "rigs/rig-human.glb"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "rigs/rig-human.glb",
+          "build": "rigs/rig-human.glb",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "rigs/rig-human.glb"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "rigs/rig-human.glb",
+            "renderer": "rigs/rig-human.glb",
+            "version": "rigs/rig-human.glb"
+          },
+          "last_error": "rigs/rig-human.glb"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "rigs/rig-human.glb",
+            "model_asset": "rigs/rig-human.glb",
+            "rig_asset": "rigs/rig-human.glb",
+            "animation_assets": [
+              "rigs/rig-human.glb"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "rigs/rig-human.glb",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "rigs/rig-human.glb"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "rigs/rig-human.glb"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "plain",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "Intel WebGL 2.0",
+          "build": "Intel WebGL 2.0",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "Intel WebGL 2.0"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "Intel WebGL 2.0",
+            "renderer": "Intel WebGL 2.0",
+            "version": "Intel WebGL 2.0"
+          },
+          "last_error": "Intel WebGL 2.0"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "Intel WebGL 2.0",
+            "model_asset": "Intel WebGL 2.0",
+            "rig_asset": "Intel WebGL 2.0",
+            "animation_assets": [
+              "Intel WebGL 2.0"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "Intel WebGL 2.0",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "Intel WebGL 2.0"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "Intel WebGL 2.0"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "Intel WebGL 2.0",
+          "build": "Intel WebGL 2.0",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "Intel WebGL 2.0"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "Intel WebGL 2.0",
+            "renderer": "Intel WebGL 2.0",
+            "version": "Intel WebGL 2.0"
+          },
+          "last_error": "Intel WebGL 2.0"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "Intel WebGL 2.0",
+            "model_asset": "Intel WebGL 2.0",
+            "rig_asset": "Intel WebGL 2.0",
+            "animation_assets": [
+              "Intel WebGL 2.0"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "Intel WebGL 2.0",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "Intel WebGL 2.0"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "Intel WebGL 2.0"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "remote_url",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "https://example.invalid/path",
+          "build": "https://example.invalid/path",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "https://example.invalid/path"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "https://example.invalid/path",
+            "renderer": "https://example.invalid/path",
+            "version": "https://example.invalid/path"
+          },
+          "last_error": "https://example.invalid/path"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "https://example.invalid/path",
+            "model_asset": "https://example.invalid/path",
+            "rig_asset": "https://example.invalid/path",
+            "animation_assets": [
+              "https://example.invalid/path"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "https://example.invalid/path",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "https://example.invalid/path"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "https://example.invalid/path"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "https://example.invalid/path",
+          "build": "https://example.invalid/path",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "https://example.invalid/path"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "https://example.invalid/path",
+            "renderer": "https://example.invalid/path",
+            "version": "https://example.invalid/path"
+          },
+          "last_error": "https://example.invalid/path"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "https://example.invalid/path",
+            "model_asset": "https://example.invalid/path",
+            "rig_asset": "https://example.invalid/path",
+            "animation_assets": [
+              "https://example.invalid/path"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "https://example.invalid/path",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "https://example.invalid/path"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "https://example.invalid/path"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "division",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "speed / time",
+          "build": "speed / time",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "speed / time"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "speed / time",
+            "renderer": "speed / time",
+            "version": "speed / time"
+          },
+          "last_error": "speed / time"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "speed / time",
+            "model_asset": "speed / time",
+            "rig_asset": "speed / time",
+            "animation_assets": [
+              "speed / time"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "speed / time",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "speed / time"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "speed / time"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "speed / time",
+          "build": "speed / time",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "speed / time"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "speed / time",
+            "renderer": "speed / time",
+            "version": "speed / time"
+          },
+          "last_error": "speed / time"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "speed / time",
+            "model_asset": "speed / time",
+            "rig_asset": "speed / time",
+            "animation_assets": [
+              "speed / time"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "speed / time",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "speed / time"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "speed / time"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "note",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "Animation / Idle",
+          "build": "Animation / Idle",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "Animation / Idle"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "Animation / Idle",
+            "renderer": "Animation / Idle",
+            "version": "Animation / Idle"
+          },
+          "last_error": "Animation / Idle"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "Animation / Idle",
+            "model_asset": "Animation / Idle",
+            "rig_asset": "Animation / Idle",
+            "animation_assets": [
+              "Animation / Idle"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "Animation / Idle",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "Animation / Idle"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "Animation / Idle"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "Animation / Idle",
+          "build": "Animation / Idle",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "Animation / Idle"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "Animation / Idle",
+            "renderer": "Animation / Idle",
+            "version": "Animation / Idle"
+          },
+          "last_error": "Animation / Idle"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "Animation / Idle",
+            "model_asset": "Animation / Idle",
+            "rig_asset": "Animation / Idle",
+            "animation_assets": [
+              "Animation / Idle"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "Animation / Idle",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "Animation / Idle"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "Animation / Idle"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "file_start",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "file:///etc/fake",
+          "build": "file:///etc/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "file:///etc/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "file:///etc/fake",
+            "renderer": "file:///etc/fake",
+            "version": "file:///etc/fake"
+          },
+          "last_error": "file:///etc/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "file:///etc/fake",
+            "model_asset": "file:///etc/fake",
+            "rig_asset": "file:///etc/fake",
+            "animation_assets": [
+              "file:///etc/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "file:///etc/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "file:///etc/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "file:///etc/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "[redacted]",
+          "build": "[redacted]",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "[redacted]"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "[redacted]",
+            "renderer": "[redacted]",
+            "version": "[redacted]"
+          },
+          "last_error": "[redacted]"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "[redacted]",
+            "model_asset": "[redacted]",
+            "rig_asset": "[redacted]",
+            "animation_assets": [
+              "[redacted]"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "[redacted]",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "[redacted]"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "[redacted]"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "file_upper",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "FILE:/home/example/fake",
+          "build": "FILE:/home/example/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "FILE:/home/example/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "FILE:/home/example/fake",
+            "renderer": "FILE:/home/example/fake",
+            "version": "FILE:/home/example/fake"
+          },
+          "last_error": "FILE:/home/example/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "FILE:/home/example/fake",
+            "model_asset": "FILE:/home/example/fake",
+            "rig_asset": "FILE:/home/example/fake",
+            "animation_assets": [
+              "FILE:/home/example/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "FILE:/home/example/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "FILE:/home/example/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "FILE:/home/example/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "[redacted]",
+          "build": "[redacted]",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "[redacted]"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "[redacted]",
+            "renderer": "[redacted]",
+            "version": "[redacted]"
+          },
+          "last_error": "[redacted]"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "[redacted]",
+            "model_asset": "[redacted]",
+            "rig_asset": "[redacted]",
+            "animation_assets": [
+              "[redacted]"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "[redacted]",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "[redacted]"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "[redacted]"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "file_embedded",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "error opening file:///tmp/fake",
+          "build": "error opening file:///tmp/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "error opening file:///tmp/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "error opening file:///tmp/fake",
+            "renderer": "error opening file:///tmp/fake",
+            "version": "error opening file:///tmp/fake"
+          },
+          "last_error": "error opening file:///tmp/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "error opening file:///tmp/fake",
+            "model_asset": "error opening file:///tmp/fake",
+            "rig_asset": "error opening file:///tmp/fake",
+            "animation_assets": [
+              "error opening file:///tmp/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "error opening file:///tmp/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "error opening file:///tmp/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "error opening file:///tmp/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "error opening file:///tmp/fake",
+          "build": "error opening file:///tmp/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "error opening file:///tmp/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "error opening file:///tmp/fake",
+            "renderer": "error opening file:///tmp/fake",
+            "version": "error opening file:///tmp/fake"
+          },
+          "last_error": "error opening file:///tmp/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "error opening file:///tmp/fake",
+            "model_asset": "error opening file:///tmp/fake",
+            "rig_asset": "error opening file:///tmp/fake",
+            "animation_assets": [
+              "error opening file:///tmp/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "error opening file:///tmp/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "error opening file:///tmp/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "error opening file:///tmp/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "posix_start",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "/tmp/fake",
+          "build": "/tmp/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "/tmp/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "/tmp/fake",
+            "renderer": "/tmp/fake",
+            "version": "/tmp/fake"
+          },
+          "last_error": "/tmp/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "/tmp/fake",
+            "model_asset": "/tmp/fake",
+            "rig_asset": "/tmp/fake",
+            "animation_assets": [
+              "/tmp/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "/tmp/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "/tmp/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "/tmp/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "[redacted]",
+          "build": "[redacted]",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "[redacted]"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "[redacted]",
+            "renderer": "[redacted]",
+            "version": "[redacted]"
+          },
+          "last_error": "[redacted]"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "[redacted]",
+            "model_asset": "[redacted]",
+            "rig_asset": "[redacted]",
+            "animation_assets": [
+              "[redacted]"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "[redacted]",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "[redacted]"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "[redacted]"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "home_embedded",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed at /home/example/fake",
+          "build": "failed at /home/example/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at /home/example/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed at /home/example/fake",
+            "renderer": "failed at /home/example/fake",
+            "version": "failed at /home/example/fake"
+          },
+          "last_error": "failed at /home/example/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed at /home/example/fake",
+            "model_asset": "failed at /home/example/fake",
+            "rig_asset": "failed at /home/example/fake",
+            "animation_assets": [
+              "failed at /home/example/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed at /home/example/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed at /home/example/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed at /home/example/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "[redacted]",
+          "build": "[redacted]",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "[redacted]"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "[redacted]",
+            "renderer": "[redacted]",
+            "version": "[redacted]"
+          },
+          "last_error": "[redacted]"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "[redacted]",
+            "model_asset": "[redacted]",
+            "rig_asset": "[redacted]",
+            "animation_assets": [
+              "[redacted]"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "[redacted]",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "[redacted]"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "[redacted]"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "users_embedded",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed at /Users/example/fake",
+          "build": "failed at /Users/example/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at /Users/example/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed at /Users/example/fake",
+            "renderer": "failed at /Users/example/fake",
+            "version": "failed at /Users/example/fake"
+          },
+          "last_error": "failed at /Users/example/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed at /Users/example/fake",
+            "model_asset": "failed at /Users/example/fake",
+            "rig_asset": "failed at /Users/example/fake",
+            "animation_assets": [
+              "failed at /Users/example/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed at /Users/example/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed at /Users/example/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed at /Users/example/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "[redacted]",
+          "build": "[redacted]",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "[redacted]"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "[redacted]",
+            "renderer": "[redacted]",
+            "version": "[redacted]"
+          },
+          "last_error": "[redacted]"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "[redacted]",
+            "model_asset": "[redacted]",
+            "rig_asset": "[redacted]",
+            "animation_assets": [
+              "[redacted]"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "[redacted]",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "[redacted]"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "[redacted]"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "root_embedded",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed at /root/fake",
+          "build": "failed at /root/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at /root/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed at /root/fake",
+            "renderer": "failed at /root/fake",
+            "version": "failed at /root/fake"
+          },
+          "last_error": "failed at /root/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed at /root/fake",
+            "model_asset": "failed at /root/fake",
+            "rig_asset": "failed at /root/fake",
+            "animation_assets": [
+              "failed at /root/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed at /root/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed at /root/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed at /root/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "[redacted]",
+          "build": "[redacted]",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "[redacted]"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "[redacted]",
+            "renderer": "[redacted]",
+            "version": "[redacted]"
+          },
+          "last_error": "[redacted]"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "[redacted]",
+            "model_asset": "[redacted]",
+            "rig_asset": "[redacted]",
+            "animation_assets": [
+              "[redacted]"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "[redacted]",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "[redacted]"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "[redacted]"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "tmp_embedded",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed at /tmp/fake",
+          "build": "failed at /tmp/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at /tmp/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed at /tmp/fake",
+            "renderer": "failed at /tmp/fake",
+            "version": "failed at /tmp/fake"
+          },
+          "last_error": "failed at /tmp/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed at /tmp/fake",
+            "model_asset": "failed at /tmp/fake",
+            "rig_asset": "failed at /tmp/fake",
+            "animation_assets": [
+              "failed at /tmp/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed at /tmp/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed at /tmp/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed at /tmp/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed at /tmp/fake",
+          "build": "failed at /tmp/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at /tmp/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed at /tmp/fake",
+            "renderer": "failed at /tmp/fake",
+            "version": "failed at /tmp/fake"
+          },
+          "last_error": "failed at /tmp/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed at /tmp/fake",
+            "model_asset": "failed at /tmp/fake",
+            "rig_asset": "failed at /tmp/fake",
+            "animation_assets": [
+              "failed at /tmp/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed at /tmp/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed at /tmp/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed at /tmp/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "mnt_embedded",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed at /mnt/volume/fake",
+          "build": "failed at /mnt/volume/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at /mnt/volume/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed at /mnt/volume/fake",
+            "renderer": "failed at /mnt/volume/fake",
+            "version": "failed at /mnt/volume/fake"
+          },
+          "last_error": "failed at /mnt/volume/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed at /mnt/volume/fake",
+            "model_asset": "failed at /mnt/volume/fake",
+            "rig_asset": "failed at /mnt/volume/fake",
+            "animation_assets": [
+              "failed at /mnt/volume/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed at /mnt/volume/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed at /mnt/volume/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed at /mnt/volume/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed at /mnt/volume/fake",
+          "build": "failed at /mnt/volume/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at /mnt/volume/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed at /mnt/volume/fake",
+            "renderer": "failed at /mnt/volume/fake",
+            "version": "failed at /mnt/volume/fake"
+          },
+          "last_error": "failed at /mnt/volume/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed at /mnt/volume/fake",
+            "model_asset": "failed at /mnt/volume/fake",
+            "rig_asset": "failed at /mnt/volume/fake",
+            "animation_assets": [
+              "failed at /mnt/volume/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed at /mnt/volume/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed at /mnt/volume/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed at /mnt/volume/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "opt_embedded",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "error: /opt/fake",
+          "build": "error: /opt/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "error: /opt/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "error: /opt/fake",
+            "renderer": "error: /opt/fake",
+            "version": "error: /opt/fake"
+          },
+          "last_error": "error: /opt/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "error: /opt/fake",
+            "model_asset": "error: /opt/fake",
+            "rig_asset": "error: /opt/fake",
+            "animation_assets": [
+              "error: /opt/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "error: /opt/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "error: /opt/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "error: /opt/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "error: /opt/fake",
+          "build": "error: /opt/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "error: /opt/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "error: /opt/fake",
+            "renderer": "error: /opt/fake",
+            "version": "error: /opt/fake"
+          },
+          "last_error": "error: /opt/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "error: /opt/fake",
+            "model_asset": "error: /opt/fake",
+            "rig_asset": "error: /opt/fake",
+            "animation_assets": [
+              "error: /opt/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "error: /opt/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "error: /opt/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "error: /opt/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "quoted_posix",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "error \"/var/fake\"",
+          "build": "error \"/var/fake\"",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "error \"/var/fake\""
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "error \"/var/fake\"",
+            "renderer": "error \"/var/fake\"",
+            "version": "error \"/var/fake\""
+          },
+          "last_error": "error \"/var/fake\""
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "error \"/var/fake\"",
+            "model_asset": "error \"/var/fake\"",
+            "rig_asset": "error \"/var/fake\"",
+            "animation_assets": [
+              "error \"/var/fake\""
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "error \"/var/fake\"",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "error \"/var/fake\""
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "error \"/var/fake\""
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "error \"/var/fake\"",
+          "build": "error \"/var/fake\"",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "error \"/var/fake\""
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "error \"/var/fake\"",
+            "renderer": "error \"/var/fake\"",
+            "version": "error \"/var/fake\""
+          },
+          "last_error": "error \"/var/fake\""
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "error \"/var/fake\"",
+            "model_asset": "error \"/var/fake\"",
+            "rig_asset": "error \"/var/fake\"",
+            "animation_assets": [
+              "error \"/var/fake\""
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "error \"/var/fake\"",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "error \"/var/fake\""
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "error \"/var/fake\""
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "equals_posix",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "model=/tmp/example",
+          "build": "model=/tmp/example",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "model=/tmp/example"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "model=/tmp/example",
+            "renderer": "model=/tmp/example",
+            "version": "model=/tmp/example"
+          },
+          "last_error": "model=/tmp/example"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "model=/tmp/example",
+            "model_asset": "model=/tmp/example",
+            "rig_asset": "model=/tmp/example",
+            "animation_assets": [
+              "model=/tmp/example"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "model=/tmp/example",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "model=/tmp/example"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "model=/tmp/example"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "model=/tmp/example",
+          "build": "model=/tmp/example",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "model=/tmp/example"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "model=/tmp/example",
+            "renderer": "model=/tmp/example",
+            "version": "model=/tmp/example"
+          },
+          "last_error": "model=/tmp/example"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "model=/tmp/example",
+            "model_asset": "model=/tmp/example",
+            "rig_asset": "model=/tmp/example",
+            "animation_assets": [
+              "model=/tmp/example"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "model=/tmp/example",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "model=/tmp/example"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "model=/tmp/example"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "win_start",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "D:\\Fake\\mesh.glb",
+          "build": "D:\\Fake\\mesh.glb",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "D:\\Fake\\mesh.glb"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "D:\\Fake\\mesh.glb",
+            "renderer": "D:\\Fake\\mesh.glb",
+            "version": "D:\\Fake\\mesh.glb"
+          },
+          "last_error": "D:\\Fake\\mesh.glb"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "D:\\Fake\\mesh.glb",
+            "model_asset": "D:\\Fake\\mesh.glb",
+            "rig_asset": "D:\\Fake\\mesh.glb",
+            "animation_assets": [
+              "D:\\Fake\\mesh.glb"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "D:\\Fake\\mesh.glb",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "D:\\Fake\\mesh.glb"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "D:\\Fake\\mesh.glb"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "[redacted]",
+          "build": "[redacted]",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "[redacted]"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "[redacted]",
+            "renderer": "[redacted]",
+            "version": "[redacted]"
+          },
+          "last_error": "[redacted]"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "[redacted]",
+            "model_asset": "[redacted]",
+            "rig_asset": "[redacted]",
+            "animation_assets": [
+              "[redacted]"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "[redacted]",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "[redacted]"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "[redacted]"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "win_cusers",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed at C:\\Users\\Example\\fake",
+          "build": "failed at C:\\Users\\Example\\fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at C:\\Users\\Example\\fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed at C:\\Users\\Example\\fake",
+            "renderer": "failed at C:\\Users\\Example\\fake",
+            "version": "failed at C:\\Users\\Example\\fake"
+          },
+          "last_error": "failed at C:\\Users\\Example\\fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed at C:\\Users\\Example\\fake",
+            "model_asset": "failed at C:\\Users\\Example\\fake",
+            "rig_asset": "failed at C:\\Users\\Example\\fake",
+            "animation_assets": [
+              "failed at C:\\Users\\Example\\fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed at C:\\Users\\Example\\fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed at C:\\Users\\Example\\fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed at C:\\Users\\Example\\fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "[redacted]",
+          "build": "[redacted]",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "[redacted]"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "[redacted]",
+            "renderer": "[redacted]",
+            "version": "[redacted]"
+          },
+          "last_error": "[redacted]"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "[redacted]",
+            "model_asset": "[redacted]",
+            "rig_asset": "[redacted]",
+            "animation_assets": [
+              "[redacted]"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "[redacted]",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "[redacted]"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "[redacted]"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "win_other_embedded",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed at D:\\Fake\\mesh.glb",
+          "build": "failed at D:\\Fake\\mesh.glb",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at D:\\Fake\\mesh.glb"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed at D:\\Fake\\mesh.glb",
+            "renderer": "failed at D:\\Fake\\mesh.glb",
+            "version": "failed at D:\\Fake\\mesh.glb"
+          },
+          "last_error": "failed at D:\\Fake\\mesh.glb"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed at D:\\Fake\\mesh.glb",
+            "model_asset": "failed at D:\\Fake\\mesh.glb",
+            "rig_asset": "failed at D:\\Fake\\mesh.glb",
+            "animation_assets": [
+              "failed at D:\\Fake\\mesh.glb"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed at D:\\Fake\\mesh.glb",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed at D:\\Fake\\mesh.glb"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed at D:\\Fake\\mesh.glb"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed at D:\\Fake\\mesh.glb",
+          "build": "failed at D:\\Fake\\mesh.glb",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at D:\\Fake\\mesh.glb"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed at D:\\Fake\\mesh.glb",
+            "renderer": "failed at D:\\Fake\\mesh.glb",
+            "version": "failed at D:\\Fake\\mesh.glb"
+          },
+          "last_error": "failed at D:\\Fake\\mesh.glb"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed at D:\\Fake\\mesh.glb",
+            "model_asset": "failed at D:\\Fake\\mesh.glb",
+            "rig_asset": "failed at D:\\Fake\\mesh.glb",
+            "animation_assets": [
+              "failed at D:\\Fake\\mesh.glb"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed at D:\\Fake\\mesh.glb",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed at D:\\Fake\\mesh.glb"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed at D:\\Fake\\mesh.glb"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "win_slash",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "D:/Fake/mesh.glb",
+          "build": "D:/Fake/mesh.glb",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "D:/Fake/mesh.glb"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "D:/Fake/mesh.glb",
+            "renderer": "D:/Fake/mesh.glb",
+            "version": "D:/Fake/mesh.glb"
+          },
+          "last_error": "D:/Fake/mesh.glb"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "D:/Fake/mesh.glb",
+            "model_asset": "D:/Fake/mesh.glb",
+            "rig_asset": "D:/Fake/mesh.glb",
+            "animation_assets": [
+              "D:/Fake/mesh.glb"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "D:/Fake/mesh.glb",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "D:/Fake/mesh.glb"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "D:/Fake/mesh.glb"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "D:/Fake/mesh.glb",
+          "build": "D:/Fake/mesh.glb",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "D:/Fake/mesh.glb"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "D:/Fake/mesh.glb",
+            "renderer": "D:/Fake/mesh.glb",
+            "version": "D:/Fake/mesh.glb"
+          },
+          "last_error": "D:/Fake/mesh.glb"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "D:/Fake/mesh.glb",
+            "model_asset": "D:/Fake/mesh.glb",
+            "rig_asset": "D:/Fake/mesh.glb",
+            "animation_assets": [
+              "D:/Fake/mesh.glb"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "D:/Fake/mesh.glb",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "D:/Fake/mesh.glb"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "D:/Fake/mesh.glb"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "win_slash_embedded",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed at D:/Fake/mesh.glb",
+          "build": "failed at D:/Fake/mesh.glb",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at D:/Fake/mesh.glb"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed at D:/Fake/mesh.glb",
+            "renderer": "failed at D:/Fake/mesh.glb",
+            "version": "failed at D:/Fake/mesh.glb"
+          },
+          "last_error": "failed at D:/Fake/mesh.glb"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed at D:/Fake/mesh.glb",
+            "model_asset": "failed at D:/Fake/mesh.glb",
+            "rig_asset": "failed at D:/Fake/mesh.glb",
+            "animation_assets": [
+              "failed at D:/Fake/mesh.glb"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed at D:/Fake/mesh.glb",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed at D:/Fake/mesh.glb"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed at D:/Fake/mesh.glb"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed at D:/Fake/mesh.glb",
+          "build": "failed at D:/Fake/mesh.glb",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at D:/Fake/mesh.glb"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed at D:/Fake/mesh.glb",
+            "renderer": "failed at D:/Fake/mesh.glb",
+            "version": "failed at D:/Fake/mesh.glb"
+          },
+          "last_error": "failed at D:/Fake/mesh.glb"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed at D:/Fake/mesh.glb",
+            "model_asset": "failed at D:/Fake/mesh.glb",
+            "rig_asset": "failed at D:/Fake/mesh.glb",
+            "animation_assets": [
+              "failed at D:/Fake/mesh.glb"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed at D:/Fake/mesh.glb",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed at D:/Fake/mesh.glb"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed at D:/Fake/mesh.glb"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "unc_start",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "\\\\server\\share\\fake",
+          "build": "\\\\server\\share\\fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "\\\\server\\share\\fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "\\\\server\\share\\fake",
+            "renderer": "\\\\server\\share\\fake",
+            "version": "\\\\server\\share\\fake"
+          },
+          "last_error": "\\\\server\\share\\fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "\\\\server\\share\\fake",
+            "model_asset": "\\\\server\\share\\fake",
+            "rig_asset": "\\\\server\\share\\fake",
+            "animation_assets": [
+              "\\\\server\\share\\fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "\\\\server\\share\\fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "\\\\server\\share\\fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "\\\\server\\share\\fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "[redacted]",
+          "build": "[redacted]",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "[redacted]"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "[redacted]",
+            "renderer": "[redacted]",
+            "version": "[redacted]"
+          },
+          "last_error": "[redacted]"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "[redacted]",
+            "model_asset": "[redacted]",
+            "rig_asset": "[redacted]",
+            "animation_assets": [
+              "[redacted]"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "[redacted]",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "[redacted]"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "[redacted]"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "unc_embedded",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed at \\\\server\\share\\fake",
+          "build": "failed at \\\\server\\share\\fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at \\\\server\\share\\fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed at \\\\server\\share\\fake",
+            "renderer": "failed at \\\\server\\share\\fake",
+            "version": "failed at \\\\server\\share\\fake"
+          },
+          "last_error": "failed at \\\\server\\share\\fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed at \\\\server\\share\\fake",
+            "model_asset": "failed at \\\\server\\share\\fake",
+            "rig_asset": "failed at \\\\server\\share\\fake",
+            "animation_assets": [
+              "failed at \\\\server\\share\\fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed at \\\\server\\share\\fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed at \\\\server\\share\\fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed at \\\\server\\share\\fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed at \\\\server\\share\\fake",
+          "build": "failed at \\\\server\\share\\fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at \\\\server\\share\\fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed at \\\\server\\share\\fake",
+            "renderer": "failed at \\\\server\\share\\fake",
+            "version": "failed at \\\\server\\share\\fake"
+          },
+          "last_error": "failed at \\\\server\\share\\fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed at \\\\server\\share\\fake",
+            "model_asset": "failed at \\\\server\\share\\fake",
+            "rig_asset": "failed at \\\\server\\share\\fake",
+            "animation_assets": [
+              "failed at \\\\server\\share\\fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed at \\\\server\\share\\fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed at \\\\server\\share\\fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed at \\\\server\\share\\fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "unc_slash",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed at //server/share/fake",
+          "build": "failed at //server/share/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at //server/share/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed at //server/share/fake",
+            "renderer": "failed at //server/share/fake",
+            "version": "failed at //server/share/fake"
+          },
+          "last_error": "failed at //server/share/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed at //server/share/fake",
+            "model_asset": "failed at //server/share/fake",
+            "rig_asset": "failed at //server/share/fake",
+            "animation_assets": [
+              "failed at //server/share/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed at //server/share/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed at //server/share/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed at //server/share/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed at //server/share/fake",
+          "build": "failed at //server/share/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at //server/share/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed at //server/share/fake",
+            "renderer": "failed at //server/share/fake",
+            "version": "failed at //server/share/fake"
+          },
+          "last_error": "failed at //server/share/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed at //server/share/fake",
+            "model_asset": "failed at //server/share/fake",
+            "rig_asset": "failed at //server/share/fake",
+            "animation_assets": [
+              "failed at //server/share/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed at //server/share/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed at //server/share/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed at //server/share/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "home_tilde",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "~/fake",
+          "build": "~/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "~/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "~/fake",
+            "renderer": "~/fake",
+            "version": "~/fake"
+          },
+          "last_error": "~/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "~/fake",
+            "model_asset": "~/fake",
+            "rig_asset": "~/fake",
+            "animation_assets": [
+              "~/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "~/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "~/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "~/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "[redacted]",
+          "build": "[redacted]",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "[redacted]"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "[redacted]",
+            "renderer": "[redacted]",
+            "version": "[redacted]"
+          },
+          "last_error": "[redacted]"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "[redacted]",
+            "model_asset": "[redacted]",
+            "rig_asset": "[redacted]",
+            "animation_assets": [
+              "[redacted]"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "[redacted]",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "[redacted]"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "[redacted]"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "home_tilde_embedded",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed at ~\\fake",
+          "build": "failed at ~\\fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at ~\\fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed at ~\\fake",
+            "renderer": "failed at ~\\fake",
+            "version": "failed at ~\\fake"
+          },
+          "last_error": "failed at ~\\fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed at ~\\fake",
+            "model_asset": "failed at ~\\fake",
+            "rig_asset": "failed at ~\\fake",
+            "animation_assets": [
+              "failed at ~\\fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed at ~\\fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed at ~\\fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed at ~\\fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "[redacted]",
+          "build": "[redacted]",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "[redacted]"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "[redacted]",
+            "renderer": "[redacted]",
+            "version": "[redacted]"
+          },
+          "last_error": "[redacted]"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "[redacted]",
+            "model_asset": "[redacted]",
+            "rig_asset": "[redacted]",
+            "animation_assets": [
+              "[redacted]"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "[redacted]",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "[redacted]"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "[redacted]"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "path_traversal_key",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "../fake",
+          "build": "../fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "../fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "../fake",
+            "renderer": "../fake",
+            "version": "../fake"
+          },
+          "last_error": "../fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "../fake",
+            "model_asset": "../fake",
+            "rig_asset": "../fake",
+            "animation_assets": [
+              "../fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "../fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "../fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "../fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "../fake",
+          "build": "../fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "../fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "../fake",
+            "renderer": "../fake",
+            "version": "../fake"
+          },
+          "last_error": "../fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "../fake",
+            "model_asset": "../fake",
+            "rig_asset": "../fake",
+            "animation_assets": [
+              "../fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "../fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "../fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "../fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "double_slash_key",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "rigs//fake",
+          "build": "rigs//fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "rigs//fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "rigs//fake",
+            "renderer": "rigs//fake",
+            "version": "rigs//fake"
+          },
+          "last_error": "rigs//fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "rigs//fake",
+            "model_asset": "rigs//fake",
+            "rig_asset": "rigs//fake",
+            "animation_assets": [
+              "rigs//fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "rigs//fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "rigs//fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "rigs//fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "rigs//fake",
+          "build": "rigs//fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "rigs//fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "rigs//fake",
+            "renderer": "rigs//fake",
+            "version": "rigs//fake"
+          },
+          "last_error": "rigs//fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "rigs//fake",
+            "model_asset": "rigs//fake",
+            "rig_asset": "rigs//fake",
+            "animation_assets": [
+              "rigs//fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "rigs//fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "rigs//fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "rigs//fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "dot_key",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "./fake",
+          "build": "./fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "./fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "./fake",
+            "renderer": "./fake",
+            "version": "./fake"
+          },
+          "last_error": "./fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "./fake",
+            "model_asset": "./fake",
+            "rig_asset": "./fake",
+            "animation_assets": [
+              "./fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "./fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "./fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "./fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "./fake",
+          "build": "./fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "./fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "./fake",
+            "renderer": "./fake",
+            "version": "./fake"
+          },
+          "last_error": "./fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "./fake",
+            "model_asset": "./fake",
+            "rig_asset": "./fake",
+            "animation_assets": [
+              "./fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "./fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "./fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "./fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "scheme_key",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "asset:fake",
+          "build": "asset:fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "asset:fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "asset:fake",
+            "renderer": "asset:fake",
+            "version": "asset:fake"
+          },
+          "last_error": "asset:fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "asset:fake",
+            "model_asset": "asset:fake",
+            "rig_asset": "asset:fake",
+            "animation_assets": [
+              "asset:fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "asset:fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "asset:fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "asset:fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "asset:fake",
+          "build": "asset:fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "asset:fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "asset:fake",
+            "renderer": "asset:fake",
+            "version": "asset:fake"
+          },
+          "last_error": "asset:fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "asset:fake",
+            "model_asset": "asset:fake",
+            "rig_asset": "asset:fake",
+            "animation_assets": [
+              "asset:fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "asset:fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "asset:fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "asset:fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "backslash_key",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "rigs\\fake",
+          "build": "rigs\\fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "rigs\\fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "rigs\\fake",
+            "renderer": "rigs\\fake",
+            "version": "rigs\\fake"
+          },
+          "last_error": "rigs\\fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "rigs\\fake",
+            "model_asset": "rigs\\fake",
+            "rig_asset": "rigs\\fake",
+            "animation_assets": [
+              "rigs\\fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "rigs\\fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "rigs\\fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "rigs\\fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "rigs\\fake",
+          "build": "rigs\\fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "rigs\\fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "rigs\\fake",
+            "renderer": "rigs\\fake",
+            "version": "rigs\\fake"
+          },
+          "last_error": "rigs\\fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "rigs\\fake",
+            "model_asset": "rigs\\fake",
+            "rig_asset": "rigs\\fake",
+            "animation_assets": [
+              "rigs\\fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "rigs\\fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "rigs\\fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "rigs\\fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "empty",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "",
+          "build": "",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": ""
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "",
+            "renderer": "",
+            "version": ""
+          },
+          "last_error": ""
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "",
+            "model_asset": "",
+            "rig_asset": "",
+            "animation_assets": [
+              ""
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              ""
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": ""
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "",
+          "build": "",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": ""
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "",
+            "renderer": "",
+            "version": ""
+          },
+          "last_error": ""
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "",
+            "model_asset": "",
+            "rig_asset": "",
+            "animation_assets": [
+              ""
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              ""
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": ""
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "mixed_case",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "eRrOr aT /hOmE/example/fake",
+          "build": "eRrOr aT /hOmE/example/fake",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "eRrOr aT /hOmE/example/fake"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "eRrOr aT /hOmE/example/fake",
+            "renderer": "eRrOr aT /hOmE/example/fake",
+            "version": "eRrOr aT /hOmE/example/fake"
+          },
+          "last_error": "eRrOr aT /hOmE/example/fake"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "eRrOr aT /hOmE/example/fake",
+            "model_asset": "eRrOr aT /hOmE/example/fake",
+            "rig_asset": "eRrOr aT /hOmE/example/fake",
+            "animation_assets": [
+              "eRrOr aT /hOmE/example/fake"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "eRrOr aT /hOmE/example/fake",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "eRrOr aT /hOmE/example/fake"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "eRrOr aT /hOmE/example/fake"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "[redacted]",
+          "build": "[redacted]",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "[redacted]"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "[redacted]",
+            "renderer": "[redacted]",
+            "version": "[redacted]"
+          },
+          "last_error": "[redacted]"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "[redacted]",
+            "model_asset": "[redacted]",
+            "rig_asset": "[redacted]",
+            "animation_assets": [
+              "[redacted]"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "[redacted]",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "[redacted]"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "[redacted]"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "unicode_plain",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "Éléphant 🦊",
+          "build": "Éléphant 🦊",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "Éléphant 🦊"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "Éléphant 🦊",
+            "renderer": "Éléphant 🦊",
+            "version": "Éléphant 🦊"
+          },
+          "last_error": "Éléphant 🦊"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "Éléphant 🦊",
+            "model_asset": "Éléphant 🦊",
+            "rig_asset": "Éléphant 🦊",
+            "animation_assets": [
+              "Éléphant 🦊"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "Éléphant 🦊",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "Éléphant 🦊"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "Éléphant 🦊"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "Éléphant 🦊",
+          "build": "Éléphant 🦊",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "Éléphant 🦊"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "Éléphant 🦊",
+            "renderer": "Éléphant 🦊",
+            "version": "Éléphant 🦊"
+          },
+          "last_error": "Éléphant 🦊"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "Éléphant 🦊",
+            "model_asset": "Éléphant 🦊",
+            "rig_asset": "Éléphant 🦊",
+            "animation_assets": [
+              "Éléphant 🦊"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "Éléphant 🦊",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "Éléphant 🦊"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "Éléphant 🦊"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "unicode_bounded",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "Walk – 走路",
+          "build": "Walk – 走路",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "Walk – 走路"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "Walk – 走路",
+            "renderer": "Walk – 走路",
+            "version": "Walk – 走路"
+          },
+          "last_error": "Walk – 走路"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "Walk – 走路",
+            "model_asset": "Walk – 走路",
+            "rig_asset": "Walk – 走路",
+            "animation_assets": [
+              "Walk – 走路"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "Walk – 走路",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "Walk – 走路"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "Walk – 走路"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "Walk – 走路",
+          "build": "Walk – 走路",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "Walk – 走路"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "Walk – 走路",
+            "renderer": "Walk – 走路",
+            "version": "Walk – 走路"
+          },
+          "last_error": "Walk – 走路"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "Walk – 走路",
+            "model_asset": "Walk – 走路",
+            "rig_asset": "Walk – 走路",
+            "animation_assets": [
+              "Walk – 走路"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "Walk – 走路",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "Walk – 走路"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "Walk – 走路"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "negative_relative",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed animation: rigs/human.glb",
+          "build": "failed animation: rigs/human.glb",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed animation: rigs/human.glb"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed animation: rigs/human.glb",
+            "renderer": "failed animation: rigs/human.glb",
+            "version": "failed animation: rigs/human.glb"
+          },
+          "last_error": "failed animation: rigs/human.glb"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed animation: rigs/human.glb",
+            "model_asset": "failed animation: rigs/human.glb",
+            "rig_asset": "failed animation: rigs/human.glb",
+            "animation_assets": [
+              "failed animation: rigs/human.glb"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed animation: rigs/human.glb",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed animation: rigs/human.glb"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed animation: rigs/human.glb"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "failed animation: rigs/human.glb",
+          "build": "failed animation: rigs/human.glb",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed animation: rigs/human.glb"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "failed animation: rigs/human.glb",
+            "renderer": "failed animation: rigs/human.glb",
+            "version": "failed animation: rigs/human.glb"
+          },
+          "last_error": "failed animation: rigs/human.glb"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "failed animation: rigs/human.glb",
+            "model_asset": "failed animation: rigs/human.glb",
+            "rig_asset": "failed animation: rigs/human.glb",
+            "animation_assets": [
+              "failed animation: rigs/human.glb"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "failed animation: rigs/human.glb",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "failed animation: rigs/human.glb"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "failed animation: rigs/human.glb"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "bracket_path",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "missing [/tmp/fake]",
+          "build": "missing [/tmp/fake]",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "missing [/tmp/fake]"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "missing [/tmp/fake]",
+            "renderer": "missing [/tmp/fake]",
+            "version": "missing [/tmp/fake]"
+          },
+          "last_error": "missing [/tmp/fake]"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "missing [/tmp/fake]",
+            "model_asset": "missing [/tmp/fake]",
+            "rig_asset": "missing [/tmp/fake]",
+            "animation_assets": [
+              "missing [/tmp/fake]"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "missing [/tmp/fake]",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "missing [/tmp/fake]"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "missing [/tmp/fake]"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "missing [/tmp/fake]",
+          "build": "missing [/tmp/fake]",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "missing [/tmp/fake]"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "missing [/tmp/fake]",
+            "renderer": "missing [/tmp/fake]",
+            "version": "missing [/tmp/fake]"
+          },
+          "last_error": "missing [/tmp/fake]"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "missing [/tmp/fake]",
+            "model_asset": "missing [/tmp/fake]",
+            "rig_asset": "missing [/tmp/fake]",
+            "animation_assets": [
+              "missing [/tmp/fake]"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "missing [/tmp/fake]",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "missing [/tmp/fake]"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "missing [/tmp/fake]"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "bare_drive_relative",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "C:relative",
+          "build": "C:relative",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "C:relative"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "C:relative",
+            "renderer": "C:relative",
+            "version": "C:relative"
+          },
+          "last_error": "C:relative"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "C:relative",
+            "model_asset": "C:relative",
+            "rig_asset": "C:relative",
+            "animation_assets": [
+              "C:relative"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "C:relative",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "C:relative"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "C:relative"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "C:relative",
+          "build": "C:relative",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "C:relative"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "C:relative",
+            "renderer": "C:relative",
+            "version": "C:relative"
+          },
+          "last_error": "C:relative"
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "C:relative",
+            "model_asset": "C:relative",
+            "rig_asset": "C:relative",
+            "animation_assets": [
+              "C:relative"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "C:relative",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "C:relative"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "C:relative"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "optional_absent",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "1.0",
+          "build": "git:abc",
+          "uptime_ms": 1,
+          "diagnostics_enabled": false
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          }
+        },
+        "rigs": [],
+        "animations": [],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": false,
+            "type": "none",
+            "bone_count": 0
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "1.0",
+          "build": "git:abc",
+          "uptime_ms": 1,
+          "diagnostics_enabled": false
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          }
+        },
+        "rigs": [],
+        "animations": [],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": false,
+            "type": "none",
+            "bone_count": 0
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    },
+    {
+      "name": "phase_inputs_extra_original",
+      "input": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "1.0.0",
+          "build": "git:abc-test",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "last_error": "failed at /home/user/secret.glb",
+          "phase_inputs": {
+            "first_frame_rendered": true,
+            "has_loaded_model": true,
+            "engine_attached": true,
+            "active_meshes": 1,
+            "vertex_count": 3,
+            "unexpected_private_path": "/tmp/synthetic-hidden"
+          }
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "file:///etc/passwd",
+            "renderer": "Intel",
+            "version": "WebGL 2.0"
+          }
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "Human",
+            "model_asset": "/home/user/models/model-human.glb",
+            "rig_asset": "rigs/rig-human.glb",
+            "animation_assets": [
+              "animations/human-base-animations.glb",
+              "C:\\Users\\me\\anim.glb"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "/tmp/secret_anim",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "C:\\secret"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "/home/user/hips"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      },
+      "output": {
+        "meta": {
+          "schema_version": "1.0",
+          "sequence": 3,
+          "captured_at": "1970-01-01T00:00:00.000Z",
+          "age_ms": 0
+        },
+        "application": {
+          "phase": "ready",
+          "page": "explore",
+          "version": "1.0.0",
+          "build": "git:abc-test",
+          "uptime_ms": 100,
+          "diagnostics_enabled": false,
+          "phase_inputs": {
+            "first_frame_rendered": true,
+            "has_loaded_model": true,
+            "engine_attached": true,
+            "active_meshes": 1,
+            "vertex_count": 3,
+            "unexpected_private_path": "/tmp/synthetic-hidden"
+          },
+          "last_error": "[redacted]"
+        },
+        "renderer": {
+          "created": true,
+          "context_lost": false,
+          "loop": {
+            "active": true,
+            "stopped": false,
+            "consecutive_failures": 0
+          },
+          "canvas": {
+            "width": 800,
+            "height": 600
+          },
+          "gl": {
+            "vendor": "[redacted]",
+            "renderer": "Intel",
+            "version": "WebGL 2.0"
+          }
+        },
+        "rigs": [
+          {
+            "key": "human",
+            "display_name": "Human",
+            "model_asset": "[redacted]",
+            "rig_asset": "rigs/rig-human.glb",
+            "animation_assets": [
+              "animations/human-base-animations.glb",
+              "[redacted]"
+            ]
+          }
+        ],
+        "animations": [
+          {
+            "index": 0,
+            "name": "[redacted]",
+            "duration_s": 1,
+            "track_count": 2,
+            "source_type": "default-library",
+            "tags": [
+              "[redacted]"
+            ],
+            "rig": "human",
+            "origin": "loaded"
+          }
+        ],
+        "scene": {
+          "process_step": "animations-export",
+          "model": {
+            "loaded": true,
+            "mesh_count": 1,
+            "vertex_count": 10,
+            "triangle_count": 5
+          },
+          "skeleton": {
+            "loaded": true,
+            "type": "human",
+            "bone_count": 2,
+            "root_name": "[redacted]"
+          },
+          "animations": {
+            "loaded_count": 1
+          },
+          "camera": {
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "object_count": 1
+        }
+      }
+    }
+  ]
+}

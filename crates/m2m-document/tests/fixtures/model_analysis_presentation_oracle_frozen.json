@@ -1,0 +1,1168 @@
+{
+  "source": "mesh2motion-app/src/lib/processes/load-model/ModelAnalysisReport.ts (presentation projection kernels)",
+  "version": 1,
+  "radians_to_degrees": [
+    {
+      "input_bits": "0000000000000000",
+      "output_bits": "0000000000000000"
+    },
+    {
+      "input_bits": "8000000000000000",
+      "output_bits": "8000000000000000"
+    },
+    {
+      "input_bits": "3ff0000000000000",
+      "output_bits": "404ca5dc1a63c1f8"
+    },
+    {
+      "input_bits": "bff0000000000000",
+      "output_bits": "c04ca5dc1a63c1f8"
+    },
+    {
+      "input_bits": "3fe0000000000000",
+      "output_bits": "403ca5dc1a63c1f8"
+    },
+    {
+      "input_bits": "3ff921fb54442d18",
+      "output_bits": "4056800000000000"
+    },
+    {
+      "input_bits": "400921fb54442d18",
+      "output_bits": "4066800000000000"
+    },
+    {
+      "input_bits": "401921fb54442d18",
+      "output_bits": "4076800000000000"
+    },
+    {
+      "input_bits": "3e45798ee2308c3a",
+      "output_bits": "3ea339ab8414ce69"
+    },
+    {
+      "input_bits": "be45798ee2308c3a",
+      "output_bits": "bea339ab8414ce69"
+    },
+    {
+      "input_bits": "4197d78400000000",
+      "output_bits": "41f55826bdf4ee85"
+    },
+    {
+      "input_bits": "c197d78400000000",
+      "output_bits": "c1f55826bdf4ee85"
+    },
+    {
+      "input_bits": "3fb999999999999a",
+      "output_bits": "4016eb167b830193"
+    },
+    {
+      "input_bits": "0000000000000001",
+      "output_bits": "0000000000000039"
+    },
+    {
+      "input_bits": "7ff8000000000000",
+      "output_bits": "7ff8000000000000"
+    },
+    {
+      "input_bits": "7ff0000000000000",
+      "output_bits": "7ff0000000000000"
+    },
+    {
+      "input_bits": "fff0000000000000",
+      "output_bits": "fff0000000000000"
+    }
+  ],
+  "is_zero_vector": [
+    {
+      "input": {
+        "x_bits": "0000000000000000",
+        "y_bits": "0000000000000000",
+        "z_bits": "0000000000000000"
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x_bits": "3f1a36e2eb1c432d",
+        "y_bits": "0000000000000000",
+        "z_bits": "0000000000000000"
+      },
+      "output": false
+    },
+    {
+      "input": {
+        "x_bits": "3f1a36e2eb1c265a",
+        "y_bits": "0000000000000000",
+        "z_bits": "0000000000000000"
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x_bits": "3f1a36e2eb1c6000",
+        "y_bits": "0000000000000000",
+        "z_bits": "0000000000000000"
+      },
+      "output": false
+    },
+    {
+      "input": {
+        "x_bits": "8000000000000000",
+        "y_bits": "8000000000000000",
+        "z_bits": "8000000000000000"
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x_bits": "7ff8000000000000",
+        "y_bits": "0000000000000000",
+        "z_bits": "0000000000000000"
+      },
+      "output": false
+    },
+    {
+      "input": {
+        "x_bits": "3ff0000000000000",
+        "y_bits": "3ff0000000000000",
+        "z_bits": "3ff0000000000000"
+      },
+      "output": false
+    },
+    {
+      "input": {
+        "x_bits": "3f0a36e2eb1c432d",
+        "y_bits": "3f0a36e2eb1c432d",
+        "z_bits": "3f0a36e2eb1c432d"
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x_bits": "bf0a36e2eb1c432d",
+        "y_bits": "0000000000000000",
+        "z_bits": "0000000000000000"
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x_bits": "0000000000000000",
+        "y_bits": "3f1a36e2eb1c432d",
+        "z_bits": "0000000000000000"
+      },
+      "output": false
+    },
+    {
+      "input": {
+        "x_bits": "0000000000000000",
+        "y_bits": "0000000000000000",
+        "z_bits": "3f1a36e2eb1c432d"
+      },
+      "output": false
+    },
+    {
+      "input": {
+        "x_bits": "7ff0000000000000",
+        "y_bits": "0000000000000000",
+        "z_bits": "0000000000000000"
+      },
+      "output": false
+    }
+  ],
+  "is_unit_vector": [
+    {
+      "input": {
+        "x_bits": "3ff0000000000000",
+        "y_bits": "3ff0000000000000",
+        "z_bits": "3ff0000000000000"
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x_bits": "3ff00068db8bac71",
+        "y_bits": "3ff0000000000000",
+        "z_bits": "3ff0000000000000"
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x_bits": "3fefff2e48e8a71e",
+        "y_bits": "3ff0000000000000",
+        "z_bits": "3ff0000000000000"
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x_bits": "0000000000000000",
+        "y_bits": "0000000000000000",
+        "z_bits": "0000000000000000"
+      },
+      "output": false
+    },
+    {
+      "input": {
+        "x_bits": "3ff0000000000000",
+        "y_bits": "3ff0000000000000",
+        "z_bits": "3ff000346dc5d639"
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x_bits": "3ff0000000000000",
+        "y_bits": "3ff00068db8bac71",
+        "z_bits": "3ff0000000000000"
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x_bits": "8000000000000000",
+        "y_bits": "3ff0000000000000",
+        "z_bits": "3ff0000000000000"
+      },
+      "output": false
+    },
+    {
+      "input": {
+        "x_bits": "7ff8000000000000",
+        "y_bits": "3ff0000000000000",
+        "z_bits": "3ff0000000000000"
+      },
+      "output": false
+    },
+    {
+      "input": {
+        "x_bits": "3ff0000000000000",
+        "y_bits": "3ff0000000000000",
+        "z_bits": "3fefff972474538f"
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x_bits": "4000000000000000",
+        "y_bits": "4000000000000000",
+        "z_bits": "4000000000000000"
+      },
+      "output": false
+    },
+    {
+      "input": {
+        "x_bits": "3fefff972474538f",
+        "y_bits": "3ff0000000000000",
+        "z_bits": "3ff0000000000000"
+      },
+      "output": true
+    }
+  ],
+  "is_zero_rotation": [
+    {
+      "input": {
+        "x_bits": "0000000000000000",
+        "y_bits": "0000000000000000",
+        "z_bits": "0000000000000000"
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x_bits": "3f847ae147ae147b",
+        "y_bits": "0000000000000000",
+        "z_bits": "0000000000000000"
+      },
+      "output": false
+    },
+    {
+      "input": {
+        "x_bits": "3f847ae147adfdf7",
+        "y_bits": "0000000000000000",
+        "z_bits": "0000000000000000"
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x_bits": "3f847ae147ae2b00",
+        "y_bits": "0000000000000000",
+        "z_bits": "0000000000000000"
+      },
+      "output": false
+    },
+    {
+      "input": {
+        "x_bits": "8000000000000000",
+        "y_bits": "8000000000000000",
+        "z_bits": "8000000000000000"
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x_bits": "7ff8000000000000",
+        "y_bits": "0000000000000000",
+        "z_bits": "0000000000000000"
+      },
+      "output": false
+    },
+    {
+      "input": {
+        "x_bits": "4056800000000000",
+        "y_bits": "0000000000000000",
+        "z_bits": "0000000000000000"
+      },
+      "output": false
+    },
+    {
+      "input": {
+        "x_bits": "3f747ae147ae147b",
+        "y_bits": "3f747ae147ae147b",
+        "z_bits": "3f747ae147ae147b"
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x_bits": "3f847ae147ae147b",
+        "y_bits": "3f847ae147ae147b",
+        "z_bits": "3f847ae147ae147b"
+      },
+      "output": false
+    },
+    {
+      "input": {
+        "x_bits": "bf747ae147ae147b",
+        "y_bits": "0000000000000000",
+        "z_bits": "0000000000000000"
+      },
+      "output": true
+    },
+    {
+      "input": {
+        "x_bits": "7ff0000000000000",
+        "y_bits": "0000000000000000",
+        "z_bits": "0000000000000000"
+      },
+      "output": false
+    }
+  ],
+  "format_vector": [
+    {
+      "input": {
+        "x_bits": "3ff8000000000000",
+        "y_bits": "4004000000000000",
+        "z_bits": "400c000000000000"
+      },
+      "separator": ", ",
+      "output": "1.5, 2.5, 3.5"
+    },
+    {
+      "input": {
+        "x_bits": "3ff0000000000000",
+        "y_bits": "4000000000000000",
+        "z_bits": "4008000000000000"
+      },
+      "separator": " x ",
+      "output": "1 x 2 x 3"
+    },
+    {
+      "input": {
+        "x_bits": "7ff8000000000000",
+        "y_bits": "8000000000000000",
+        "z_bits": "4415af1d78b58c40"
+      },
+      "separator": ", ",
+      "output": "-, 0, 1.00e+20"
+    },
+    {
+      "input": {
+        "x_bits": "3f1a36e2eb1c432d",
+        "y_bits": "3ee4f8b588e368f1",
+        "z_bits": "0000000000000000"
+      },
+      "separator": " | ",
+      "output": "1.00e-4 | 1.00e-5 | 0"
+    },
+    {
+      "input": {
+        "x_bits": "40fe240000000000",
+        "y_bits": "bff8000000000000",
+        "z_bits": "3f647ae147ae147b"
+      },
+      "separator": "",
+      "output": "1.23e+5-1.50.003"
+    },
+    {
+      "input": {
+        "x_bits": "3e7ad7f29abcaf48",
+        "y_bits": "4415af1d78b58c40",
+        "z_bits": "8000000000000000"
+      },
+      "separator": " ~ ",
+      "output": "0 ~ 1.00e+20 ~ 0"
+    },
+    {
+      "input": {
+        "x_bits": "8000000000000000",
+        "y_bits": "8000000000000000",
+        "z_bits": "8000000000000000"
+      },
+      "separator": ", ",
+      "output": "0, 0, 0"
+    }
+  ],
+  "describe_exported_emissive": [
+    {
+      "input": {
+        "emissive_strength_bits": "0000000000000000",
+        "emissive_intensity": 1,
+        "emissive_hex": "#ff0000",
+        "exports_emissive_intensity": false,
+        "type": "MeshStandardMaterial"
+      },
+      "output": "none (black, no glow)"
+    },
+    {
+      "input": {
+        "emissive_strength_bits": "3f847ae147ae147b",
+        "emissive_intensity": 1,
+        "emissive_hex": "#ff0000",
+        "exports_emissive_intensity": false,
+        "type": "MeshStandardMaterial"
+      },
+      "output": "none (black, no glow)"
+    },
+    {
+      "input": {
+        "emissive_strength_bits": "8000000000000000",
+        "emissive_intensity": 0.5,
+        "emissive_hex": "#00ff00",
+        "exports_emissive_intensity": true,
+        "type": "MeshStandardMaterial"
+      },
+      "output": "none (black, no glow)"
+    },
+    {
+      "input": {
+        "emissive_strength_bits": "3f847ae12551fcab",
+        "emissive_intensity": 2,
+        "emissive_hex": "#0000ff",
+        "exports_emissive_intensity": false,
+        "type": "MeshPhongMaterial"
+      },
+      "output": "none (black, no glow)"
+    },
+    {
+      "input": {
+        "emissive_strength_bits": "3fe0000000000000",
+        "emissive_intensity": 0.5,
+        "emissive_hex": "#00ff00",
+        "exports_emissive_intensity": true,
+        "type": "MeshStandardMaterial"
+      },
+      "output": "#00ff00 at 0.5 intensity"
+    },
+    {
+      "input": {
+        "emissive_strength_bits": "3f86872b020c49ba",
+        "emissive_intensity": 2,
+        "emissive_hex": null,
+        "exports_emissive_intensity": true,
+        "type": "MeshStandardMaterial"
+      },
+      "output": "- at 2 intensity"
+    },
+    {
+      "input": {
+        "emissive_strength_bits": "3fe0000000000000",
+        "emissive_intensity": 1,
+        "emissive_hex": "#0000ff",
+        "exports_emissive_intensity": false,
+        "type": "MeshPhongMaterial"
+      },
+      "output": "#0000ff at full intensity (MeshPhongMaterial cannot export intensity)"
+    },
+    {
+      "input": {
+        "emissive_strength_bits": "3fe0000000000000",
+        "emissive_intensity": 1,
+        "emissive_hex": null,
+        "exports_emissive_intensity": false,
+        "type": ""
+      },
+      "output": "- at full intensity ( cannot export intensity)"
+    },
+    {
+      "input": {
+        "emissive_strength_bits": "7ff8000000000000",
+        "emissive_intensity": 1,
+        "emissive_hex": "#ff0000",
+        "exports_emissive_intensity": false,
+        "type": "MeshStandardMaterial"
+      },
+      "output": "#ff0000 at full intensity (MeshStandardMaterial cannot export intensity)"
+    },
+    {
+      "input": {
+        "emissive_strength_bits": "3f847ae16a0a2c4b",
+        "emissive_intensity": 0.25,
+        "emissive_hex": "#abc",
+        "exports_emissive_intensity": false,
+        "type": "MeshPhongMaterial"
+      },
+      "output": "#abc at full intensity (MeshPhongMaterial cannot export intensity)"
+    }
+  ],
+  "describe_parentage": [
+    {
+      "input": {
+        "parent_name": "root",
+        "transformed_ancestors": []
+      },
+      "output": "in root"
+    },
+    {
+      "input": {
+        "parent_name": "root",
+        "transformed_ancestors": [
+          "root"
+        ]
+      },
+      "output": "in root (transformed)"
+    },
+    {
+      "input": {
+        "parent_name": "root",
+        "transformed_ancestors": [
+          "a",
+          "b"
+        ]
+      },
+      "output": "in root, transformed by a, b"
+    },
+    {
+      "input": {
+        "parent_name": "root",
+        "transformed_ancestors": [
+          "root",
+          "extra"
+        ]
+      },
+      "output": "in root, transformed by root, extra"
+    },
+    {
+      "input": {
+        "parent_name": "",
+        "transformed_ancestors": []
+      },
+      "output": "in "
+    },
+    {
+      "input": {
+        "parent_name": "Ünicode 🎨 name",
+        "transformed_ancestors": [
+          "Ancestor 🦊",
+          "日本"
+        ]
+      },
+      "output": "in Ünicode 🎨 name, transformed by Ancestor 🦊, 日本"
+    },
+    {
+      "input": {
+        "parent_name": "a\"b<c>&d",
+        "transformed_ancestors": [
+          "x\"y",
+          "z<w"
+        ]
+      },
+      "output": "in a\"b<c>&d, transformed by x\"y, z<w"
+    },
+    {
+      "input": {
+        "parent_name": "root",
+        "transformed_ancestors": [
+          ""
+        ]
+      },
+      "output": "in root, transformed by "
+    }
+  ],
+  "material_properties": [
+    {
+      "input": {
+        "name": "A",
+        "type": "MeshPhongMaterial",
+        "color_hex": "#ffffff",
+        "emissive_hex": null,
+        "emissive_intensity": 1,
+        "emissive_strength": 0,
+        "exports_emissive_intensity": false,
+        "specular_hex": null,
+        "metalness": null,
+        "roughness": null,
+        "shininess": null,
+        "opacity": 1,
+        "transparent": false,
+        "vertex_colors": false,
+        "side": "front faces",
+        "texture_slots": []
+      },
+      "output": [
+        [
+          "Base color",
+          "#ffffff"
+        ],
+        [
+          "Opacity",
+          "1"
+        ],
+        [
+          "Transparent",
+          "no"
+        ],
+        [
+          "Vertex colors",
+          "no"
+        ],
+        [
+          "Renders",
+          "front faces"
+        ],
+        [
+          "Textures",
+          "none"
+        ]
+      ]
+    },
+    {
+      "input": {
+        "name": "A",
+        "type": "MeshPhongMaterial",
+        "color_hex": null,
+        "emissive_hex": null,
+        "emissive_intensity": 1,
+        "emissive_strength": 0,
+        "exports_emissive_intensity": false,
+        "specular_hex": null,
+        "metalness": null,
+        "roughness": null,
+        "shininess": null,
+        "opacity": 1,
+        "transparent": false,
+        "vertex_colors": false,
+        "side": "front faces",
+        "texture_slots": []
+      },
+      "output": [
+        [
+          "Opacity",
+          "1"
+        ],
+        [
+          "Transparent",
+          "no"
+        ],
+        [
+          "Vertex colors",
+          "no"
+        ],
+        [
+          "Renders",
+          "front faces"
+        ],
+        [
+          "Textures",
+          "none"
+        ]
+      ]
+    },
+    {
+      "input": {
+        "name": "A",
+        "type": "MeshStandardMaterial",
+        "color_hex": "#ffffff",
+        "emissive_hex": "#ff0000",
+        "emissive_intensity": 0.5,
+        "emissive_strength": 0.5,
+        "exports_emissive_intensity": true,
+        "specular_hex": null,
+        "metalness": null,
+        "roughness": null,
+        "shininess": null,
+        "opacity": 1,
+        "transparent": false,
+        "vertex_colors": false,
+        "side": "front faces",
+        "texture_slots": []
+      },
+      "output": [
+        [
+          "Base color",
+          "#ffffff"
+        ],
+        [
+          "Emissive color",
+          "#ff0000"
+        ],
+        [
+          "Emissive intensity",
+          "0.5"
+        ],
+        [
+          "Emissive in GLB export",
+          "#ff0000 at 0.5 intensity"
+        ],
+        [
+          "Opacity",
+          "1"
+        ],
+        [
+          "Transparent",
+          "no"
+        ],
+        [
+          "Vertex colors",
+          "no"
+        ],
+        [
+          "Renders",
+          "front faces"
+        ],
+        [
+          "Textures",
+          "none"
+        ]
+      ]
+    },
+    {
+      "input": {
+        "name": "A",
+        "type": "MeshPhongMaterial",
+        "color_hex": "#ffffff",
+        "emissive_hex": "#00ff00",
+        "emissive_intensity": 1,
+        "emissive_strength": 0.5,
+        "exports_emissive_intensity": false,
+        "specular_hex": null,
+        "metalness": null,
+        "roughness": null,
+        "shininess": null,
+        "opacity": 1,
+        "transparent": false,
+        "vertex_colors": false,
+        "side": "front faces",
+        "texture_slots": []
+      },
+      "output": [
+        [
+          "Base color",
+          "#ffffff"
+        ],
+        [
+          "Emissive color",
+          "#00ff00"
+        ],
+        [
+          "Emissive intensity",
+          "1"
+        ],
+        [
+          "Emissive in GLB export",
+          "#00ff00 at full intensity (MeshPhongMaterial cannot export intensity)"
+        ],
+        [
+          "Opacity",
+          "1"
+        ],
+        [
+          "Transparent",
+          "no"
+        ],
+        [
+          "Vertex colors",
+          "no"
+        ],
+        [
+          "Renders",
+          "front faces"
+        ],
+        [
+          "Textures",
+          "none"
+        ]
+      ]
+    },
+    {
+      "input": {
+        "name": "A",
+        "type": "MeshPhongMaterial",
+        "color_hex": "#ffffff",
+        "emissive_hex": null,
+        "emissive_intensity": 1,
+        "emissive_strength": 0,
+        "exports_emissive_intensity": false,
+        "specular_hex": null,
+        "metalness": 0.5,
+        "roughness": 0.25,
+        "shininess": 100,
+        "opacity": 1,
+        "transparent": false,
+        "vertex_colors": false,
+        "side": "front faces",
+        "texture_slots": []
+      },
+      "output": [
+        [
+          "Base color",
+          "#ffffff"
+        ],
+        [
+          "Metalness",
+          "0.5"
+        ],
+        [
+          "Roughness",
+          "0.25"
+        ],
+        [
+          "Shininess",
+          "100"
+        ],
+        [
+          "Opacity",
+          "1"
+        ],
+        [
+          "Transparent",
+          "no"
+        ],
+        [
+          "Vertex colors",
+          "no"
+        ],
+        [
+          "Renders",
+          "front faces"
+        ],
+        [
+          "Textures",
+          "none"
+        ]
+      ]
+    },
+    {
+      "input": {
+        "name": "A",
+        "type": "MeshPhongMaterial",
+        "color_hex": "#ffffff",
+        "emissive_hex": null,
+        "emissive_intensity": 1,
+        "emissive_strength": 0,
+        "exports_emissive_intensity": false,
+        "specular_hex": "#fff",
+        "metalness": 1,
+        "roughness": 0,
+        "shininess": 0,
+        "opacity": 1,
+        "transparent": false,
+        "vertex_colors": false,
+        "side": "front faces",
+        "texture_slots": []
+      },
+      "output": [
+        [
+          "Base color",
+          "#ffffff"
+        ],
+        [
+          "Metalness",
+          "1"
+        ],
+        [
+          "Roughness",
+          "0"
+        ],
+        [
+          "Shininess",
+          "0"
+        ],
+        [
+          "Specular color",
+          "#fff"
+        ],
+        [
+          "Opacity",
+          "1"
+        ],
+        [
+          "Transparent",
+          "no"
+        ],
+        [
+          "Vertex colors",
+          "no"
+        ],
+        [
+          "Renders",
+          "front faces"
+        ],
+        [
+          "Textures",
+          "none"
+        ]
+      ]
+    },
+    {
+      "input": {
+        "name": "A",
+        "type": "MeshPhongMaterial",
+        "color_hex": "#ffffff",
+        "emissive_hex": null,
+        "emissive_intensity": 1,
+        "emissive_strength": 0,
+        "exports_emissive_intensity": false,
+        "specular_hex": null,
+        "metalness": null,
+        "roughness": null,
+        "shininess": null,
+        "opacity": 1,
+        "transparent": false,
+        "vertex_colors": false,
+        "side": "front faces",
+        "texture_slots": [
+          "color",
+          "emissive",
+          "normal"
+        ]
+      },
+      "output": [
+        [
+          "Base color",
+          "#ffffff"
+        ],
+        [
+          "Opacity",
+          "1"
+        ],
+        [
+          "Transparent",
+          "no"
+        ],
+        [
+          "Vertex colors",
+          "no"
+        ],
+        [
+          "Renders",
+          "front faces"
+        ],
+        [
+          "Textures",
+          "color, emissive, normal"
+        ]
+      ]
+    },
+    {
+      "input": {
+        "name": "A",
+        "type": "MeshPhongMaterial",
+        "color_hex": "#ffffff",
+        "emissive_hex": null,
+        "emissive_intensity": 1,
+        "emissive_strength": 0,
+        "exports_emissive_intensity": false,
+        "specular_hex": null,
+        "metalness": null,
+        "roughness": null,
+        "shininess": null,
+        "opacity": 1,
+        "transparent": false,
+        "vertex_colors": false,
+        "side": "front faces",
+        "texture_slots": []
+      },
+      "output": [
+        [
+          "Base color",
+          "#ffffff"
+        ],
+        [
+          "Opacity",
+          "1"
+        ],
+        [
+          "Transparent",
+          "no"
+        ],
+        [
+          "Vertex colors",
+          "no"
+        ],
+        [
+          "Renders",
+          "front faces"
+        ],
+        [
+          "Textures",
+          "none"
+        ]
+      ]
+    },
+    {
+      "input": {
+        "name": "A",
+        "type": "MeshPhongMaterial",
+        "color_hex": "#ffffff",
+        "emissive_hex": null,
+        "emissive_intensity": 1,
+        "emissive_strength": 0,
+        "exports_emissive_intensity": false,
+        "specular_hex": null,
+        "metalness": null,
+        "roughness": null,
+        "shininess": null,
+        "opacity": 0.5,
+        "transparent": true,
+        "vertex_colors": true,
+        "side": "double sided",
+        "texture_slots": []
+      },
+      "output": [
+        [
+          "Base color",
+          "#ffffff"
+        ],
+        [
+          "Opacity",
+          "0.5"
+        ],
+        [
+          "Transparent",
+          "yes"
+        ],
+        [
+          "Vertex colors",
+          "yes"
+        ],
+        [
+          "Renders",
+          "double sided"
+        ],
+        [
+          "Textures",
+          "none"
+        ]
+      ]
+    },
+    {
+      "input": {
+        "name": "日本 🎨",
+        "type": "MaterialWithÜnicode",
+        "color_hex": "#ffffff",
+        "emissive_hex": null,
+        "emissive_intensity": 1,
+        "emissive_strength": 0,
+        "exports_emissive_intensity": false,
+        "specular_hex": null,
+        "metalness": null,
+        "roughness": null,
+        "shininess": null,
+        "opacity": 1,
+        "transparent": false,
+        "vertex_colors": false,
+        "side": "front faces",
+        "texture_slots": [
+          "color",
+          "日本"
+        ]
+      },
+      "output": [
+        [
+          "Base color",
+          "#ffffff"
+        ],
+        [
+          "Opacity",
+          "1"
+        ],
+        [
+          "Transparent",
+          "no"
+        ],
+        [
+          "Vertex colors",
+          "no"
+        ],
+        [
+          "Renders",
+          "front faces"
+        ],
+        [
+          "Textures",
+          "color, 日本"
+        ]
+      ]
+    },
+    {
+      "input": {
+        "name": "A",
+        "type": "MeshPhongMaterial",
+        "color_hex": "#ffffff",
+        "emissive_hex": null,
+        "emissive_intensity": 1,
+        "emissive_strength": 0,
+        "exports_emissive_intensity": false,
+        "specular_hex": null,
+        "metalness": 0.0001,
+        "roughness": 100000000000000000000,
+        "shininess": 99999,
+        "opacity": 0.5,
+        "transparent": false,
+        "vertex_colors": false,
+        "side": "front faces",
+        "texture_slots": []
+      },
+      "output": [
+        [
+          "Base color",
+          "#ffffff"
+        ],
+        [
+          "Metalness",
+          "1.00e-4"
+        ],
+        [
+          "Roughness",
+          "1.00e+20"
+        ],
+        [
+          "Shininess",
+          "99999"
+        ],
+        [
+          "Opacity",
+          "0.5"
+        ],
+        [
+          "Transparent",
+          "no"
+        ],
+        [
+          "Vertex colors",
+          "no"
+        ],
+        [
+          "Renders",
+          "front faces"
+        ],
+        [
+          "Textures",
+          "none"
+        ]
+      ]
+    }
+  ]
+}

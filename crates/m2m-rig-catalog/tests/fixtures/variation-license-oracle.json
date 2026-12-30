@@ -1,0 +1,90 @@
+[
+  {
+    "name": "cc0",
+    "description": "Public domain dedication. You can use, modify, and redistribute this asset without attribution."
+  },
+  {
+    "name": " CC0 1.0 ",
+    "description": "Public domain dedication. You can use, modify, and redistribute this asset without attribution."
+  },
+  {
+    "name": "Creative Commons CC0",
+    "description": "Public domain dedication. You can use, modify, and redistribute this asset without attribution."
+  },
+  {
+    "name": "cc-by",
+    "description": "Use is allowed, including commercial use, but attribution to the creator is required."
+  },
+  {
+    "name": "CC-BY 4.0",
+    "description": "Use is allowed, including commercial use, but attribution to the creator is required."
+  },
+  {
+    "name": "cc-by-sa",
+    "description": "Use and modification are allowed, but derivative works must be shared under the same license."
+  },
+  {
+    "name": "CC-SA",
+    "description": "Use and modification are allowed, but derivative works must be shared under the same license."
+  },
+  {
+    "name": "cc-by-sa 4.0",
+    "description": "Use and modification are allowed, but derivative works must be shared under the same license."
+  },
+  {
+    "name": "unknown",
+    "description": "License details are not available yet. Please verify usage terms before redistribution."
+  },
+  {
+    "name": "",
+    "description": "License details are not available yet. Please verify usage terms before redistribution."
+  },
+  {
+    "name": "MIT",
+    "description": "License details are not available yet. Please verify usage terms before redistribution."
+  },
+  {
+    "name": "  constructor  ",
+    "description": null
+  },
+  {
+    "name": "__proto__",
+    "description": null
+  },
+  {
+    "name": "cc-by-nc",
+    "description": "Use is allowed, including commercial use, but attribution to the creator is required."
+  },
+  {
+    "name": "cc-by-nc-sa",
+    "description": "Use is allowed, including commercial use, but attribution to the creator is required."
+  },
+  {
+    "name": "cc-by-nd",
+    "description": "Use is allowed, including commercial use, but attribution to the creator is required."
+  },
+  {
+    "name": "CC-BY-NC-ND",
+    "description": "Use is allowed, including commercial use, but attribution to the creator is required."
+  },
+  {
+    "name": "cc0-ish",
+    "description": "Public domain dedication. You can use, modify, and redistribute this asset without attribution."
+  },
+  {
+    "name": "cc-by-ish",
+    "description": "Use is allowed, including commercial use, but attribution to the creator is required."
+  },
+  {
+    "name": "cc0 cc-by",
+    "description": "Public domain dedication. You can use, modify, and redistribute this asset without attribution."
+  },
+  {
+    "name": "cc-by-sa cc-by",
+    "description": "Use and modification are allowed, but derivative works must be shared under the same license."
+  },
+  {
+    "name": "﻿CC0 ",
+    "description": "Public domain dedication. You can use, modify, and redistribute this asset without attribution."
+  }
+]

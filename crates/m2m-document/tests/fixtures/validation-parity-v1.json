@@ -1,0 +1,3480 @@
+{
+  "description": "Shared synthetic cross-language pure v1 validator characterization. Expected differences are observed legacy contracts, not endorsed behavior. No owner data.",
+  "live_fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "catalog": [
+    {
+      "id": "synthetic:bone:000",
+      "display_name": "root",
+      "index": 0,
+      "parent_id": null
+    },
+    {
+      "id": "synthetic:bone:001",
+      "display_name": "child",
+      "index": 1,
+      "parent_id": "synthetic:bone:000"
+    }
+  ],
+  "cases": [
+    {
+      "id": "valid-explicit-rest",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "valid",
+      "ts": "valid",
+      "reason": "Exact synthetic ordered catalog, explicit rest and UTF-8 clip name."
+    },
+    {
+      "id": "legacy-no-rest",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "valid",
+      "ts": "valid",
+      "reason": "Legacy absence is supported, never invent rest."
+    },
+    {
+      "id": "no-channels",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "valid",
+      "ts": "valid",
+      "reason": "An empty draft can be valid."
+    },
+    {
+      "id": "duplicate-channel",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          },
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "invalid",
+      "reason": "Both reject repeated bone/property channels after A2.3 hardening."
+    },
+    {
+      "id": "explicit-null-rest",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": null,
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "valid",
+      "ts": "invalid",
+      "reason": "Rust Option de-serializes null as no rest; TS rejects explicit null."
+    },
+    {
+      "id": "empty-rig-id",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "valid",
+      "reason": "Generic TS validator does not validate rig identifier."
+    },
+    {
+      "id": "nonhex-fingerprint-with-matching-live",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "not-a-hash"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "valid",
+      "reason": "Same caller fingerprint is not sufficient; Rust requires 64 hex.",
+      "live_fingerprint": "not-a-hash"
+    },
+    {
+      "id": "mismatched-live-fingerprint",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "invalid",
+      "reason": "Both reject a real fingerprint mismatch."
+    },
+    {
+      "id": "empty-root-parent",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": ""
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "valid",
+      "reason": "TS treats empty parent as root; Rust exact catalog and parent check reject."
+    },
+    {
+      "id": "missing-root-parent",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "valid",
+      "ts": "valid",
+      "reason": "Rust Option and TS generic validator both treat missing parent as root."
+    },
+    {
+      "id": "changed-live-catalog-name",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "alias",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "valid",
+      "reason": "Rust compares complete catalog; generic TS only fingerprint."
+    },
+    {
+      "id": "two-node-cycle-matching-catalog",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": "synthetic:bone:001"
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "invalid",
+      "reason": "Both pure validators reject a multi-node cycle even against an equally malformed synthetic catalog.",
+      "catalog": [
+        {
+          "id": "synthetic:bone:000",
+          "display_name": "root",
+          "index": 0,
+          "parent_id": "synthetic:bone:001"
+        },
+        {
+          "id": "synthetic:bone:001",
+          "display_name": "child",
+          "index": 1,
+          "parent_id": "synthetic:bone:000"
+        }
+      ]
+    },
+    {
+      "id": "self-parent",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:001"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "invalid",
+      "reason": "Both reject self-parent even against a matching synthetic catalog.",
+      "catalog": [
+        {
+          "id": "synthetic:bone:000",
+          "display_name": "root",
+          "index": 0,
+          "parent_id": null
+        },
+        {
+          "id": "synthetic:bone:001",
+          "display_name": "child",
+          "index": 1,
+          "parent_id": "synthetic:bone:001"
+        }
+      ]
+    },
+    {
+      "id": "unknown-parent",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "missing"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "invalid",
+      "reason": "Both reject missing parent.",
+      "catalog": [
+        {
+          "id": "synthetic:bone:000",
+          "display_name": "root",
+          "index": 0,
+          "parent_id": null
+        },
+        {
+          "id": "synthetic:bone:001",
+          "display_name": "child",
+          "index": 1,
+          "parent_id": "missing"
+        }
+      ]
+    },
+    {
+      "id": "duplicate-bone-id",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "invalid",
+      "reason": "Both reject duplicate bone identity.",
+      "catalog": [
+        {
+          "id": "synthetic:bone:000",
+          "display_name": "root",
+          "index": 0,
+          "parent_id": null
+        },
+        {
+          "id": "synthetic:bone:000",
+          "display_name": "child",
+          "index": 1,
+          "parent_id": "synthetic:bone:000"
+        }
+      ]
+    },
+    {
+      "id": "duplicate-index",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 0,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "invalid",
+      "reason": "Both reject duplicate indices.",
+      "catalog": [
+        {
+          "id": "synthetic:bone:000",
+          "display_name": "root",
+          "index": 0,
+          "parent_id": null
+        },
+        {
+          "id": "synthetic:bone:001",
+          "display_name": "child",
+          "index": 0,
+          "parent_id": "synthetic:bone:000"
+        }
+      ]
+    },
+    {
+      "id": "index-outside-u16",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 65536,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "parse_error",
+      "ts": "valid",
+      "reason": "Rust DTO u16 bounds enforced before semantic validation; TS generic accepts nonnegative integer."
+    },
+    {
+      "id": "fractional-index",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 0.5,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "parse_error",
+      "ts": "invalid",
+      "reason": "Rust DTO rejects fractional value, TS rejects noninteger index."
+    },
+    {
+      "id": "unknown-top-level-field",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        },
+        "extra": "unsupported"
+      },
+      "rust": "parse_error",
+      "ts": "valid",
+      "reason": "Rust deny_unknown_fields and TS generic validator ignores extra fields."
+    },
+    {
+      "id": "missing-validation",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1
+      },
+      "rust": "parse_error",
+      "ts": "valid",
+      "reason": "Rust requires typed validation field; TS computes errors without reading it."
+    },
+    {
+      "id": "unknown-interpolation",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "cubic"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "parse_error",
+      "ts": "invalid",
+      "reason": "Rust enum fails decode; TS validation reports invalid value."
+    },
+    {
+      "id": "stale-revision-zero",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 0,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "invalid",
+      "reason": "Revision must be positive."
+    },
+    {
+      "id": "revision-over-js-safe-limit",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 9007199254740992,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "invalid",
+      "reason": "Both enforce JavaScript exact integer ceiling."
+    },
+    {
+      "id": "rest-short",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "invalid",
+      "reason": "Both need one transform per bone."
+    },
+    {
+      "id": "quat-not-normalized-rest",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              2
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "invalid",
+      "reason": "Both reject invalid rest quaternion norm."
+    },
+    {
+      "id": "key-at-duration",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "valid",
+      "ts": "valid",
+      "reason": "End key exactly at clip duration accepted."
+    },
+    {
+      "id": "key-after-duration",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1.1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "invalid",
+      "reason": "Both reject key beyond duration."
+    },
+    {
+      "id": "duplicate-key-time",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 0,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "invalid",
+      "reason": "Both require strictly increasing time."
+    },
+    {
+      "id": "slerp-position",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "slerp"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "invalid",
+      "reason": "Both restrict slerp to quaternion channels."
+    },
+    {
+      "id": "positive-tiny-duration",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 0.0005
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 0.0005,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "valid",
+      "ts": "valid",
+      "reason": "Every strictly positive duration with in-range keys accepted."
+    },
+    {
+      "id": "duration-zero",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 0
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "invalid",
+      "reason": "Zero duration invalid."
+    },
+    {
+      "id": "rest-array-width",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "parse_error",
+      "ts": "invalid",
+      "reason": "Rust fixed array shape rejects decode, TS reports semantic invalidity."
+    },
+    {
+      "id": "three-node-cycle-disconnected-from-root",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:003"
+          },
+          {
+            "id": "synthetic:bone:002",
+            "display_name": "joint2",
+            "index": 2,
+            "parent_id": "synthetic:bone:001"
+          },
+          {
+            "id": "synthetic:bone:003",
+            "display_name": "joint3",
+            "index": 3,
+            "parent_id": "synthetic:bone:002"
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "invalid",
+      "ts": "invalid",
+      "reason": "Even a disconnected cycle not reached from a legitimate root is rejected.",
+      "catalog": [
+        {
+          "id": "synthetic:bone:000",
+          "display_name": "root",
+          "index": 0,
+          "parent_id": null
+        },
+        {
+          "id": "synthetic:bone:001",
+          "display_name": "child",
+          "index": 1,
+          "parent_id": "synthetic:bone:003"
+        },
+        {
+          "id": "synthetic:bone:002",
+          "display_name": "joint2",
+          "index": 2,
+          "parent_id": "synthetic:bone:001"
+        },
+        {
+          "id": "synthetic:bone:003",
+          "display_name": "joint3",
+          "index": 3,
+          "parent_id": "synthetic:bone:002"
+        }
+      ]
+    },
+    {
+      "id": "valid-multiple-root-catalog",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": null
+          }
+        ],
+        "rest_transforms": [
+          {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "position": [
+              0,
+              1,
+              0
+            ],
+            "quaternion": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "clip": {
+          "name": "Fixture ✓",
+          "duration_seconds": 1
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  1,
+                  2,
+                  3
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ],
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        }
+      },
+      "rust": "valid",
+      "ts": "valid",
+      "reason": "Independent root chains without cycles remain valid.",
+      "catalog": [
+        {
+          "id": "synthetic:bone:000",
+          "display_name": "root",
+          "index": 0,
+          "parent_id": null
+        },
+        {
+          "id": "synthetic:bone:001",
+          "display_name": "child",
+          "index": 1,
+          "parent_id": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[package]
+name = "m2m-fbx-transfer"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[dependencies]
+fbx-rs = "=0.1.4"
+mesh2motion-rust-fork-desktop-fbx = { path = "../fbx-loader" }
+m2m-scene = { path = "../m2m-scene" }
+m2m-fbx-scene = { path = "../m2m-fbx-scene" }
+m2m-scene-render-plan = { path = "../m2m-scene-render-plan" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "=0.11.1"
+
+[lints.rust]
+unsafe_code = "forbid"

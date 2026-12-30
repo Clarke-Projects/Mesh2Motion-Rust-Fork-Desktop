@@ -1,0 +1,283 @@
+{
+  "tokens": [
+    {
+      "name": "蹄",
+      "parsed": {
+        "tokens": [],
+        "side": "unknown",
+        "index": null,
+        "is_leaf": false
+      },
+      "normalized": ""
+    },
+    {
+      "name": "脊柱",
+      "parsed": {
+        "tokens": [],
+        "side": "unknown",
+        "index": null,
+        "is_leaf": false
+      },
+      "normalized": ""
+    },
+    {
+      "name": "左UpperArm_L",
+      "parsed": {
+        "tokens": [
+          "upper",
+          "arm"
+        ],
+        "side": "left",
+        "index": null,
+        "is_leaf": false
+      },
+      "normalized": "upperarml"
+    },
+    {
+      "name": "骨_HeadTop_End",
+      "parsed": {
+        "tokens": [
+          "head"
+        ],
+        "side": "unknown",
+        "index": null,
+        "is_leaf": true
+      },
+      "normalized": "headtopend"
+    },
+    {
+      "name": "Armature|mixamorig:左Hand_L",
+      "parsed": {
+        "tokens": [
+          "hand"
+        ],
+        "side": "left",
+        "index": null,
+        "is_leaf": false
+      },
+      "normalized": "handl"
+    },
+    {
+      "name": "Épaule_L",
+      "parsed": {
+        "tokens": [
+          "paule"
+        ],
+        "side": "left",
+        "index": null,
+        "is_leaf": false
+      },
+      "normalized": "paulel"
+    },
+    {
+      "name": "Кость_foot_r",
+      "parsed": {
+        "tokens": [
+          "foot"
+        ],
+        "side": "right",
+        "index": null,
+        "is_leaf": false
+      },
+      "normalized": "footr"
+    },
+    {
+      "name": "عظم_head",
+      "parsed": {
+        "tokens": [
+          "head"
+        ],
+        "side": "unknown",
+        "index": null,
+        "is_leaf": false
+      },
+      "normalized": "head"
+    },
+    {
+      "name": "骨🦴Tail_02",
+      "parsed": {
+        "tokens": [
+          "tail"
+        ],
+        "side": "unknown",
+        "index": 2,
+        "is_leaf": false
+      },
+      "normalized": "tail2"
+    },
+    {
+      "name": "Knee_R",
+      "parsed": {
+        "tokens": [
+          "knee"
+        ],
+        "side": "right",
+        "index": null,
+        "is_leaf": false
+      },
+      "normalized": "kneer"
+    },
+    {
+      "name": "İndex_01_L",
+      "parsed": {
+        "tokens": [
+          "i",
+          "ndex"
+        ],
+        "side": "left",
+        "index": 1,
+        "is_leaf": false
+      },
+      "normalized": "index1l"
+    },
+    {
+      "name": "ccbaſe_Hips",
+      "parsed": {
+        "tokens": [
+          "ccba",
+          "e",
+          "hips"
+        ],
+        "side": "unknown",
+        "index": null,
+        "is_leaf": false
+      },
+      "normalized": "ccbaehips"
+    },
+    {
+      "name": "mixamorig Hips",
+      "parsed": {
+        "tokens": [
+          "hips"
+        ],
+        "side": "unknown",
+        "index": null,
+        "is_leaf": false
+      },
+      "normalized": "hips"
+    },
+    {
+      "name": "mixamorig﻿Hips",
+      "parsed": {
+        "tokens": [
+          "hips"
+        ],
+        "side": "unknown",
+        "index": null,
+        "is_leaf": false
+      },
+      "normalized": "hips"
+    },
+    {
+      "name": "mixamorigHips",
+      "parsed": {
+        "tokens": [
+          "hips"
+        ],
+        "side": "unknown",
+        "index": null,
+        "is_leaf": false
+      },
+      "normalized": "hips"
+    },
+    {
+      "name": "骨:",
+      "parsed": {
+        "tokens": [],
+        "side": "unknown",
+        "index": null,
+        "is_leaf": false
+      },
+      "normalized": ""
+    },
+    {
+      "name": "﻿head",
+      "parsed": {
+        "tokens": [
+          "head"
+        ],
+        "side": "unknown",
+        "index": null,
+        "is_leaf": false
+      },
+      "normalized": "head"
+    }
+  ],
+  "source": [
+    {
+      "id": 1,
+      "name": "root",
+      "parent": null
+    },
+    {
+      "id": 2,
+      "name": "骨_pelvis",
+      "parent": 1
+    },
+    {
+      "id": 3,
+      "name": "脊柱_spine_01",
+      "parent": 2
+    },
+    {
+      "id": 4,
+      "name": "头_head",
+      "parent": 3
+    },
+    {
+      "id": 5,
+      "name": "装饰",
+      "parent": 1
+    }
+  ],
+  "target": [
+    {
+      "id": 1,
+      "name": "root",
+      "parent": null
+    },
+    {
+      "id": 2,
+      "name": "Кость_hips",
+      "parent": 1
+    },
+    {
+      "id": 3,
+      "name": "Épaule_spine_01",
+      "parent": 2
+    },
+    {
+      "id": 4,
+      "name": "头_head",
+      "parent": 3
+    },
+    {
+      "id": 5,
+      "name": "装饰",
+      "parent": 1
+    }
+  ],
+  "kind": "custom",
+  "pairs": [
+    [
+      1,
+      1
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      3
+    ]
+  ]
+}

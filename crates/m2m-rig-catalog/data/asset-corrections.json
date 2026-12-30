@@ -1,0 +1,10 @@
+{
+  "original_manifest_sha256": "03916e45cde430848b5e5f0c37249ab34fde861fc256398b8ade1b0f5978351e",
+  "corrected_manifest_sha256": "8923c433cc1aab1161e5fd6e62205144ace5e31af4213bd50c45dc28d98efa84",
+  "whale": { "old_hash": "968a63ead6ae92c9", "new_hash": "1cc5b0c9d35cde57" },
+  "animations": [
+    { "file": "bird/animations/hop.glb", "old": { "hash": "b12efab1da122766", "frame_count": 20, "duration": 0.7917 }, "new": { "hash": "f315870bf538f790", "frame_count": 21, "duration": 0.8333 } },
+    { "file": "human/animations/sword-attack-rm.glb", "old": { "hash": "17b9e193d3f1c6bf", "frame_count": 46, "duration": 1.875 }, "new": { "hash": "69a2d37e08ff9a17", "frame_count": 47, "duration": 1.9167 } },
+    { "file": "shark/animations/rest-pose.glb", "old": { "hash": "96996bdaa04451c9", "frame_count": 36, "duration": 1.4583 }, "new": { "hash": "ec1733137efa0145", "frame_count": 6, "duration": 0.2083 } }
+  ]
+}

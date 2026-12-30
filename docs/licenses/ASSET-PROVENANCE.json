@@ -1,0 +1,354 @@
+{
+  "scope": "Exact source/distribution provenance for reviewed retained assets, not blanket rights or live qualification.",
+  "official_app_commit": "017169ae6f7574d8fa75d893c38c2776386ca40b",
+  "official_app_tree": "70c6d3122646cd126cf8a17003852e5a7b298b67",
+  "app_license_blob": "94ad1fbd6db91a77e2890ebf92c868a1201308a6",
+  "app_readme_blob": "6cb0f5effe307e3e155f665aad863b21a455d3c9",
+  "app_manifest_blob": "adc70c00ddfc737b43d0024ed2da82c4a99ad3ce",
+  "app_rig_config_blob": "4e96f3e5017cbcdab4e5c896305ff78a9fd9a1d7",
+  "official_source_art_commit": "5f5b23426cca0de00093cd6ac81797cf95644278",
+  "official_source_art_tree": "5e9b04379b90bac8350a43aad4666de8fb7a64b5",
+  "source_art_license_blob": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+  "quaternius_license_blob": "43cf8d1c2253acecdef0f2a42817ff0b150ab5bd",
+  "review_paths": 27,
+  "exact_upstream_review_paths": 25,
+  "verified_derivative_review_paths": 2,
+  "variants": [
+    {
+      "rig": "bird",
+      "variant": "eagle",
+      "upstream_credit": "Mesh2Motion source-art repo; no separate creator in upstream UI",
+      "license_claim": "CC0 1.0; original publisher art scope/default variant",
+      "source_blend": "rig-variations/bird-eagle.blend",
+      "source_blend_git_blob": "d7e6f60213832949bf0c1ad3adc324d802be2aed",
+      "model": {
+        "path": "native-assets/assets/bird/variations/eagle.glb",
+        "sha256": "e6a4967e00cca98ede75d7165b178e1768e1f0c483e97041998ccc482bde1fc7",
+        "git_blob": "a783a6ab3ccc5dd3cf67582b517965b9b77d6df8",
+        "upstream_blob": "a783a6ab3ccc5dd3cf67582b517965b9b77d6df8",
+        "provenance": "exact upstream app blob"
+      },
+      "preview": {
+        "path": "native-assets/variation-previews/bird/eagle.png",
+        "sha256": "186f9f18ea3289a9006f67d25bf4364adba161b6ec87109e50f157c137ddbea5",
+        "git_blob": "bb722ba95563312f31a6d0035148f987fa2c4f24",
+        "upstream_blob": "bb722ba95563312f31a6d0035148f987fa2c4f24",
+        "provenance": "exact upstream app blob"
+      }
+    },
+    {
+      "rig": "bird",
+      "variant": "seagull",
+      "upstream_credit": "Mesh2Motion source-art repo; no separate creator in upstream UI",
+      "license_claim": "CC0 1.0; original publisher art scope/default variant",
+      "source_blend": "rig-variations/bird-seagull.blend",
+      "source_blend_git_blob": "50a7fb4d708c727640ebe28a1237f4b3eaa8e38d",
+      "model": {
+        "path": "native-assets/assets/bird/variations/seagull.glb",
+        "sha256": "ece6abb2400c6267115fe0bb168b086491e2ce4ab25751e9759d957b3c70c4d5",
+        "git_blob": "c237e114369484eb09caa398dc0b0214f61b14bf",
+        "upstream_blob": "c237e114369484eb09caa398dc0b0214f61b14bf",
+        "provenance": "exact upstream app blob"
+      },
+      "preview": {
+        "path": "native-assets/variation-previews/bird/seagull.png",
+        "sha256": "cffde3000d2f3399cc4818db86b22b74c5ba35e1c2ab5c741c5b475ae7a0a9a2",
+        "git_blob": "910590610317b2c6b701de3c6d22b2f69618e74b",
+        "upstream_blob": "910590610317b2c6b701de3c6d22b2f69618e74b",
+        "provenance": "exact upstream app blob"
+      }
+    },
+    {
+      "rig": "fox",
+      "variant": "base",
+      "upstream_credit": "Mesh2Motion source-art repo; no separate creator in upstream UI",
+      "license_claim": "CC0 1.0; original publisher art scope/default variant",
+      "source_blend": "rig-variations/fox-base.blend",
+      "source_blend_git_blob": "1588283939bc92d453ab2bddd0ba5d2b1ecbde53",
+      "model": {
+        "path": "native-assets/assets/fox/variations/base.glb",
+        "sha256": "b49a8f74c53aa905f537e36b51c718c4bd84accd11c0da2b2b85290396f20c21",
+        "git_blob": "1bb972b38618203eca4b8f3f9f4bca02c4eb3251",
+        "upstream_blob": "1bb972b38618203eca4b8f3f9f4bca02c4eb3251",
+        "provenance": "exact upstream app blob"
+      },
+      "preview": {
+        "path": "native-assets/variation-previews/fox/base.png",
+        "sha256": "12fe8fc85706f6f4b89a5ea7b79c3637b8dc886595f43926c3881f277527d83a",
+        "git_blob": "b716e9a914390694d1a8e0a3f147649ebf392b43",
+        "upstream_blob": "b716e9a914390694d1a8e0a3f147649ebf392b43",
+        "provenance": "exact upstream app blob"
+      }
+    },
+    {
+      "rig": "fox",
+      "variant": "dog",
+      "upstream_credit": "Mesh2Motion source-art repo; no separate creator in upstream UI",
+      "license_claim": "CC0 1.0; original publisher art scope/default variant",
+      "source_blend": "rig-variations/fox-dog.blend",
+      "source_blend_git_blob": "10b4b37a381d35fffdb2a640ad2334684924cb6b",
+      "model": {
+        "path": "native-assets/assets/fox/variations/dog.glb",
+        "sha256": "aeb01fa780ba63b1d4283434a944e977183c2c5fad14f827bdf5f1e5c308227c",
+        "git_blob": "a1f257e75b758059daaf434d854e6bb2137c8dfa",
+        "upstream_blob": "a1f257e75b758059daaf434d854e6bb2137c8dfa",
+        "provenance": "exact upstream app blob"
+      },
+      "preview": {
+        "path": "native-assets/variation-previews/fox/dog.png",
+        "sha256": "7877c62ab94a73d7d3f3705df4b6abddc24166c0ee7e643dcffd2f44fc2eedf2",
+        "git_blob": "70601e695e8c364308a5914d5f7cbb016395a363",
+        "upstream_blob": "70601e695e8c364308a5914d5f7cbb016395a363",
+        "provenance": "exact upstream app blob"
+      }
+    },
+    {
+      "rig": "fox",
+      "variant": "horse",
+      "upstream_credit": "Mesh2Motion source-art repo; no separate creator in upstream UI",
+      "license_claim": "CC0 1.0; original publisher art scope/default variant",
+      "source_blend": "rig-variations/fox-horse.blend",
+      "source_blend_git_blob": "bf1fa3845f037b99d0ab5148374536dbee825aa2",
+      "model": {
+        "path": "native-assets/assets/fox/variations/horse.glb",
+        "sha256": "5641c2283b2553e192097f7e309e2cc4d60a00cb9abd6a1c1ec798692cc4686a",
+        "git_blob": "c8e6a599ca87efb5a521d67851336cd3e01e66d5",
+        "upstream_blob": "c8e6a599ca87efb5a521d67851336cd3e01e66d5",
+        "provenance": "exact upstream app blob"
+      },
+      "preview": {
+        "path": "native-assets/variation-previews/fox/horse.png",
+        "sha256": "b0799f0afee43e8c4a65f0c9a170cc2f8987a4b7339c350f05a815164ffc8d2f",
+        "git_blob": "aec290120363bf91b89ffc631612b5e8a6dcd2f0",
+        "upstream_blob": "aec290120363bf91b89ffc631612b5e8a6dcd2f0",
+        "provenance": "exact upstream app blob"
+      }
+    },
+    {
+      "rig": "fox",
+      "variant": "panda",
+      "upstream_credit": "Mesh2Motion source-art repo; no separate creator in upstream UI",
+      "license_claim": "CC0 1.0; original publisher art scope/default variant",
+      "source_blend": "rig-variations/fox-panda.blend",
+      "source_blend_git_blob": "7f4d7df53543f4fc2e15f6351677cd1a17af270a",
+      "model": {
+        "path": "native-assets/assets/fox/variations/panda.glb",
+        "sha256": "03ddb2317e14748aaa7b71b255734e81bbf9bb5808e0d69da5fc94a1f4f77a80",
+        "git_blob": "23ed198d9334b7a1d17f5523d2cac023e8e33b7e",
+        "upstream_blob": "23ed198d9334b7a1d17f5523d2cac023e8e33b7e",
+        "provenance": "exact upstream app blob"
+      },
+      "preview": {
+        "path": "native-assets/variation-previews/fox/panda.png",
+        "sha256": "4c4763a7a4eeb6596f3615259878572b952f5eb50f783ef7d5a44f33aab6afa8",
+        "git_blob": "b8faa5f3c81a3bd4ca72bef953a8801be126141b",
+        "upstream_blob": "b8faa5f3c81a3bd4ca72bef953a8801be126141b",
+        "provenance": "exact upstream app blob"
+      }
+    },
+    {
+      "rig": "human",
+      "variant": "base",
+      "upstream_credit": "Quaternius",
+      "license_claim": "CC0 1.0; original publisher art scope/default variant",
+      "source_blend": "rig-variations/human-base.blend",
+      "source_blend_git_blob": "b78188daab4b566cc475e13faca50df4ea0a29d8",
+      "model": {
+        "path": "native-assets/assets/human/variations/base.glb",
+        "sha256": "0f4d69ed8c9a8b7ff4a4567c1ef8aa192a791837d00fc2944d3b9a68d1a475a6",
+        "git_blob": "2c3435bd3feb80b1d82709dae20a7b38638889d6",
+        "upstream_blob": "2c3435bd3feb80b1d82709dae20a7b38638889d6",
+        "provenance": "exact upstream app blob"
+      },
+      "preview": {
+        "path": "native-assets/variation-previews/human/base.png",
+        "sha256": "6f061ff4d72475ae031f8bcc03bd5741520407da413a55d0bc1eff811bb8ce1b",
+        "git_blob": "718ea06ebb70214a7b0f8f180e441c0f41cb86df",
+        "upstream_blob": "718ea06ebb70214a7b0f8f180e441c0f41cb86df",
+        "provenance": "exact upstream app blob"
+      }
+    },
+    {
+      "rig": "human",
+      "variant": "mannequin-female",
+      "upstream_credit": "Quaternius",
+      "license_claim": "CC0 1.0; original publisher art scope/default variant",
+      "source_blend": "rig-variations/human-mannequin-female.blend",
+      "source_blend_git_blob": "370f6ce1037933bc1d113d5d8ba9eb0a2f421551",
+      "model": {
+        "path": "native-assets/assets/human/variations/mannequin-female.glb",
+        "sha256": "9fefe4da6f3777634929227df04a1cbc8977c2bf1a1b0568e0c3e7c6fe960c68",
+        "git_blob": "9ce450213061711dfaf4b618e90056f6350115f6",
+        "upstream_blob": "9ce450213061711dfaf4b618e90056f6350115f6",
+        "provenance": "exact upstream app blob"
+      },
+      "preview": {
+        "path": "native-assets/variation-previews/human/mannequin-female.png",
+        "sha256": "494aa258515d4148931734f185127421ac8aaa8af04a490bb615a6784b725486",
+        "git_blob": "05818ce3933882c660c9dbb7e2d1743a89c6a281",
+        "upstream_blob": "05818ce3933882c660c9dbb7e2d1743a89c6a281",
+        "provenance": "exact upstream app blob"
+      }
+    },
+    {
+      "rig": "human",
+      "variant": "zombie",
+      "upstream_credit": "Kenney.nl",
+      "license_claim": "CC0 1.0; original publisher art scope/default variant",
+      "source_blend": "rig-variations/human-zombie.blend",
+      "source_blend_git_blob": "a0d414e7b41a6402ee983b01d06d691d5f0f92ac",
+      "model": {
+        "path": "native-assets/assets/human/variations/zombie.glb",
+        "sha256": "118a7ec40fa2a965be1717b91cf8edf1979de7a86fc132d63672ca37d1a795a6",
+        "git_blob": "7d5e78ffeb5bd70e1238236f3ef12040bafaa8dd",
+        "upstream_blob": "7d5e78ffeb5bd70e1238236f3ef12040bafaa8dd",
+        "provenance": "exact upstream app blob"
+      },
+      "preview": {
+        "path": "native-assets/variation-previews/human/zombie.png",
+        "sha256": "e6adc5c3de56514753f9762bd0460211306bd4a06c0cdf52051b671e0c8879b0",
+        "git_blob": "5e816080d41c1eab7dd395cee23822bf81efc5a5",
+        "upstream_blob": "5e816080d41c1eab7dd395cee23822bf81efc5a5",
+        "provenance": "exact upstream app blob"
+      }
+    },
+    {
+      "rig": "kaiju",
+      "variant": "base",
+      "upstream_credit": "Mesh2Motion source-art repo; no separate creator in upstream UI",
+      "license_claim": "CC0 1.0; original publisher art scope/default variant",
+      "source_blend": "rig-variations/kaiju-base.blend",
+      "source_blend_git_blob": "30e71e1c1601579697d8511a535614bf03564ae3",
+      "model": {
+        "path": "native-assets/assets/kaiju/variations/base.glb",
+        "sha256": "e4789ffa51bc8adf6af12f58b37b3155a6bbe140968c5c1c52a13a68025f3d9a",
+        "git_blob": "e102e2fa6b1f5fe476788d2aa1f79d806ca8b2a7",
+        "upstream_blob": "e102e2fa6b1f5fe476788d2aa1f79d806ca8b2a7",
+        "provenance": "exact upstream app blob"
+      },
+      "preview": {
+        "path": "native-assets/variation-previews/kaiju/base.png",
+        "sha256": "9f8719a403d829c4e9bc71bed8112a84c1ec51cb7d3de60a4b3bc3784fa935db",
+        "git_blob": "7522d594c8cad5458d19e899859b3740fb40b8af",
+        "upstream_blob": "7522d594c8cad5458d19e899859b3740fb40b8af",
+        "provenance": "exact upstream app blob"
+      }
+    },
+    {
+      "rig": "kaiju",
+      "variant": "trex",
+      "upstream_credit": "Mesh2Motion source-art repo; no separate creator in upstream UI",
+      "license_claim": "CC0 1.0; original publisher art scope/default variant",
+      "source_blend": "rig-variations/kaiju-trex.blend",
+      "source_blend_git_blob": "2849650750adb0baae177ff5438c0ce00bc4077c",
+      "model": {
+        "path": "native-assets/assets/kaiju/variations/trex.glb",
+        "sha256": "d2e82cc285447bb789066077aa610b35982108d270a91464aa0f24d586c35fd4",
+        "git_blob": "4e6a3e02206346ed8961f33ab18eefff31e9417f",
+        "upstream_blob": "4e6a3e02206346ed8961f33ab18eefff31e9417f",
+        "provenance": "exact upstream app blob"
+      },
+      "preview": {
+        "path": "native-assets/variation-previews/kaiju/trex.png",
+        "sha256": "b4d276f1fbd316d9eae447b49a47e500522b2f480ccab8cb07236c1b5e0c00e9",
+        "git_blob": "c1042a1afb4a50ef8a8ce432671333bc19858fe8",
+        "upstream_blob": "c1042a1afb4a50ef8a8ce432671333bc19858fe8",
+        "provenance": "exact upstream app blob"
+      }
+    },
+    {
+      "rig": "shark",
+      "variant": "shark",
+      "upstream_credit": "Mesh2Motion source-art repo; no separate creator in upstream UI",
+      "license_claim": "CC0 1.0; original publisher art scope/default variant",
+      "source_blend": "rig-variations/fish-shark.blend",
+      "source_blend_git_blob": "2ca98dce1c15d3fb83f173e15410e6d2b33aad61",
+      "model": {
+        "path": "native-assets/assets/shark/variations/shark.glb",
+        "sha256": "7cd1436b8927fd6e9228dbc4ed5d4cd515044b8a30632f8eae2a3a8d1760cc46",
+        "git_blob": "343d0c4f9effa4138002d5f02a15b676f10a911e",
+        "upstream_blob": "343d0c4f9effa4138002d5f02a15b676f10a911e",
+        "provenance": "exact upstream app blob"
+      },
+      "preview": {
+        "path": "native-assets/variation-previews/shark/shark.png",
+        "sha256": "3b3c175280f4477a842e74d2b0c350ba689a8f25a0bc0bac8a9ce6d9048775ff",
+        "git_blob": "565eeb71256a4e6827c1a8e78cdc2b3fd70ac59b",
+        "upstream_blob": "565eeb71256a4e6827c1a8e78cdc2b3fd70ac59b",
+        "provenance": "exact upstream app blob"
+      }
+    },
+    {
+      "rig": "shark",
+      "variant": "whale",
+      "upstream_credit": "Mesh2Motion source-art repo; no separate creator in upstream UI",
+      "license_claim": "CC0 1.0; original publisher art scope/default variant",
+      "source_blend": "rig-variations/fish-whale.blend",
+      "source_blend_git_blob": "2735907f583b947f15d3155d5bd22635610e66f7",
+      "model": {
+        "path": "native-assets/assets/shark/variations/whale.glb",
+        "sha256": "1cc5b0c9d35cde57e38308212f4e7d1512d70b272fe1f21e430de23f961b3997",
+        "git_blob": "32646ff500674f764745c51da5d2c3d3036f5059",
+        "upstream_blob": "5b950f8efea19f41523604327b87de5de683c4c5",
+        "provenance": "exactly reproduced fork CC0 source palette repair"
+      },
+      "preview": {
+        "path": "native-assets/variation-previews/shark/whale.png",
+        "sha256": "d5802de67f672487cc13ea65ba13c81c7a97bec8984cea0b4495b2dc04ad18f1",
+        "git_blob": "008d598c904dfb0fc5b7c3ceba1bee8a663e8941",
+        "upstream_blob": "008d598c904dfb0fc5b7c3ceba1bee8a663e8941",
+        "provenance": "exact upstream app blob"
+      }
+    }
+  ],
+  "additional_derivatives": [
+    {
+      "path": "native-assets/variation-previews/human/mannequin-gold.png",
+      "sha256": "cf458308f248ae9a59e90d50c92fd47e2ac1401bc8faf4ad5f4079d14717fb0b",
+      "git_blob": "1434ee4655229c283f0675da457c033d1b8ceaf2",
+      "provenance": "New fork-origin render of exact upstream Quaternius male model, archived report 2004df0f",
+      "license_claim": "CC0 derivative"
+    },
+    {
+      "path": "native-assets/assets/human/variations/mannequin-split-face.glb",
+      "sha256": "c111706492d5305a7582e9519b371dc6cfb25d7a82e7493ae7a015bce4885e84",
+      "git_blob": "a95beb3f12910d2c7ba42142dfe366e2aa96da2d",
+      "provenance": "New fork-origin CC0 derivative of exact upstream Quaternius male source SHA0f4d69ed..., UV/atlas edit; archived report 2004df0f",
+      "license_claim": "CC0 derivative"
+    },
+    {
+      "path": "tools/asset-fixes/whale-color-palette.png",
+      "sha256": "76815d927cb7edebd8833aecf42dd24c3efeefe19116ce45e5840f23178c7daf",
+      "git_blob": "a9904cd928fd09ef8c68c895292b64c4cc863956",
+      "source_path": "3d-models/color-palette.png",
+      "provenance": "exact licensed CC0 source-art palette; repaired Whale reproduced byte-identically",
+      "license_claim": "CC0 1.0"
+    }
+  ],
+  "static_inventory": {
+    "native-assets/images": {
+      "exact_upstream": 36,
+      "new": 2
+    },
+    "native-assets/rig-reference": {
+      "exact_upstream": 9
+    },
+    "native-assets/test-files": {
+      "exact_upstream": 5,
+      "historical_only_at_41bdbc67": 6
+    },
+    "native-assets/variation-previews": {
+      "exact_upstream": 13,
+      "new": 1
+    },
+    "native-assets/assets": {
+      "exact_upstream": 451,
+      "modified": 2,
+      "new": 1
+    },
+    "native-assets/animpreviews": {
+      "new": 1368,
+      "exact_upstream": 684
+    }
+  }
+}

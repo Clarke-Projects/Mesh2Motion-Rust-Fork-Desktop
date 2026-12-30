@@ -1,0 +1,9 @@
+[package]
+name = "m2m-preview-posters"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+# Standalone offline developer tool; not linked into the app.
+[workspace]

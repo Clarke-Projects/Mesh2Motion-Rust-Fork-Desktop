@@ -1,0 +1,1008 @@
+{
+  "schema": "m2m-public-fixture-path-normalization/v1",
+  "scope": "synthetic authored FBX test fixtures only; metadata path normalization, not new independent geometric witnesses",
+  "proof": "Every modified binary record was a string payload at Objects/Texture/FileName, Objects/Video/Filename, or the Video Properties70 Path KString Url; ASCII equivalents were the same fields. String byte lengths and suffix directory/basename are retained. Before/after binary tree property ranges and values outside the exact payloads were identical; reverse patch recovered original source bytes. RelativeFilename, texture content, geometry, animation, raw offsets, and negative fixtures are unchanged. Pins were redigested only for exact changed fixture or path payload; all numeric expected outcomes remain unchanged.",
+  "counts": {
+    "binary": 68,
+    "payloads": 312,
+    "ascii": 2
+  },
+  "records": [
+    {
+      "path": "src-tauri/fbx-loader/tests/fixtures/fixture-textured.fbx",
+      "original_sha256": "1b9978a23345bcd44ef81a95abe659f93cafa6f1e382a2524e1736bff21e5e18",
+      "neutralized_sha256": "223b91263654ba133eaf202f50f1f70b64d32f4f2ab0dacc68b140efdde554c7",
+      "size": 18780,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/ascii-layered-skin.fbx",
+      "original_sha256": "c8a348db7b6cd0b7bba2e3e50e0e5382a9d9024c6f1406a748c561c82b389770",
+      "neutralized_sha256": "ebeba669589151af1f702b160928da5e29103a656f5b1fd0713e4699c4d1e414",
+      "size": 22892,
+      "path_payload_count": 4,
+      "format": "ASCII"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/ascii-rotated-textured-skin.fbx",
+      "original_sha256": "cf23ae21595e75da344e1b264df524dd448848e0c7e72fb357be541ecb81b381",
+      "neutralized_sha256": "982df00632ad1e1d1286d0bc96b4f21c6b4aa272e3edc4c00e41948222d45578",
+      "size": 21722,
+      "path_payload_count": 3,
+      "format": "ASCII"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-lambert-diffuse-skin.fbx",
+      "original_sha256": "d51af02b94a96b223d595635ca4f0ee9af5c3fdef94e1b9da353cf55b3923595",
+      "neutralized_sha256": "0f460816550158643d7d08ed9e0b90ec5e7f66e0b735e54d8e55032c338795cd",
+      "size": 23996,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-lambert-layered-eight-skin.fbx",
+      "original_sha256": "1662e17b7774c89cd98068b2d957097199b21ccdf986d07d293dc8da111b619e",
+      "neutralized_sha256": "7a5eb9443e9886147d700a2296eb8416c2f44f76c20bef408c001b75fb31f0a3",
+      "size": 30412,
+      "path_payload_count": 10,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-lambert-layered-skin.fbx",
+      "original_sha256": "d93c8c562c74036ea8bd9c8ba2870d53dc5edf63cc631db84e379d2bea44862d",
+      "neutralized_sha256": "37053c15ecb3e61e4137e9a70c8e14b7c7be89bd43c0ae7d3fc6ead98ea4c057",
+      "size": 25708,
+      "path_payload_count": 4,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-lambert-roles-skin.fbx",
+      "original_sha256": "9e393f537a4ed56558eb742c552f2fa13eaea10917edc96155594b8b91d4de98",
+      "neutralized_sha256": "f1c72d0c5fb2bd4ced5c966b79c5650b72985abc0e952ee8799d10c9f5a5e1e0",
+      "size": 27036,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-lambert-static.fbx",
+      "original_sha256": "a643cba3a4374544dc7a4be2718a40499dd1b0b9d6267dc39442b2d32d71a9f2",
+      "neutralized_sha256": "d557f8863cd0b76c12cffd0f710789d3b9f5980691fe103dacc6eaa59ac77f0b",
+      "size": 20204,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-eight-skin.fbx",
+      "original_sha256": "89b3fdca5260a35d7be52e0164ccf361138c8052ca57a6864db61409f5a23765",
+      "neutralized_sha256": "7a6dbdd57fd16f3fad7ddf1dd1eea1961192d57bd3b72db4a5e8d8fd28b509ac",
+      "size": 30412,
+      "path_payload_count": 10,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-external-skin.fbx",
+      "original_sha256": "939e13b729f92034581f16171b93fe4c52d34511f86d38bd198d6d5d3eeca5ae",
+      "neutralized_sha256": "5e9eceaeafe2d4f528a7168860879859e8a4e36b862c2f1bd301cbc674bc9abd",
+      "size": 25052,
+      "path_payload_count": 4,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-mode-11.fbx",
+      "original_sha256": "cfc4df2cc6f83dbcf40fcf57c9c334c64ec7a437e6d907554542a64ab78eef7e",
+      "neutralized_sha256": "6e44e5b96a351577297e85a7192649a62826e5b240bf8797e718cccb87d478d1",
+      "size": 25164,
+      "path_payload_count": 4,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-mode-12.fbx",
+      "original_sha256": "636cbcb2bb828e4c0a5ae931fa0330f23525707c7a8086de5de11e5d825d8374",
+      "neutralized_sha256": "52949ae07ab8a03639f5daff5043e038816ba657ff2848948038bc36b3aa9326",
+      "size": 25164,
+      "path_payload_count": 4,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-mode-2.fbx",
+      "original_sha256": "9920ab2d2edb69f42edbdc44499e906154b6f845b923c27480ed146c7d27b60a",
+      "neutralized_sha256": "f8bd12b90a2c19d5a19c80035bbfbb99e1544235bd6cf3f8678b496469c177f5",
+      "size": 25164,
+      "path_payload_count": 4,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-mode-22.fbx",
+      "original_sha256": "2c678a39f47b8a4a4c12c45e593aa35ac619b02f1bed1d0d3ac3c576d9ce7a58",
+      "neutralized_sha256": "fa447611e5c19181683bbd7f0eb6c60fab915da203e3331c0b0036ee7cd96e96",
+      "size": 25164,
+      "path_payload_count": 4,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-mode-23.fbx",
+      "original_sha256": "772a17833e7f2f1258b333a90049a7305cc34d8c137e649866107365825dc479",
+      "neutralized_sha256": "ea5fa242a21ed098038998ef5148a87138960b99d84b8432d820b3edd02870df",
+      "size": 25164,
+      "path_payload_count": 4,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-mode-7.fbx",
+      "original_sha256": "308707384560dc8b2edd3be724c295ec5444ffa1ff63040a2e04e675c0eed7e1",
+      "neutralized_sha256": "e4d741fc0fe9ad84a6855c38e4318253126880e60201f0a66e9fd6112cd09a42",
+      "size": 25164,
+      "path_payload_count": 4,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-multimaterial-skin.fbx",
+      "original_sha256": "4a0157d46f24f6e0fae2a4fbc8f1322e0a63e7de3776f829ba48ec46bb73489b",
+      "neutralized_sha256": "d81c76828a0162fad992c6f3af9d7ec5d3e937de2222b391aba19fbacdc6a096",
+      "size": 26876,
+      "path_payload_count": 4,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-skin.fbx",
+      "original_sha256": "778c9b7f33ee2442b2fc1325c2ab3ebfad3f6290f7346775d3a292245c0b18b6",
+      "neutralized_sha256": "b4dbc383da1b23285024b19dc29b0d72aefb74b7ddb66338bbe3c9e05e7b92e3",
+      "size": 25708,
+      "path_payload_count": 4,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-phong-bump-alpha-skin.fbx",
+      "original_sha256": "6c6bf65a98460461244604b5ffd53615bd0c3ff7e84ba82d6f4cfc42d3c18a2f",
+      "neutralized_sha256": "186b5c55baa761a81c591cbdb4cbdede10bef09193970c0c038bd2b800989792",
+      "size": 27820,
+      "path_payload_count": 7,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-phong-displacement-skin.fbx",
+      "original_sha256": "5f01482e7140b042334852f2fe5258365edaccbacbe65096be44030068fdddf6",
+      "neutralized_sha256": "b69a25141f28c419d8b6c51b6a4ecf5d57b4de3c1e3ca43ce37bfcbf11cbcbfc",
+      "size": 27036,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-phong-roles-skin.fbx",
+      "original_sha256": "216784a4e762f95262789d31f65a5afea2b157f013a5488cb50cdbe639f2bfaa",
+      "neutralized_sha256": "270b8046b71d8a067735ce2ae59949a88f96bc33f4250254210d4f458f9c08be",
+      "size": 27036,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-additive-order.fbx",
+      "original_sha256": "ad165a657258da5b903ea2aae12ce69e37c633fb368138794c1287e01071fb54",
+      "neutralized_sha256": "d4be30c659245a4c9acf6e7ff228a1b65c9fa1a27906b6fea765f20b83079f21",
+      "size": 24076,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-blend-dual-linear.fbx",
+      "original_sha256": "636b54b93e564202de014a736f6468acf3e5147c2655b45c192e69c97b09e0d7",
+      "neutralized_sha256": "8aaf02706b5ee5065b12fcf3a89e2c1fafa6b96d88d64366fe606c091aec6206",
+      "size": 24188,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-dual-quaternion.fbx",
+      "original_sha256": "843ecc84ae68f88575f0f7f12d77dc278c358d6fe2a93c9b883bfaf136f9dcf3",
+      "neutralized_sha256": "9d24e8a43d5d4d74b7268ddef60b1aa10f66ad5c7d0f165fa31021541c7506b9",
+      "size": 24092,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-explicit-normalize.fbx",
+      "original_sha256": "54daa95bfbdfac9ef7db385343c82ff82e869ee2620fa0b7205876ef65935e37",
+      "neutralized_sha256": "c5b167f06ae332c2f6b34c80ab12be8a514e546f1146a3979f5197ff91a01cc5",
+      "size": 24092,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-explicit-rigid.fbx",
+      "original_sha256": "f4401ca809640110720e315823d10b0e956450ef9251c6826e39306968bdafe7",
+      "neutralized_sha256": "c692e5cf809febe53f8eb2470cd1e06b6983935dedb1e1f158cceecda4389ccc",
+      "size": 24092,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-mixed-link-refuse.fbx",
+      "original_sha256": "f292c74330e4d38ea5f5dd73202c06711503c1765c92c8d4a537a3c60d6f449a",
+      "neutralized_sha256": "584e05eae3b61cf23fa3885f5fb4165167c350a59e2987497a6a22aafd625820",
+      "size": 24092,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-total-one.fbx",
+      "original_sha256": "1785e50d7c8e0b3fde6aeaaba58d7b6d5b7c7b5f2af0660b9feb30372942e9a5",
+      "neutralized_sha256": "a3d61f74731bf6eae52ed644dd1459b748935ef43e03c6bfa9c8dde607aa7ff1",
+      "size": 24076,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-unknown-type-refuse.fbx",
+      "original_sha256": "c8636ba3744d7e24c32cc4458b3f7650322a5462ee41eafc5d3171d89a96e30c",
+      "neutralized_sha256": "34a0326ed9f64654f044d04e7a9874c743ccd5be4fd2e0de27d79fba9ab5993b",
+      "size": 24092,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-static-geometric-attachment.fbx",
+      "original_sha256": "eb4b78aa95f2aba4c6e58a2c7f049c93adddd1b7c8be287ef2c0088957962400",
+      "neutralized_sha256": "15d0dd5c9ac01ed4aad12e68baa1798d08587fcb4e96490ea76609f718c88ba3",
+      "size": 20476,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-static-lambert-layered.fbx",
+      "original_sha256": "fb7a6231e1df91a1cf30a5a462f4bbdaa3bd112277a56c5a2d44c5adcf3266de",
+      "neutralized_sha256": "14d51b1346699e1e5467f10900408a8ffe847ca73635634734fd5e94eaca98af",
+      "size": 21660,
+      "path_payload_count": 4,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-static-left-local-reflected.fbx",
+      "original_sha256": "5c1155338d6729d634667f41f8d36a64975fa7fef2fa4af22d1b489183f1622b",
+      "neutralized_sha256": "084314e4ebd47b39f54a444083f3fcc8cb4b432bcb9a660bcefd7c15a8a27cea",
+      "size": 20556,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-static-left-x.fbx",
+      "original_sha256": "dea810ad97b6840bb1a8626da0cdcfe6de58c8ba6cb6d27ca6235f03189bc0ef",
+      "neutralized_sha256": "c42d62863c1bc50be9a88149ba5cad16731bb660f15063c688cd3dd47c89d5d5",
+      "size": 20204,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-static-left-xz.fbx",
+      "original_sha256": "5d20d9da0561223437d176b4dba5220e0fe5207a0d0abe62d62c2b6b9a419f8b",
+      "neutralized_sha256": "0a0b5ac5fa6f10e4bb7f5e31bfd77b922dbc5b1d8bfc838c39418db22a243f7d",
+      "size": 20204,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-static-left-z.fbx",
+      "original_sha256": "7203ff510d44e3df1175cd1fd017eb67d1a784ad12582d3d0c7ac45a73632089",
+      "neutralized_sha256": "2c33b02a4bf3c2ba87469650d0785417226b911c50b0f25c113bd0d4d69dd860",
+      "size": 20204,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-static-rate-custom-decimal.fbx",
+      "original_sha256": "620675007c0712fe7ca5df8687f83655fc198ea2c6b907514093b23cb0c9a708",
+      "neutralized_sha256": "8eb8b32239533f4472f70c32905f9e2a005974e9e3a0daa527c4140886c54be5",
+      "size": 20204,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-static-rate-film-ntsc.fbx",
+      "original_sha256": "65d76a808e6e60e052c1d04fc2a8ce15650b972f05c70a3882b3bfa77e74c592",
+      "neutralized_sha256": "9998c71ae1e3fc20ad2a930c69f67eea3b1cfa3f3fc0c969bba825e06f765ced",
+      "size": 20204,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-static-rate-ntsc-drop.fbx",
+      "original_sha256": "75a8ed3d4aec1967471782d00930d4d64f06c1212852061bf73d6fb423647a0d",
+      "neutralized_sha256": "a1c68237012cf564d9ed9ed95ecf668919780aaadceaedeb3fe69f5cf3429d2c",
+      "size": 20204,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-static-rate-ntsc.fbx",
+      "original_sha256": "344fa2960fe399f7bcc747203e9a82aaebc7b6a332495be99d77b5a18c53fcc9",
+      "neutralized_sha256": "193a996e87ea70ca16fb3934aff67269abee7de72f56b55a1c2312f79576b618",
+      "size": 20204,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-static-rate-ntsc120.fbx",
+      "original_sha256": "cf0b117f179c14f5e84b669ad98031a2a2d8ae4df8636d19435280b05fc505cf",
+      "neutralized_sha256": "c79bfeae37ea0734378b02ef7c88b621a508d877aeabec4e8b2b619834ee9f36",
+      "size": 20204,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-static-rate-ntsc60.fbx",
+      "original_sha256": "52e17c2eb424203dfeb611f6961b4275327651e75ff55c16c5a6228f4afc619a",
+      "neutralized_sha256": "adb6dfbbc45a7555b796270e89b2a0faf3fcabc8747633cd32f62000d82803bb",
+      "size": 20204,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-static-rate-unsupported-mode19.fbx",
+      "original_sha256": "3032a5a8496973e6704859d5a88f4a0260bd69eb55e036781570a8833277e892",
+      "neutralized_sha256": "7d746f9d2ee2841c6f694cbd19f3ff5b388cb8c8a5a4806fb132b34557932bb8",
+      "size": 20204,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-static-reflected-attachment.fbx",
+      "original_sha256": "6f78e3ae08d860848ebb171e7bcd41333bf4739bcc558430640239b29e2a4210",
+      "neutralized_sha256": "398857e0c555bf896a530ed341933b51c12afcb0a1d8272da37af083c3724c3e",
+      "size": 20556,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-static-textured.fbx",
+      "original_sha256": "4d9fd8f68684fb2da7c5cca0a9aa44b2d581f7d6f069862e2774bea006340824",
+      "neutralized_sha256": "5fca891d805fadca3d59141628744be54bfc02be581ab0ab4183c2edfa1fba8a",
+      "size": 20204,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-textured-skin-associate-invalid.fbx",
+      "original_sha256": "911748ad209ca596b70d315ed184565872a429c083a7c8c571328a914d0880fb",
+      "neutralized_sha256": "cf9f6c9be08c21443667771de3e7be220232398d636fbf67e15b417845f1ddea",
+      "size": 24444,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-textured-skin-associate.fbx",
+      "original_sha256": "4f87d87d5147e391f171141f38b39b279539beab559d5342f7910eb96a31e3b3",
+      "neutralized_sha256": "ae75f730430294d1271d6396c782f6686f7d55575976653c4a88d05efe5f898e",
+      "size": 24444,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-textured-skin-mapping.fbx",
+      "original_sha256": "adb3f8ab035af791b5fd63427d58d09032146debcf7841aacf1d33f07a229082",
+      "neutralized_sha256": "2b245eaf2742fd098f5f2771464f03ec0158e5faff7950045950b95946d9bed1",
+      "size": 24428,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-textured-skin.fbx",
+      "original_sha256": "6d3788c842a7170a0aa8cb14925e8459eab05dbf72c51103b93b371d98977cce",
+      "neutralized_sha256": "edf6ebbfedd64bc17d58074f929aa7d72f398520c2dc8d02d7410bf96b16b453",
+      "size": 23980,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-alphasource1.fbx",
+      "original_sha256": "82299ef0fba9ff72305f9514b7d6b5105c362430b8ce4566d8625f1b2f83ac68",
+      "neutralized_sha256": "0c8f815e01637e81454386cba3ccc7e81aff52b196eae103a841cf8d75935089",
+      "size": 25932,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-as1-varying.fbx",
+      "original_sha256": "5a067896c7f5a9b268709236801428dfe34ff79ed1702063cfc5bab6c8b0aa9c",
+      "neutralized_sha256": "af80f56dcec532df74b17da5c25476da63088c899b55b1b3dd3ecdd23d957309",
+      "size": 26060,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-base-alpha.fbx",
+      "original_sha256": "db10d91491aa4ac66c083ef487957cd86e1cf1ae3474e2101c895fb8b2196454",
+      "neutralized_sha256": "5f31107f9defb9ba632ccf2eedd53ccc1e7822a461aeeaaa6674644d1e45a528",
+      "size": 25836,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-multiply-partial.fbx",
+      "original_sha256": "f459f00f409e0f31030af0566b7f3b8a7609563328b3e076facb13f0a806b3c1",
+      "neutralized_sha256": "f037af13af65bdd84097287408502d2454de443b798f47bc71edcb70ecf0020a",
+      "size": 25836,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-premultiply2.fbx",
+      "original_sha256": "2f2630c376ce16d5f8c6e9f4f50655e779819842d8ac773a30f502ce19728973",
+      "neutralized_sha256": "43770dd32d57a5504dc84f15d963cc93689a6e3962e02f7b7e779e9417005a4d",
+      "size": 25948,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-screen-partial.fbx",
+      "original_sha256": "090566565a48d2ec3ff4e9962d8377c60d49c0e2182144c002ddc74e388fd727",
+      "neutralized_sha256": "98c7f61fe80015e4a3e76ac8cd5b36e024ea6add4a815a58e1bc08780eb23f94",
+      "size": 25836,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-source-over-a0.fbx",
+      "original_sha256": "0c8af6d9b8145657766ec201807a6fa6500e008da8a4cde90e80f49225573d7a",
+      "neutralized_sha256": "dce1613399fde9f3e77367fd0d76f868bfce10d97d684cd05e0b11ce03034049",
+      "size": 25836,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-source-over-a127.fbx",
+      "original_sha256": "5dd3842546728761d2ff5335db1eab356a665313be0b7b2abcc74650f5955fdc",
+      "neutralized_sha256": "526d1f38eb00ef0226e3212e78cede8edc2c3467ea2e5d676db273f8182a5ee6",
+      "size": 25836,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-source-over-a255.fbx",
+      "original_sha256": "ee79a6a1287ef45e93b7e815f6e6b3881f845c7ce6d36d73a78b7844c3b0d8d2",
+      "neutralized_sha256": "352eed12f40a7e4fbf256d9420a6410cfaf5b123dcc6cffc5b7f9fa1594625e6",
+      "size": 25836,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-straight-a0.fbx",
+      "original_sha256": "3e8e643048782ad005fd8879b54c3571979792827d5aa95f0fdedaa23b582ed9",
+      "neutralized_sha256": "0adee043dec3369bc3e1c9bc1ae65442b5a97ad7ca53116fcd7909a21d2954bd",
+      "size": 26188,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-straight-a127.fbx",
+      "original_sha256": "f0777ba77c4c611c0f676c12e1f05f8aaf499b6604011e779aabe7d045bb1ff8",
+      "neutralized_sha256": "3367b9f4ede85f0f0e5514fd6b67f7bb961325ac131826fbafd4ce1da1baafb9",
+      "size": 26188,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-straight-a255.fbx",
+      "original_sha256": "d3dd4084dcb5327b04b7b26dfc6e20076d7db65f150da29152881e3c1bb21653",
+      "neutralized_sha256": "217ae42a32ce524976079fc2a0244f26d10f24d890f7de3dc486f3a499954517",
+      "size": 26188,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/nonordinary-additive-roles.fbx",
+      "original_sha256": "a78bad7dadf5112e0f54738c9f331eee74d00d364d6aadbf4538652a44587ef5",
+      "neutralized_sha256": "5ffab8f400343a257d3872a102f85a99f63814010ec64535c0be53365003bd8c",
+      "size": 27132,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/nonordinary-associated-refuse.fbx",
+      "original_sha256": "2af26343a1f4b33a70daf21e146daf330ee857a1dda0af05a0ea36814efad2da",
+      "neutralized_sha256": "a6fab47dab4a091eeb658ab65569ec15f66886c6023265743627d466b0a8b162",
+      "size": 24444,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/nonordinary-blend-roles.fbx",
+      "original_sha256": "9f77288590f19cd38840cc055f13ed0eea25435accb846e0b8ad69c9f0c3d24c",
+      "neutralized_sha256": "5a5baa081530b621524369d5bfb7c5d3807ce2488e1ca72cfb0800151a446b14",
+      "size": 27228,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/nonordinary-dual-displacement.fbx",
+      "original_sha256": "6cc51e47df8bbfa3aba84bef23a81576226820e901d61af36de1eb054bac1344",
+      "neutralized_sha256": "a9cc32c98877e6f96482bcb6943e26128c9a8b3c2a22755b3b15938ea2ca8c66",
+      "size": 27148,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/nonordinary-dual-roles.fbx",
+      "original_sha256": "ddfe6888dc67248575b2919f34fac5def15dc6b6802cd2d8ed401ec9217e616a",
+      "neutralized_sha256": "392b6e7c192ec82617775b4f5a053ae636fc864b6589fccc3dfd187c168f5a87",
+      "size": 27132,
+      "path_payload_count": 6,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/nonordinary-external-refuse.fbx",
+      "original_sha256": "23352b79fc27ed25e2807f97bbed10ee05023ccae061ee4f6c0a03caa78cfcba",
+      "neutralized_sha256": "289a1ce7f451892c9f69b774a04efa7118a5619ed4333891fb35ecafae107908",
+      "size": 23436,
+      "path_payload_count": 3,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/nonordinary-total-one-bump-alpha.fbx",
+      "original_sha256": "ffb980cda1795807fd74ca221543afa8d360b289ec114913e96cfc61b0e532a6",
+      "neutralized_sha256": "a7bd748844f52d74b24f103d52f0a98f8a2d9d89955bb53d6c091075393f13bb",
+      "size": 27916,
+      "path_payload_count": 7,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/nonordinary-total-one-eight.fbx",
+      "original_sha256": "05e693f1c6ab4e9a03eb75d26580c8eed97f45d52f5a4b8f157845a861b46aab",
+      "neutralized_sha256": "e7d62a1e460f69aef9f02242fee3d0d84ad96c9e8de754d5fa28a0b5876357d9",
+      "size": 30508,
+      "path_payload_count": 10,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/nonordinary-total-one-layered.fbx",
+      "original_sha256": "b83b29932e4fc24630ce935b787060d412c31a5eb0dd60cdc945d5234eabc398",
+      "neutralized_sha256": "7bbc87dfb0a50397f1c8ebe125d95a868bb57710b5f0c3a3017047e57e8a8fa2",
+      "size": 25804,
+      "path_payload_count": 4,
+      "format": "binary"
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/nonordinary-total-one-roles.fbx",
+      "original_sha256": "ece3f87fb008136befd52a264093b0cc9455647c443c12be6471539fe62d8fdc",
+      "neutralized_sha256": "f699a66350e08e4b99a8b857a6d25a7e2001cc603312fe704e6e39d4e92b86c4",
+      "size": 27132,
+      "path_payload_count": 6,
+      "format": "binary"
+    }
+  ],
+  "updated_pin_files": [
+    {
+      "path": "mesh2motion-app/src/lib/io/NativeFbxStaticTransfer.ts",
+      "references": [
+        {
+          "type": "hex",
+          "old": "54daa95bfbdfac9ef7db385343c82ff82e869ee2620fa0b7205876ef65935e37",
+          "new": "c5b167f06ae332c2f6b34c80ab12be8a514e546f1146a3979f5197ff91a01cc5",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-explicit-normalize.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "f4401ca809640110720e315823d10b0e956450ef9251c6826e39306968bdafe7",
+          "new": "c692e5cf809febe53f8eb2470cd1e06b6983935dedb1e1f158cceecda4389ccc",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-explicit-rigid.fbx"
+        }
+      ]
+    },
+    {
+      "path": "src-tauri/m2m-fbx-scene/src/material_fixture_data.rs",
+      "references": [
+        {
+          "type": "byte_array",
+          "old": "1b9978a23345bcd44ef81a95abe659f93cafa6f1e382a2524e1736bff21e5e18",
+          "new": "223b91263654ba133eaf202f50f1f70b64d32f4f2ab0dacc68b140efdde554c7",
+          "source": "src-tauri/fbx-loader/tests/fixtures/fixture-textured.fbx"
+        },
+        {
+          "type": "byte_array",
+          "old": "61c8fddeea50fc669ad2710be7d2eb63bdb4e15b006f4b75d9b9a97e3cfba6ed",
+          "new": "4ba7fa6becb7996cf70d56339d7fb77c0a7e9da2afa992a54700f8e46a53fa50",
+          "source": "absolute filename payload hash"
+        }
+      ]
+    },
+    {
+      "path": "src-tauri/m2m-fbx-scene/tests/fixtures/source-material-oracle.py",
+      "references": [
+        {
+          "type": "hex",
+          "old": "1b9978a23345bcd44ef81a95abe659f93cafa6f1e382a2524e1736bff21e5e18",
+          "new": "223b91263654ba133eaf202f50f1f70b64d32f4f2ab0dacc68b140efdde554c7",
+          "source": "src-tauri/fbx-loader/tests/fixtures/fixture-textured.fbx"
+        }
+      ]
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-separable.json",
+      "references": [
+        {
+          "type": "hex",
+          "old": "778c9b7f33ee2442b2fc1325c2ab3ebfad3f6290f7346775d3a292245c0b18b6",
+          "new": "b4dbc383da1b23285024b19dc29b0d72aefb74b7ddb66338bbe3c9e05e7b92e3",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-skin.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "9920ab2d2edb69f42edbdc44499e906154b6f845b923c27480ed146c7d27b60a",
+          "new": "f8bd12b90a2c19d5a19c80035bbfbb99e1544235bd6cf3f8678b496469c177f5",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-mode-2.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "308707384560dc8b2edd3be724c295ec5444ffa1ff63040a2e04e675c0eed7e1",
+          "new": "e4d741fc0fe9ad84a6855c38e4318253126880e60201f0a66e9fd6112cd09a42",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-mode-7.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "cfc4df2cc6f83dbcf40fcf57c9c334c64ec7a437e6d907554542a64ab78eef7e",
+          "new": "6e44e5b96a351577297e85a7192649a62826e5b240bf8797e718cccb87d478d1",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-mode-11.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "636cbcb2bb828e4c0a5ae931fa0330f23525707c7a8086de5de11e5d825d8374",
+          "new": "52949ae07ab8a03639f5daff5043e038816ba657ff2848948038bc36b3aa9326",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-mode-12.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "2c678a39f47b8a4a4c12c45e593aa35ac619b02f1bed1d0d3ac3c576d9ce7a58",
+          "new": "fa447611e5c19181683bbd7f0eb6c60fab915da203e3331c0b0036ee7cd96e96",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-mode-22.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "772a17833e7f2f1258b333a90049a7305cc34d8c137e649866107365825dc479",
+          "new": "ea5fa242a21ed098038998ef5148a87138960b99d84b8432d820b3edd02870df",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-mode-23.fbx"
+        }
+      ]
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-mode-oracle.json",
+      "references": [
+        {
+          "type": "hex",
+          "old": "6d3788c842a7170a0aa8cb14925e8459eab05dbf72c51103b93b371d98977cce",
+          "new": "edf6ebbfedd64bc17d58074f929aa7d72f398520c2dc8d02d7410bf96b16b453",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-textured-skin.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "54daa95bfbdfac9ef7db385343c82ff82e869ee2620fa0b7205876ef65935e37",
+          "new": "c5b167f06ae332c2f6b34c80ab12be8a514e546f1146a3979f5197ff91a01cc5",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-explicit-normalize.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "f4401ca809640110720e315823d10b0e956450ef9251c6826e39306968bdafe7",
+          "new": "c692e5cf809febe53f8eb2470cd1e06b6983935dedb1e1f158cceecda4389ccc",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-explicit-rigid.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "1785e50d7c8e0b3fde6aeaaba58d7b6d5b7c7b5f2af0660b9feb30372942e9a5",
+          "new": "a3d61f74731bf6eae52ed644dd1459b748935ef43e03c6bfa9c8dde607aa7ff1",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-total-one.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "ad165a657258da5b903ea2aae12ce69e37c633fb368138794c1287e01071fb54",
+          "new": "d4be30c659245a4c9acf6e7ff228a1b65c9fa1a27906b6fea765f20b83079f21",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-additive-order.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "843ecc84ae68f88575f0f7f12d77dc278c358d6fe2a93c9b883bfaf136f9dcf3",
+          "new": "9d24e8a43d5d4d74b7268ddef60b1aa10f66ad5c7d0f165fa31021541c7506b9",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-dual-quaternion.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "636b54b93e564202de014a736f6468acf3e5147c2655b45c192e69c97b09e0d7",
+          "new": "8aaf02706b5ee5065b12fcf3a89e2c1fafa6b96d88d64366fe606c091aec6206",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-blend-dual-linear.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "f292c74330e4d38ea5f5dd73202c06711503c1765c92c8d4a537a3c60d6f449a",
+          "new": "584e05eae3b61cf23fa3885f5fb4165167c350a59e2987497a6a22aafd625820",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-mixed-link-refuse.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "c8636ba3744d7e24c32cc4458b3f7650322a5462ee41eafc5d3171d89a96e30c",
+          "new": "34a0326ed9f64654f044d04e7a9874c743ccd5be4fd2e0de27d79fba9ab5993b",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-skin-unknown-type-refuse.fbx"
+        }
+      ]
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-static-textured.json",
+      "references": [
+        {
+          "type": "hex",
+          "old": "4d9fd8f68684fb2da7c5cca0a9aa44b2d581f7d6f069862e2774bea006340824",
+          "new": "5fca891d805fadca3d59141628744be54bfc02be581ab0ab4183c2edfa1fba8a",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-static-textured.fbx"
+        }
+      ]
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-textured-skin.json",
+      "references": [
+        {
+          "type": "hex",
+          "old": "6d3788c842a7170a0aa8cb14925e8459eab05dbf72c51103b93b371d98977cce",
+          "new": "edf6ebbfedd64bc17d58074f929aa7d72f398520c2dc8d02d7410bf96b16b453",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-textured-skin.fbx"
+        }
+      ]
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-fbx-oracle.json",
+      "references": [
+        {
+          "type": "hex",
+          "old": "82299ef0fba9ff72305f9514b7d6b5105c362430b8ce4566d8625f1b2f83ac68",
+          "new": "0c8f815e01637e81454386cba3ccc7e81aff52b196eae103a841cf8d75935089",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-alphasource1.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "2f2630c376ce16d5f8c6e9f4f50655e779819842d8ac773a30f502ce19728973",
+          "new": "43770dd32d57a5504dc84f15d963cc93689a6e3962e02f7b7e779e9417005a4d",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-premultiply2.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "5a067896c7f5a9b268709236801428dfe34ff79ed1702063cfc5bab6c8b0aa9c",
+          "new": "af80f56dcec532df74b17da5c25476da63088c899b55b1b3dd3ecdd23d957309",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-as1-varying.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "0c8af6d9b8145657766ec201807a6fa6500e008da8a4cde90e80f49225573d7a",
+          "new": "dce1613399fde9f3e77367fd0d76f868bfce10d97d684cd05e0b11ce03034049",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-source-over-a0.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "0c8af6d9b8145657766ec201807a6fa6500e008da8a4cde90e80f49225573d7a",
+          "new": "dce1613399fde9f3e77367fd0d76f868bfce10d97d684cd05e0b11ce03034049",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-source-over-a0.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "5dd3842546728761d2ff5335db1eab356a665313be0b7b2abcc74650f5955fdc",
+          "new": "526d1f38eb00ef0226e3212e78cede8edc2c3467ea2e5d676db273f8182a5ee6",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-source-over-a127.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "5dd3842546728761d2ff5335db1eab356a665313be0b7b2abcc74650f5955fdc",
+          "new": "526d1f38eb00ef0226e3212e78cede8edc2c3467ea2e5d676db273f8182a5ee6",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-source-over-a127.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "ee79a6a1287ef45e93b7e815f6e6b3881f845c7ce6d36d73a78b7844c3b0d8d2",
+          "new": "352eed12f40a7e4fbf256d9420a6410cfaf5b123dcc6cffc5b7f9fa1594625e6",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-source-over-a255.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "ee79a6a1287ef45e93b7e815f6e6b3881f845c7ce6d36d73a78b7844c3b0d8d2",
+          "new": "352eed12f40a7e4fbf256d9420a6410cfaf5b123dcc6cffc5b7f9fa1594625e6",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-source-over-a255.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "db10d91491aa4ac66c083ef487957cd86e1cf1ae3474e2101c895fb8b2196454",
+          "new": "5f31107f9defb9ba632ccf2eedd53ccc1e7822a461aeeaaa6674644d1e45a528",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-base-alpha.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "db10d91491aa4ac66c083ef487957cd86e1cf1ae3474e2101c895fb8b2196454",
+          "new": "5f31107f9defb9ba632ccf2eedd53ccc1e7822a461aeeaaa6674644d1e45a528",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-base-alpha.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "090566565a48d2ec3ff4e9962d8377c60d49c0e2182144c002ddc74e388fd727",
+          "new": "98c7f61fe80015e4a3e76ac8cd5b36e024ea6add4a815a58e1bc08780eb23f94",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-screen-partial.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "090566565a48d2ec3ff4e9962d8377c60d49c0e2182144c002ddc74e388fd727",
+          "new": "98c7f61fe80015e4a3e76ac8cd5b36e024ea6add4a815a58e1bc08780eb23f94",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-screen-partial.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "f459f00f409e0f31030af0566b7f3b8a7609563328b3e076facb13f0a806b3c1",
+          "new": "f037af13af65bdd84097287408502d2454de443b798f47bc71edcb70ecf0020a",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-multiply-partial.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "f459f00f409e0f31030af0566b7f3b8a7609563328b3e076facb13f0a806b3c1",
+          "new": "f037af13af65bdd84097287408502d2454de443b798f47bc71edcb70ecf0020a",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-multiply-partial.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "3e8e643048782ad005fd8879b54c3571979792827d5aa95f0fdedaa23b582ed9",
+          "new": "0adee043dec3369bc3e1c9bc1ae65442b5a97ad7ca53116fcd7909a21d2954bd",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-straight-a0.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "3e8e643048782ad005fd8879b54c3571979792827d5aa95f0fdedaa23b582ed9",
+          "new": "0adee043dec3369bc3e1c9bc1ae65442b5a97ad7ca53116fcd7909a21d2954bd",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-straight-a0.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "f0777ba77c4c611c0f676c12e1f05f8aaf499b6604011e779aabe7d045bb1ff8",
+          "new": "3367b9f4ede85f0f0e5514fd6b67f7bb961325ac131826fbafd4ce1da1baafb9",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-straight-a127.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "f0777ba77c4c611c0f676c12e1f05f8aaf499b6604011e779aabe7d045bb1ff8",
+          "new": "3367b9f4ede85f0f0e5514fd6b67f7bb961325ac131826fbafd4ce1da1baafb9",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-straight-a127.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "d3dd4084dcb5327b04b7b26dfc6e20076d7db65f150da29152881e3c1bb21653",
+          "new": "217ae42a32ce524976079fc2a0244f26d10f24d890f7de3dc486f3a499954517",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-straight-a255.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "d3dd4084dcb5327b04b7b26dfc6e20076d7db65f150da29152881e3c1bb21653",
+          "new": "217ae42a32ce524976079fc2a0244f26d10f24d890f7de3dc486f3a499954517",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-straight-a255.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "82299ef0fba9ff72305f9514b7d6b5105c362430b8ce4566d8625f1b2f83ac68",
+          "new": "0c8f815e01637e81454386cba3ccc7e81aff52b196eae103a841cf8d75935089",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-alphasource1.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "82299ef0fba9ff72305f9514b7d6b5105c362430b8ce4566d8625f1b2f83ac68",
+          "new": "0c8f815e01637e81454386cba3ccc7e81aff52b196eae103a841cf8d75935089",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-alphasource1.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "2f2630c376ce16d5f8c6e9f4f50655e779819842d8ac773a30f502ce19728973",
+          "new": "43770dd32d57a5504dc84f15d963cc93689a6e3962e02f7b7e779e9417005a4d",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-premultiply2.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "2f2630c376ce16d5f8c6e9f4f50655e779819842d8ac773a30f502ce19728973",
+          "new": "43770dd32d57a5504dc84f15d963cc93689a6e3962e02f7b7e779e9417005a4d",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-premultiply2.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "5a067896c7f5a9b268709236801428dfe34ff79ed1702063cfc5bab6c8b0aa9c",
+          "new": "af80f56dcec532df74b17da5c25476da63088c899b55b1b3dd3ecdd23d957309",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-as1-varying.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "5a067896c7f5a9b268709236801428dfe34ff79ed1702063cfc5bab6c8b0aa9c",
+          "new": "af80f56dcec532df74b17da5c25476da63088c899b55b1b3dd3ecdd23d957309",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-as1-varying.fbx"
+        }
+      ]
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/manifest-straight.json",
+      "references": [
+        {
+          "type": "hex",
+          "old": "778c9b7f33ee2442b2fc1325c2ab3ebfad3f6290f7346775d3a292245c0b18b6",
+          "new": "b4dbc383da1b23285024b19dc29b0d72aefb74b7ddb66338bbe3c9e05e7b92e3",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-skin.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "3e8e643048782ad005fd8879b54c3571979792827d5aa95f0fdedaa23b582ed9",
+          "new": "0adee043dec3369bc3e1c9bc1ae65442b5a97ad7ca53116fcd7909a21d2954bd",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-straight-a0.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "f0777ba77c4c611c0f676c12e1f05f8aaf499b6604011e779aabe7d045bb1ff8",
+          "new": "3367b9f4ede85f0f0e5514fd6b67f7bb961325ac131826fbafd4ce1da1baafb9",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-straight-a127.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "d3dd4084dcb5327b04b7b26dfc6e20076d7db65f150da29152881e3c1bb21653",
+          "new": "217ae42a32ce524976079fc2a0244f26d10f24d890f7de3dc486f3a499954517",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-straight-a255.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "82299ef0fba9ff72305f9514b7d6b5105c362430b8ce4566d8625f1b2f83ac68",
+          "new": "0c8f815e01637e81454386cba3ccc7e81aff52b196eae103a841cf8d75935089",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-alphasource1.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "2f2630c376ce16d5f8c6e9f4f50655e779819842d8ac773a30f502ce19728973",
+          "new": "43770dd32d57a5504dc84f15d963cc93689a6e3962e02f7b7e779e9417005a4d",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-premultiply2.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "5a067896c7f5a9b268709236801428dfe34ff79ed1702063cfc5bab6c8b0aa9c",
+          "new": "af80f56dcec532df74b17da5c25476da63088c899b55b1b3dd3ecdd23d957309",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-as1-varying.fbx"
+        }
+      ]
+    },
+    {
+      "path": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/manifest.json",
+      "references": [
+        {
+          "type": "hex",
+          "old": "778c9b7f33ee2442b2fc1325c2ab3ebfad3f6290f7346775d3a292245c0b18b6",
+          "new": "b4dbc383da1b23285024b19dc29b0d72aefb74b7ddb66338bbe3c9e05e7b92e3",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/generic-layered-skin.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "0c8af6d9b8145657766ec201807a6fa6500e008da8a4cde90e80f49225573d7a",
+          "new": "dce1613399fde9f3e77367fd0d76f868bfce10d97d684cd05e0b11ce03034049",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-source-over-a0.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "5dd3842546728761d2ff5335db1eab356a665313be0b7b2abcc74650f5955fdc",
+          "new": "526d1f38eb00ef0226e3212e78cede8edc2c3467ea2e5d676db273f8182a5ee6",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-source-over-a127.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "ee79a6a1287ef45e93b7e815f6e6b3881f845c7ce6d36d73a78b7844c3b0d8d2",
+          "new": "352eed12f40a7e4fbf256d9420a6410cfaf5b123dcc6cffc5b7f9fa1594625e6",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-source-over-a255.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "db10d91491aa4ac66c083ef487957cd86e1cf1ae3474e2101c895fb8b2196454",
+          "new": "5f31107f9defb9ba632ccf2eedd53ccc1e7822a461aeeaaa6674644d1e45a528",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-base-alpha.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "090566565a48d2ec3ff4e9962d8377c60d49c0e2182144c002ddc74e388fd727",
+          "new": "98c7f61fe80015e4a3e76ac8cd5b36e024ea6add4a815a58e1bc08780eb23f94",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-screen-partial.fbx"
+        },
+        {
+          "type": "hex",
+          "old": "f459f00f409e0f31030af0566b7f3b8a7609563328b3e076facb13f0a806b3c1",
+          "new": "f037af13af65bdd84097287408502d2454de443b798f47bc71edcb70ecf0020a",
+          "source": "src-tauri/m2m-fbx-transfer/tests/fixtures/layered-alpha/alpha-negative-multiply-partial.fbx"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+ "source_fbx": "../generic-layered-skin.fbx",
+ "source_sha256": "b4dbc383da1b23285024b19dc29b0d72aefb74b7ddb66338bbe3c9e05e7b92e3",
+ "resolution": "template FbxFileTexture defaults AlphaSource=2/Texture alpha=1.0/PremultiplyAlpha=1 (Blender exporter); object-level overrides win in sampler(); PremultiplyAlpha=1 neutral only for proven-opaque images; varying tops are straight-alpha => explicit PremultiplyAlpha=0 candidates; wrong-flag negatives carry opaque tops so the FLAG gate (:122/:123) is reached",
+ "cases": {
+  "straight-a0": {
+   "sha256": "0adee043dec3369bc3e1c9bc1ae65442b5a97ad7ca53116fcd7909a21d2954bd",
+   "bytes": 26188,
+   "top_image_class": "varying-alpha",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "d47420de8c111f48a68f31bca90f610fdf5713ac869584f329365f260a68261d",
+   "top_sampled_alpha": 0,
+   "overrides": [
+    [
+     "PremultiplyAlpha",
+     "bool",
+     0
+    ],
+    [
+     "AlphaSource",
+     "enum",
+     2
+    ],
+    [
+     "Texture alpha",
+     "double",
+     1.0
+    ]
+   ]
+  },
+  "straight-a127": {
+   "sha256": "3367b9f4ede85f0f0e5514fd6b67f7bb961325ac131826fbafd4ce1da1baafb9",
+   "bytes": 26188,
+   "top_image_class": "varying-alpha",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "8ec0acd1d868f9a9300402209da0916af04e3466cef287fda7f12f37e9b7c1d9",
+   "top_sampled_alpha": 127,
+   "overrides": [
+    [
+     "PremultiplyAlpha",
+     "bool",
+     0
+    ],
+    [
+     "AlphaSource",
+     "enum",
+     2
+    ],
+    [
+     "Texture alpha",
+     "double",
+     1.0
+    ]
+   ]
+  },
+  "straight-a255": {
+   "sha256": "217ae42a32ce524976079fc2a0244f26d10f24d890f7de3dc486f3a499954517",
+   "bytes": 26188,
+   "top_image_class": "varying-alpha",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "fb7ee339b7b7a094055e83604cd3d9c0ef82b69071c69555c4b5e3c176b94236",
+   "top_sampled_alpha": 255,
+   "overrides": [
+    [
+     "PremultiplyAlpha",
+     "bool",
+     0
+    ],
+    [
+     "AlphaSource",
+     "enum",
+     2
+    ],
+    [
+     "Texture alpha",
+     "double",
+     1.0
+    ]
+   ]
+  },
+  "negative-alphasource1": {
+   "sha256": "0c8f815e01637e81454386cba3ccc7e81aff52b196eae103a841cf8d75935089",
+   "bytes": 25932,
+   "top_image_class": "fully-opaque",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "4b29431385249bbb572920ae4cedfc7bb43fd0670caf7c99af19c19e960c55b4",
+   "top_sampled_alpha": 255,
+   "overrides": [
+    [
+     "AlphaSource",
+     "enum",
+     1
+    ]
+   ]
+  },
+  "negative-premultiply2": {
+   "sha256": "43770dd32d57a5504dc84f15d963cc93689a6e3962e02f7b7e779e9417005a4d",
+   "bytes": 25948,
+   "top_image_class": "fully-opaque",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "4b29431385249bbb572920ae4cedfc7bb43fd0670caf7c99af19c19e960c55b4",
+   "top_sampled_alpha": 255,
+   "overrides": [
+    [
+     "PremultiplyAlpha",
+     "bool",
+     2
+    ]
+   ]
+  },
+  "negative-as1-varying": {
+   "sha256": "af80f56dcec532df74b17da5c25476da63088c899b55b1b3dd3ecdd23d957309",
+   "bytes": 26060,
+   "top_image_class": "varying-alpha",
+   "video_a_content_sha256": "eb21d0aaf4c45bee62ed7ec153ba15aa24098bad7ae68c74db4520175dd24d1b",
+   "video_b_content_sha256": "fb7ee339b7b7a094055e83604cd3d9c0ef82b69071c69555c4b5e3c176b94236",
+   "top_sampled_alpha": 255,
+   "overrides": [
+    [
+     "PremultiplyAlpha",
+     "bool",
+     0
+    ],
+    [
+     "AlphaSource",
+     "enum",
+     1
+    ]
+   ]
+  }
+ }
+}

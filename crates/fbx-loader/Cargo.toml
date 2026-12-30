@@ -1,0 +1,28 @@
+[package]
+name = "mesh2motion-rust-fork-desktop-fbx"
+version = "0.1.0"
+edition = "2021"
+description = "FBX import for Mesh2Motion: fbx-rs parse -> app-compatible scene (shared bones, indexed geometry, skin clusters, animation clips)"
+license = "MIT"
+publish = false
+
+[dependencies]
+base64 = "=0.22.1" # Strict ASCII Video Content; already pinned in desktop dependency graph.
+fbx-rs = "0.1"
+flate2 = "1"
+# Exact-extent bounded zlib decode for the raw LayeredTexture array gate
+# (same version flate2 1.1 already pulls in — no new dependency tree).
+miniz_oxide = "0.8"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lib]
+name = "mesh2motion_rust_fork_desktop_fbx"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fbx-dump"
+path = "src/bin/fbx-dump.rs"

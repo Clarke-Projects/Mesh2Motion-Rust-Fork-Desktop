@@ -1,0 +1,11 @@
+[package]
+name = "m2m-deform-physics"
+version = "0.1.0"
+edition = "2021"
+license = "MIT AND Apache-2.0"
+publish = false
+description = "Optional native WGSL deformable physics for Mesh2Motion"
+[dependencies]
+wgpu = "=22.1.0"
+[lints.rust]
+unsafe_code = "forbid"

@@ -1,0 +1,98 @@
+{
+  "original_typescript_sha256": "20268129a3a16fe22ab153018d26e815cae6de9f659c3cae60216b3135a3677f",
+  "public_typescript_sha256": "bb71291ea60bedf99478198bb439fb0a512bb6090ac0ed0637c6d86a8296753f",
+  "original_wasm_sha256": "8d772807ab6a571be0f9fda1bc9805a8c8cd9e69e28a1a99d8126f0bd8503b8d",
+  "public_wasm_sha256": "4e905aac0e6676ed3990c632994bbb51e61db3cd648232b2833dbe8baa04965c",
+  "wasm_bytes": 2764237,
+  "compiler_commit_from_data": "58cf8f9c35b355199727627d07ae34a4e2846d67",
+  "redacted_prefix_count": 125,
+  "registry_path_occurrences": 86,
+  "workspace_path_occurrences": 39,
+  "changed_byte_count": 9312,
+  "data_segments": 2,
+  "affected_segments": [
+    0
+  ],
+  "all_non_data_sections_unchanged": true,
+  "exact_reverse_reconstruction": true,
+  "all_segment_headers_unchanged": true,
+  "all_replacements_within_data_and_followed_by_rust_source_path": true,
+  "residual_private_home_prefixes": 0,
+  "raw_replacement_spans_sha256": "93113490098191cfc0cc4d27892ab1aa61800d73fea95f641320ecd48b849e85",
+  "sections": [
+    {
+      "id": 1,
+      "size": 1275,
+      "original_sha256": "f2e584558676a754d0107f351f1fe4aa53be5bdd3ae593547a5b8b4430000332",
+      "public_sha256": "f2e584558676a754d0107f351f1fe4aa53be5bdd3ae593547a5b8b4430000332"
+    },
+    {
+      "id": 3,
+      "size": 9563,
+      "original_sha256": "3b07f72a044056644918237a3c4c20ffb2de2f6c4c1802ca6d2e8072e0e558c6",
+      "public_sha256": "3b07f72a044056644918237a3c4c20ffb2de2f6c4c1802ca6d2e8072e0e558c6"
+    },
+    {
+      "id": 4,
+      "size": 7,
+      "original_sha256": "a047e880a24b8e3aab7a8ef1092c01755e4db6793cb7869b94abfdf0c2a4e80b",
+      "public_sha256": "a047e880a24b8e3aab7a8ef1092c01755e4db6793cb7869b94abfdf0c2a4e80b"
+    },
+    {
+      "id": 5,
+      "size": 3,
+      "original_sha256": "64d7ec03f042efae3fb3fbc8f27c3c2d590a010eb2b87cab4812902c5609165a",
+      "public_sha256": "64d7ec03f042efae3fb3fbc8f27c3c2d590a010eb2b87cab4812902c5609165a"
+    },
+    {
+      "id": 6,
+      "size": 9,
+      "original_sha256": "9f3cfe5176ae52746cd84164515877d028e9591e51c615e41f3a33b6c52e9608",
+      "public_sha256": "9f3cfe5176ae52746cd84164515877d028e9591e51c615e41f3a33b6c52e9608"
+    },
+    {
+      "id": 7,
+      "size": 6337,
+      "original_sha256": "8e84d8377bbbbeed0dadf783587f9ae34347e3516d2c7e6ef7d7a3180bdad415",
+      "public_sha256": "8e84d8377bbbbeed0dadf783587f9ae34347e3516d2c7e6ef7d7a3180bdad415"
+    },
+    {
+      "id": 9,
+      "size": 2015,
+      "original_sha256": "1f24017f88cbebc3aacca503d9fd203af160b0aa6d9e18d6d2e0e11518c206b5",
+      "public_sha256": "1f24017f88cbebc3aacca503d9fd203af160b0aa6d9e18d6d2e0e11518c206b5"
+    },
+    {
+      "id": 10,
+      "size": 1868578,
+      "original_sha256": "12e1de7a6a5aafaeed4d458be06ec18dc49127bc7ed2f4267e0ee1cfec2f1f98",
+      "public_sha256": "12e1de7a6a5aafaeed4d458be06ec18dc49127bc7ed2f4267e0ee1cfec2f1f98"
+    },
+    {
+      "id": 11,
+      "size": 876416,
+      "original_sha256": "8dac0329e1732b5866c56d55785fd4d10aab3e05a989b2ab7562c7c17c2e8048",
+      "public_sha256": "ff82a8a59778d95c23924647ef58592d465a42a709613b6e8d2d7af19374c9f8"
+    }
+  ],
+  "webassembly_abi": {
+    "module_validation_both": true,
+    "exports": 220,
+    "imports": 0,
+    "abi_version": 1,
+    "input_limit": 4194304,
+    "digest_original_public_crypto_equal": 7
+  },
+  "historical_frontend_tests": {
+    "files": [
+      "mesh2motion-app/src/features/animation-catalog/CatalogLayoutRustOracle.test.ts",
+      "mesh2motion-app/src/animation-document/jsWireDigestParity.test.ts"
+    ],
+    "test_files_passed": 2,
+    "tests_passed": 5,
+    "historical_catalog_dom_receipts": 363,
+    "exit_status": 0,
+    "locked_offline_dependencies": true,
+    "public_scrubbed_artifact_sha256": "bb71291ea60bedf99478198bb439fb0a512bb6090ac0ed0637c6d86a8296753f"
+  }
+}

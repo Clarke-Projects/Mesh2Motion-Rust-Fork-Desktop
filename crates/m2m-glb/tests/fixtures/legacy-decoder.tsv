@@ -1,0 +1,21 @@
+6bc432b741361405	7	4	114640	mesh2motion-app/static/assets/bird/model.glb
+bbd4b0e24f48ae53	166	4	23984	mesh2motion-app/static/assets/bird/animations/death.glb
+71221ea00bd7106d	7	4	310800	mesh2motion-app/static/assets/dragon/model.glb
+bb9aef21763428ea	251	4	36792	mesh2motion-app/static/assets/dragon/animations/attack.glb
+2b2795aa055a1abb	7	4	105080	mesh2motion-app/static/assets/fox/model.glb
+f850ea9f14092741	160	4	17828	mesh2motion-app/static/assets/fox/animations/bark.glb
+39fbc79dddb376ae	9	4	205584	mesh2motion-app/static/assets/horse/model.glb
+ad7f9ff6b355a76f	162	4	24336	mesh2motion-app/static/assets/horse/animations/death.glb
+2f996c4b512125fa	7	4	515688	mesh2motion-app/static/assets/human/model.glb
+10a5939f2d3f5cbb	185	4	32740	mesh2motion-app/static/assets/human/animations/attack-ground-pound.glb
+9357853bf2b26ddb	7	4	142960	mesh2motion-app/static/assets/kaiju/model.glb
+fabde240c9e85d35	169	4	25240	mesh2motion-app/static/assets/kaiju/animations/attack.glb
+1e6e7e7d876ccee4	13	5	233312	mesh2motion-app/static/assets/shark/model.glb
+c09585201e29e0f0	88	4	15408	mesh2motion-app/static/assets/shark/animations/bite.glb
+75b8d89c7aa396e4	9	4	84896	mesh2motion-app/static/assets/snake/model.glb
+2c1b43215b034a33	74	4	13260	mesh2motion-app/static/assets/snake/animations/bite.glb
+04f4af292e8e2441	7	4	65912	mesh2motion-app/static/assets/spider/model.glb
+b47c40eb9ba6c6c4	136	4	20376	mesh2motion-app/static/assets/spider/animations/attack.glb
+d9e0ea20e76223cc	64	34	1095160	mesh2motion-app/static/test-files/human-interleaved-buffer-mesh.glb
+e7f6c4f45e99a459	204	205	637068	mesh2motion-app/static/test-files/retarget testing/m2m-sample-rig.glb
+e7f6c4f45e99a459	204	205	637068	mesh2motion-app/static/test-files/import custom animations/m2m-custom-animtion-success.glb

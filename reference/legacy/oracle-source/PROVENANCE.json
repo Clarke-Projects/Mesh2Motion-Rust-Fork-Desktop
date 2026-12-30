@@ -1,0 +1,90 @@
+{
+  "schema": "m2m-independent-frozen-reference/v1",
+  "purpose": "Read-only exact historical reference source bytes and native fixture data; not executable TypeScript, not native runtime.",
+  "files": [
+    {
+      "path": "src-tauri/m2m-document/tests/fixtures/validation-parity-v1.json",
+      "source_path": "mesh2motion-app/src/animation-document/fixtures/validation-parity-v1.json",
+      "source_revision": "3a0f565c4cfef9c0bfcba69a5ef756456c5184fa",
+      "sha256": "45100b66fdda44fc787de94a78fa0c04a1b409db8094b49ce6f842e9b36cd8d5"
+    },
+    {
+      "path": "src-tauri/m2m-document/tests/fixtures/evaluation-parity-v1.json",
+      "source_path": "mesh2motion-app/src/animation-document/fixtures/evaluation-parity-v1.json",
+      "source_revision": "3a0f565c4cfef9c0bfcba69a5ef756456c5184fa",
+      "sha256": "d69afe93259972d73d50ae72e312f530f40689ce7c849deac328c8a457f37756"
+    },
+    {
+      "path": "reference/legacy/oracle-source/document/types.ts.txt",
+      "source_path": "mesh2motion-app/src/animation-document/types.ts",
+      "source_revision": "3a0f565c4cfef9c0bfcba69a5ef756456c5184fa",
+      "sha256": "b305aa661502591ab0ab49ffb48cea44a572d7a8207cecc68c5c9d3dbb313e47"
+    },
+    {
+      "path": "reference/legacy/oracle-source/document/sha256.ts.txt",
+      "source_path": "mesh2motion-app/src/animation-document/sha256.ts",
+      "source_revision": "8c6a1852c99a27a26ac2c320c75b798c2d819064",
+      "sha256": "f97fa26b30befaa1466a8811e10a48f4bda62f17635bc1883952210676643abb"
+    },
+    {
+      "path": "reference/legacy/oracle-source/document/rigIdentity.ts.txt",
+      "source_path": "mesh2motion-app/src/animation-document/rigIdentity.ts",
+      "source_revision": "f9856267826865d7f8257ec0d7b9d0d993a51805",
+      "sha256": "25513b9c1f6b34281dd7a0da80b82c1826da4e1fb2cc46c19130297bdaf52a37"
+    },
+    {
+      "path": "reference/legacy/oracle-source/document/validation.ts.txt",
+      "source_path": "mesh2motion-app/src/animation-document/validation.ts",
+      "source_revision": "3a0f565c4cfef9c0bfcba69a5ef756456c5184fa",
+      "sha256": "8cb2fa0ec92660b9bbe4d36cdb7a321bd14bda3489ebb47603ab950cb62e20d6"
+    },
+    {
+      "path": "reference/legacy/oracle-source/document/create.ts.txt",
+      "source_path": "mesh2motion-app/src/animation-document/create.ts",
+      "source_revision": "3a0f565c4cfef9c0bfcba69a5ef756456c5184fa",
+      "sha256": "504a15598aaaecc9c7170d243c184cc7bb0cc60b7e10c12ead263c915c4e75bc"
+    },
+    {
+      "path": "reference/legacy/oracle-source/document/conventions.ts.txt",
+      "source_path": "mesh2motion-app/src/animation-document/conventions.ts",
+      "source_revision": "3a0f565c4cfef9c0bfcba69a5ef756456c5184fa",
+      "sha256": "30aa578109b84eca337fbdbf48d64635c147d90593689d0e35deac711630538a"
+    },
+    {
+      "path": "reference/legacy/oracle-source/document/conversion.ts.txt",
+      "source_path": "mesh2motion-app/src/animation-document/conversion.ts",
+      "source_revision": "3a0f565c4cfef9c0bfcba69a5ef756456c5184fa",
+      "sha256": "5f9c65a6e8901f99ee1197dd9f2b41624a05827ca0a5db5bd612995e7de6631e"
+    },
+    {
+      "path": "reference/legacy/oracle-source/document/poseEvaluation.ts.txt",
+      "source_path": "mesh2motion-app/src/authoringObservation/poseEvaluation.ts",
+      "source_revision": "3a0f565c4cfef9c0bfcba69a5ef756456c5184fa",
+      "sha256": "976a8d096ceaa21913c11dc0d135cf3d0bda306aace25415b8b25c3ed50019f8"
+    },
+    {
+      "path": "reference/legacy/oracle-source/document/clipImport.ts.txt",
+      "source_path": "mesh2motion-app/src/animation-document/clipImport.ts",
+      "source_revision": "3a0f565c4cfef9c0bfcba69a5ef756456c5184fa",
+      "sha256": "7b6f98c07d17cb272cf9fe144202f39a81f3406b195f8c303706ae8d7c780b05"
+    },
+    {
+      "path": "reference/legacy/oracle-source/skin/BoneTransformState.ts.txt",
+      "source_path": "mesh2motion-app/src/lib/interfaces/BoneTransformState.ts",
+      "source_revision": "3a0f565c4cfef9c0bfcba69a5ef756456c5184fa",
+      "sha256": "442818050d63d1157a6481605a0c907e64da57b71b4c0e2910584b2a1eca5a91"
+    },
+    {
+      "path": "reference/legacy/oracle-source/skin/IntersectionPointData.ts.txt",
+      "source_path": "mesh2motion-app/src/lib/interfaces/IntersectionPointData.ts",
+      "source_revision": "3a0f565c4cfef9c0bfcba69a5ef756456c5184fa",
+      "sha256": "f2ee15b0ce8f40fbea4301bc032bf372934c3da96dfd2b980885b67961b353c6"
+    },
+    {
+      "path": "src-tauri/m2m-skin-core/tests/fixtures/weight-adjacency-legacy-results.json",
+      "source_path": "coordination/reports/M2M-035-C2/FIXED_ORACLE_RESULTS.json",
+      "source_revision": "0a4f45b83371d8a9da2cbbb47b1718156dde7117",
+      "sha256": "96f5d9818da1989c80ebfa102dd994ba17490e3add1d60c4650f6da9807cc063"
+    }
+  ]
+}

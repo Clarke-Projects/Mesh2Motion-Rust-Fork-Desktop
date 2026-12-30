@@ -1,0 +1,183 @@
+{
+  "rigs": [
+    {
+      "skeleton_type": "human",
+      "manifest_key": "human",
+      "rig_display_name": "Human",
+      "animation_preview_folder": "human",
+      "position_tracking_bone_name": "pelvis",
+      "skeleton_template_image_url": "rig-reference/human.png",
+      "preview_camera": {
+        "position": [
+          5.367,
+          3.298,
+          13.687
+        ],
+        "target": [
+          -0.12,
+          1.104,
+          -0.197
+        ]
+      },
+      "variations": [
+        {
+          "name": "base",
+          "display_name": "Male",
+          "attribution": "Quaternius"
+        },
+        {
+          "name": "zombie",
+          "display_name": "Zombie",
+          "attribution": "Kenney.nl"
+        },
+        {
+          "name": "mannequin-female",
+          "display_name": "Female Mannequin",
+          "attribution": "Quaternius"
+        }
+      ]
+    },
+    {
+      "skeleton_type": "fox",
+      "manifest_key": "fox",
+      "rig_display_name": "Fox",
+      "animation_preview_folder": "fox",
+      "position_tracking_bone_name": "hips",
+      "skeleton_template_image_url": "rig-reference/fox.png",
+      "preview_camera": {
+        "position": [
+          7.395,
+          5.274,
+          14.832
+        ],
+        "target": [
+          -0.279,
+          1.112,
+          -0.187
+        ]
+      },
+      "variations": [
+        {
+          "name": "base",
+          "display_name": "Fox"
+        },
+        {
+          "name": "dog",
+          "display_name": "Dog"
+        },
+        {
+          "name": "panda",
+          "display_name": "Panda"
+        }
+      ],
+      "excluded_variations": [
+        "horse"
+      ]
+    },
+    {
+      "skeleton_type": "bird",
+      "manifest_key": "bird",
+      "rig_display_name": "Bird",
+      "animation_preview_folder": "bird",
+      "position_tracking_bone_name": "hips",
+      "skeleton_template_image_url": "rig-reference/bird.png",
+      "variations": [
+        {
+          "name": "seagull",
+          "display_name": "Seagull"
+        },
+        {
+          "name": "eagle",
+          "display_name": "Bald Eagle"
+        }
+      ]
+    },
+    {
+      "skeleton_type": "dragon",
+      "manifest_key": "dragon",
+      "rig_display_name": "Dragon",
+      "animation_preview_folder": "dragon",
+      "position_tracking_bone_name": "hips",
+      "skeleton_template_image_url": "rig-reference/dragon.png",
+      "preview_camera": {
+        "position": [
+          17.216,
+          7.122,
+          23.386
+        ],
+        "target": [
+          -0.452,
+          1.362,
+          -0.873
+        ]
+      }
+    },
+    {
+      "skeleton_type": "kaiju",
+      "manifest_key": "kaiju",
+      "rig_display_name": "Kaiju",
+      "animation_preview_folder": "kaiju",
+      "position_tracking_bone_name": "hips",
+      "skeleton_template_image_url": "rig-reference/kaiju.png",
+      "variations": [
+        {
+          "name": "base",
+          "display_name": "Lizard"
+        },
+        {
+          "name": "trex",
+          "display_name": "T-Rex"
+        }
+      ]
+    },
+    {
+      "skeleton_type": "spider",
+      "manifest_key": "spider",
+      "rig_display_name": "Spider",
+      "animation_preview_folder": "spider",
+      "position_tracking_bone_name": "hips",
+      "skeleton_template_image_url": "rig-reference/spider.png"
+    },
+    {
+      "skeleton_type": "snake",
+      "manifest_key": "snake",
+      "rig_display_name": "Snake",
+      "animation_preview_folder": "snake",
+      "position_tracking_bone_name": "head",
+      "skeleton_template_image_url": "rig-reference/snake.png"
+    },
+    {
+      "skeleton_type": "fish",
+      "manifest_key": "shark",
+      "rig_display_name": "Fish",
+      "animation_preview_folder": "shark",
+      "position_tracking_bone_name": "pelvis",
+      "skeleton_template_image_url": "rig-reference/shark.png",
+      "variations": [
+        {
+          "name": "shark",
+          "display_name": "Shark"
+        },
+        {
+          "name": "whale",
+          "display_name": "Whale"
+        }
+      ]
+    },
+    {
+      "skeleton_type": "horse",
+      "manifest_key": "horse",
+      "rig_display_name": "Horse",
+      "animation_preview_folder": "horse",
+      "position_tracking_bone_name": "hips",
+      "skeleton_template_image_url": "rig-reference/horse.png"
+    }
+  ],
+  "extra_reference_models": [
+    {
+      "id": "human-a-pose",
+      "model_file": "test-files/bone-correction-tests/human-a-pose.glb",
+      "display_name": "Human (A-Pose)"
+    }
+  ]
+}

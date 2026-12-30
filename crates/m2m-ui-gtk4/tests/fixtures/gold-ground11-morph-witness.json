@@ -1,0 +1,138 @@
+{
+  "schema": "m2m-corrective-morph-source-witness-v1",
+  "name": "gold-ground11",
+  "fixtureSha": "1cf546d8b813f8d5d6aa0112eeaf97f0ed6b24e38765a77c9f65d7d593b115b2",
+  "trackSha": "4cd80080776fd2baddf4139583828435ca1fec15f35c8444449f8e81229166d5",
+  "modelSha": "0f4d69ed8c9a8b7ff4a4567c1ef8aa192a791837d00fc2944d3b9a68d1a475a6",
+  "sourceSha": "5f5aabf1db73902f66f15e792076d73114bdb25bdf96b757d3075744e3fd6404",
+  "vertexCount": 7399,
+  "deltaSha": "c931203338151421a04871b147ebe52455b4d7fd0b53b8ccf16994aad23e0a49",
+  "positionTargets": [
+    {
+      "vertex": 762,
+      "delta": [
+        -0.00018496470498946055,
+        -0.0016955957891935758,
+        0.0012414366649694442
+      ]
+    },
+    {
+      "vertex": 803,
+      "delta": [
+        0.00042478562301725064,
+        0.00809859991560876,
+        0.0008356730157348059
+      ]
+    },
+    {
+      "vertex": 911,
+      "delta": [
+        -0.004017598252117471,
+        0.0023997061825188726,
+        -0.003128516710875595
+      ]
+    },
+    {
+      "vertex": 1083,
+      "delta": [
+        0.000844653481489944,
+        -0.00038348820341817404,
+        0.0011201514352333396
+      ]
+    },
+    {
+      "vertex": 1094,
+      "delta": [
+        8.06997172134207e-05,
+        -0.001794060353778537,
+        -0.0029015119195109173
+      ]
+    },
+    {
+      "vertex": 4751,
+      "delta": [
+        0.0011687584905258203,
+        0.0005485027413272748,
+        -0.0015619896998678713
+      ]
+    },
+    {
+      "vertex": 4752,
+      "delta": [
+        0.0011687584905258203,
+        0.0005485027413272748,
+        -0.0015619896998678713
+      ]
+    },
+    {
+      "vertex": 4766,
+      "delta": [
+        -0.002776855702527301,
+        0.001913236898116393,
+        0.0007551582296606696
+      ]
+    },
+    {
+      "vertex": 4767,
+      "delta": [
+        -0.002776855702527301,
+        0.001913236898116393,
+        0.0007551582296606696
+      ]
+    },
+    {
+      "vertex": 4769,
+      "delta": [
+        0.0011146316448793628,
+        -0.0003375690638310573,
+        0.0005757309328090491
+      ]
+    },
+    {
+      "vertex": 4770,
+      "delta": [
+        0.0011146316448793628,
+        -0.0003375690638310573,
+        0.0005757309328090491
+      ]
+    }
+  ],
+  "normalObservation": {
+    "normalSha": "b9cdc7e926149b5b2f3de1d21cf10f04353459d26b2ebcd65e7104b037c12ad2",
+    "maxAngleDeg": 15.66099100217017,
+    "maxReconstructionError": 3.815760786470701e-16,
+    "skipped": 0,
+    "method": "Area-weighted posed face vectors, group by position and authored normal, rotate authored posed normal by shortest arc, inverse linear skin and normalize. Normal targets not stored in this receipt."
+  },
+  "timeBasis": {
+    "mode": "LINEAR",
+    "times": [
+      0.34999999205271404,
+      0.38333332538604736,
+      0.4166666587193807
+    ],
+    "weights": [
+      0,
+      1,
+      0
+    ],
+    "sampledSubframes": 17,
+    "edgeRegressions": 0,
+    "triangles": 40,
+    "triangleFlips": 0,
+    "areaRatioMin": 0.6264606505766244,
+    "areaRatioMax": 2.4629971122420424
+  },
+  "peak": {
+    "maxWorldDisp": 0.005,
+    "maxRestDisp": 0.00815267519332444,
+    "maxSeamGap": 0,
+    "leftElbowBefore": 0.14642974872466172,
+    "leftElbowAfter": 0.360656048255168,
+    "rightElbowBefore": 0.18060529874288786,
+    "rightElbowAfter": 0.3948315982734021,
+    "shoulderBefore": 0.20152364401411302,
+    "shoulderAfter": 0.3702294742570405
+  },
+  "warning": "Source-only morph proof; render/GLB/FBX export unqualified."
+}

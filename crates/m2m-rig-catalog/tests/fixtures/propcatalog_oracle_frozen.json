@@ -1,0 +1,1499 @@
+{
+  "supported_skeleton_types": [
+    "human",
+    "kaiju"
+  ],
+  "warning_count": 0,
+  "warnings": [],
+  "definition_count": 48,
+  "definitions": [
+    {
+      "id": "spear_A",
+      "display_name": "Spear",
+      "category": "Polearms",
+      "asset_path": "assets/props/spear_A.glb",
+      "preview_path": "assets/props/preview/spear_A.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "halberd",
+      "display_name": "Halberd",
+      "category": "Polearms",
+      "asset_path": "assets/props/halberd.glb",
+      "preview_path": "assets/props/preview/halberd.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "staff_A",
+      "display_name": "Wooden Quarterstaff",
+      "category": "Staves",
+      "asset_path": "assets/props/staff_A.glb",
+      "preview_path": "assets/props/preview/staff_A.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "staff_B",
+      "display_name": "Crystal-Topped Staff",
+      "category": "Staves",
+      "asset_path": "assets/props/staff_B.glb",
+      "preview_path": "assets/props/preview/staff_B.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "arrow_A",
+      "display_name": "Arrow",
+      "category": "Ranged",
+      "asset_path": "assets/props/arrow_A.glb",
+      "preview_path": "assets/props/preview/arrow_A.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "arrow_B",
+      "display_name": "Home made Arrow",
+      "category": "Ranged",
+      "asset_path": "assets/props/arrow_B.glb",
+      "preview_path": "assets/props/preview/arrow_B.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "bow_A",
+      "display_name": "Wooden Recurve Bow",
+      "category": "Ranged",
+      "asset_path": "assets/props/bow_A.glb",
+      "preview_path": "assets/props/preview/bow_A.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "bow_A_withString",
+      "display_name": "Wooden Recurve Bow with Bowstring",
+      "category": "Ranged",
+      "asset_path": "assets/props/bow_A_withString.glb",
+      "preview_path": "assets/props/preview/bow_A_withString.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "bow_B",
+      "display_name": "Ornate Recurve Bow",
+      "category": "Ranged",
+      "asset_path": "assets/props/bow_B.glb",
+      "preview_path": "assets/props/preview/bow_B.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "bow_B_withString",
+      "display_name": "Ornate Recurve Bow with Bowstring",
+      "category": "Ranged",
+      "asset_path": "assets/props/bow_B_withString.glb",
+      "preview_path": "assets/props/preview/bow_B_withString.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "axe_A",
+      "display_name": "Battle Axe",
+      "category": "Axes",
+      "asset_path": "assets/props/axe_A.glb",
+      "preview_path": "assets/props/preview/axe_A.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "axe_B",
+      "display_name": "Large Battle Axe",
+      "category": "Axes",
+      "asset_path": "assets/props/axe_B.glb",
+      "preview_path": "assets/props/preview/axe_B.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "axe_C",
+      "display_name": "Broad-Headed Battle Axe",
+      "category": "Axes",
+      "asset_path": "assets/props/axe_C.glb",
+      "preview_path": "assets/props/preview/axe_C.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "dagger_A",
+      "display_name": "Double-Edged Dagger",
+      "category": "Daggers",
+      "asset_path": "assets/props/dagger_A.glb",
+      "preview_path": "assets/props/preview/dagger_A.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "dagger_B",
+      "display_name": "Sai",
+      "category": "Daggers",
+      "asset_path": "assets/props/dagger_B.glb",
+      "preview_path": "assets/props/preview/dagger_B.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "Knife_1",
+      "display_name": "Combat Knife",
+      "category": "Daggers",
+      "asset_path": "assets/props/Knife_1.glb",
+      "preview_path": "assets/props/preview/Knife_1.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "Knife_2",
+      "display_name": "Hunting Knife",
+      "category": "Daggers",
+      "asset_path": "assets/props/Knife_2.glb",
+      "preview_path": "assets/props/preview/Knife_2.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "fistweapon_A",
+      "display_name": "Brass Knuckles",
+      "category": "Fist Weapons",
+      "asset_path": "assets/props/fistweapon_A.glb",
+      "preview_path": "assets/props/preview/fistweapon_A.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "fistweapon_B",
+      "display_name": "Tekko-Kagi (Hand Claws)",
+      "category": "Fist Weapons",
+      "asset_path": "assets/props/fistweapon_B.glb",
+      "preview_path": "assets/props/preview/fistweapon_B.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "hammer_A",
+      "display_name": "Sledgehammer",
+      "category": "Hammers",
+      "asset_path": "assets/props/hammer_A.glb",
+      "preview_path": "assets/props/preview/hammer_A.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "hammer_B",
+      "display_name": "Spiked War Hammer",
+      "category": "Hammers",
+      "asset_path": "assets/props/hammer_B.glb",
+      "preview_path": "assets/props/preview/hammer_B.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "hammer_C",
+      "display_name": "Wooden Spiked Bat",
+      "category": "Hammers",
+      "asset_path": "assets/props/hammer_C.glb",
+      "preview_path": "assets/props/preview/hammer_C.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "shield_A",
+      "display_name": "Round Shield",
+      "category": "Shields",
+      "asset_path": "assets/props/shield_A.glb",
+      "preview_path": "assets/props/preview/shield_A.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "shield_B",
+      "display_name": "Heater Shield",
+      "category": "Shields",
+      "asset_path": "assets/props/shield_B.glb",
+      "preview_path": "assets/props/preview/shield_B.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "shield_C",
+      "display_name": "Kite Shield",
+      "category": "Shields",
+      "asset_path": "assets/props/shield_C.glb",
+      "preview_path": "assets/props/preview/shield_C.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "sword_A",
+      "display_name": "Cartoon Sword",
+      "category": "Swords",
+      "asset_path": "assets/props/sword_A.glb",
+      "preview_path": "assets/props/preview/sword_A.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "sword_B",
+      "display_name": "Short Sword",
+      "category": "Swords",
+      "asset_path": "assets/props/sword_B.glb",
+      "preview_path": "assets/props/preview/sword_B.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "sword_C",
+      "display_name": "Katana",
+      "category": "Swords",
+      "asset_path": "assets/props/sword_C.glb",
+      "preview_path": "assets/props/preview/sword_C.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "sword_D",
+      "display_name": "Rapier",
+      "category": "Swords",
+      "asset_path": "assets/props/sword_D.glb",
+      "preview_path": "assets/props/preview/sword_D.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "sword_E",
+      "display_name": "Greatsword",
+      "category": "Swords",
+      "asset_path": "assets/props/sword_E.glb",
+      "preview_path": "assets/props/preview/sword_E.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "wand_A",
+      "display_name": "Crystal Wand",
+      "category": "Wands",
+      "asset_path": "assets/props/wand_A.glb",
+      "preview_path": "assets/props/preview/wand_A.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "Pistol",
+      "display_name": "Pistol",
+      "category": "Guns",
+      "asset_path": "assets/props/Pistol.glb",
+      "preview_path": "assets/props/preview/Pistol.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "Revolver",
+      "display_name": "Revolver",
+      "category": "Guns",
+      "asset_path": "assets/props/Revolver.glb",
+      "preview_path": "assets/props/preview/Revolver.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "Revolver_Small",
+      "display_name": "Snub-Nose Revolver",
+      "category": "Guns",
+      "asset_path": "assets/props/Revolver_Small.glb",
+      "preview_path": "assets/props/preview/Revolver_Small.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "SMG",
+      "display_name": "Submachine Gun",
+      "category": "Guns",
+      "asset_path": "assets/props/SMG.glb",
+      "preview_path": "assets/props/preview/SMG.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "AK",
+      "display_name": "Assault Rifle",
+      "category": "Guns",
+      "asset_path": "assets/props/AK.glb",
+      "preview_path": "assets/props/preview/AK.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "Shotgun",
+      "display_name": "Shotgun",
+      "category": "Guns",
+      "asset_path": "assets/props/Shotgun.glb",
+      "preview_path": "assets/props/preview/Shotgun.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "Sniper",
+      "display_name": "Sniper Rifle",
+      "category": "Guns",
+      "asset_path": "assets/props/Sniper.glb",
+      "preview_path": "assets/props/preview/Sniper.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "Sniper_2",
+      "display_name": "Heavy Sniper Rifle",
+      "category": "Guns",
+      "asset_path": "assets/props/Sniper_2.glb",
+      "preview_path": "assets/props/preview/Sniper_2.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "GrenadeLauncher",
+      "display_name": "Grenade Launcher",
+      "category": "Guns",
+      "asset_path": "assets/props/GrenadeLauncher.glb",
+      "preview_path": "assets/props/preview/GrenadeLauncher.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "RocketLauncher",
+      "display_name": "Rocket Launcher",
+      "category": "Guns",
+      "asset_path": "assets/props/RocketLauncher.glb",
+      "preview_path": "assets/props/preview/RocketLauncher.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "ShortCannon",
+      "display_name": "Hand Cannon",
+      "category": "Guns",
+      "asset_path": "assets/props/ShortCannon.glb",
+      "preview_path": "assets/props/preview/ShortCannon.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "Shovel",
+      "display_name": "Shovel",
+      "category": "Tools",
+      "asset_path": "assets/props/Shovel.glb",
+      "preview_path": "assets/props/preview/Shovel.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "Sickle",
+      "display_name": "Sickle",
+      "category": "Tools",
+      "asset_path": "assets/props/Sickle.glb",
+      "preview_path": "assets/props/preview/Sickle.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "fistweapon_A_stacked",
+      "display_name": "Fistweapon A Stacked",
+      "category": "Fist Weapons",
+      "asset_path": "assets/props/fistweapon_A_stacked.glb",
+      "preview_path": "assets/props/preview/fistweapon_A_stacked.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "fistweapon_B_stacked",
+      "display_name": "Fistweapon B Stacked",
+      "category": "Fist Weapons",
+      "asset_path": "assets/props/fistweapon_B_stacked.glb",
+      "preview_path": "assets/props/preview/fistweapon_B_stacked.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "odache",
+      "display_name": "Odache",
+      "category": "Swords",
+      "asset_path": "assets/props/odache.glb",
+      "preview_path": "assets/props/preview/odache.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    },
+    {
+      "id": "sword_F",
+      "display_name": "Sword F",
+      "category": "Swords",
+      "asset_path": "assets/props/sword_F.glb",
+      "preview_path": "assets/props/preview/sword_F.png",
+      "model_offset_y": 0,
+      "default_mount_offsets": {
+        "left": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        },
+        "right": {
+          "along_hand": 0.09,
+          "below_palm": 0.035,
+          "rotation": [
+            0,
+            0,
+            0,
+            "XYZ"
+          ]
+        }
+      },
+      "rig_mount_offsets_keys": []
+    }
+  ]
+}

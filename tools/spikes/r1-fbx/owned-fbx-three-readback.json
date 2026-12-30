@@ -1,0 +1,1570 @@
+{
+  "file": "owned-multijoint-textured.fbx",
+  "oracle": "Independent stock Three FBXLoader; exact app parity checked",
+  "source_sha256": "9a63ff3ddc0bb64ab4ea0c6adf18d5644e2b574c752cb9afd2306044d7c1685c",
+  "format": {
+    "binary": true,
+    "fbx_version": 7400,
+    "bytes": 884764
+  },
+  "scene": {
+    "bones": {
+      "count": 130,
+      "names_sorted": [
+        "mixamorigHead",
+        "mixamorigHeadTop_End",
+        "mixamorigHips",
+        "mixamorigLeftArm",
+        "mixamorigLeftFoot",
+        "mixamorigLeftForeArm",
+        "mixamorigLeftHand",
+        "mixamorigLeftHandIndex1",
+        "mixamorigLeftHandIndex2",
+        "mixamorigLeftHandIndex3",
+        "mixamorigLeftHandIndex4",
+        "mixamorigLeftHandMiddle1",
+        "mixamorigLeftHandMiddle2",
+        "mixamorigLeftHandMiddle3",
+        "mixamorigLeftHandMiddle4",
+        "mixamorigLeftHandPinky1",
+        "mixamorigLeftHandPinky2",
+        "mixamorigLeftHandPinky3",
+        "mixamorigLeftHandPinky4",
+        "mixamorigLeftHandRing1",
+        "mixamorigLeftHandRing2",
+        "mixamorigLeftHandRing3",
+        "mixamorigLeftHandRing4",
+        "mixamorigLeftHandThumb1",
+        "mixamorigLeftHandThumb2",
+        "mixamorigLeftHandThumb3",
+        "mixamorigLeftHandThumb4",
+        "mixamorigLeftLeg",
+        "mixamorigLeftShoulder",
+        "mixamorigLeftToeBase",
+        "mixamorigLeftToe_End",
+        "mixamorigLeftUpLeg",
+        "mixamorigNeck",
+        "mixamorigRightArm",
+        "mixamorigRightFoot",
+        "mixamorigRightForeArm",
+        "mixamorigRightHand",
+        "mixamorigRightHandIndex1",
+        "mixamorigRightHandIndex2",
+        "mixamorigRightHandIndex3",
+        "mixamorigRightHandIndex4",
+        "mixamorigRightHandMiddle1",
+        "mixamorigRightHandMiddle2",
+        "mixamorigRightHandMiddle3",
+        "mixamorigRightHandMiddle4",
+        "mixamorigRightHandPinky1",
+        "mixamorigRightHandPinky2",
+        "mixamorigRightHandPinky3",
+        "mixamorigRightHandPinky4",
+        "mixamorigRightHandRing1",
+        "mixamorigRightHandRing2",
+        "mixamorigRightHandRing3",
+        "mixamorigRightHandRing4",
+        "mixamorigRightHandThumb1",
+        "mixamorigRightHandThumb2",
+        "mixamorigRightHandThumb3",
+        "mixamorigRightHandThumb4",
+        "mixamorigRightLeg",
+        "mixamorigRightShoulder",
+        "mixamorigRightToeBase",
+        "mixamorigRightToe_End",
+        "mixamorigRightUpLeg",
+        "mixamorigSpine",
+        "mixamorigSpine1",
+        "mixamorigSpine2"
+      ]
+    },
+    "meshes": [
+      {
+        "name": "AuthoredPanelsA",
+        "skinned": true,
+        "vertices": 585,
+        "indices": 0,
+        "bone_names": [
+          "mixamorigHips",
+          "mixamorigSpine",
+          "mixamorigSpine1",
+          "mixamorigSpine2",
+          "mixamorigNeck",
+          "mixamorigHead",
+          "mixamorigHeadTop_End",
+          "mixamorigLeftShoulder",
+          "mixamorigLeftArm",
+          "mixamorigLeftForeArm",
+          "mixamorigLeftHand",
+          "mixamorigLeftHandThumb1",
+          "mixamorigLeftHandThumb2",
+          "mixamorigLeftHandThumb3",
+          "mixamorigLeftHandThumb4",
+          "mixamorigLeftHandIndex1",
+          "mixamorigLeftHandIndex2",
+          "mixamorigLeftHandIndex3",
+          "mixamorigLeftHandIndex4",
+          "mixamorigLeftHandMiddle1",
+          "mixamorigLeftHandMiddle2",
+          "mixamorigLeftHandMiddle3",
+          "mixamorigLeftHandMiddle4",
+          "mixamorigLeftHandRing1",
+          "mixamorigLeftHandRing2",
+          "mixamorigLeftHandRing3",
+          "mixamorigLeftHandRing4",
+          "mixamorigLeftHandPinky1",
+          "mixamorigLeftHandPinky2",
+          "mixamorigLeftHandPinky3",
+          "mixamorigLeftHandPinky4",
+          "mixamorigRightShoulder",
+          "mixamorigRightArm",
+          "mixamorigRightForeArm",
+          "mixamorigRightHand",
+          "mixamorigRightHandThumb1",
+          "mixamorigRightHandThumb2",
+          "mixamorigRightHandThumb3",
+          "mixamorigRightHandThumb4",
+          "mixamorigRightHandIndex1",
+          "mixamorigRightHandIndex2",
+          "mixamorigRightHandIndex3",
+          "mixamorigRightHandIndex4",
+          "mixamorigRightHandMiddle1",
+          "mixamorigRightHandMiddle2",
+          "mixamorigRightHandMiddle3",
+          "mixamorigRightHandMiddle4",
+          "mixamorigRightHandRing1",
+          "mixamorigRightHandRing2",
+          "mixamorigRightHandRing3",
+          "mixamorigRightHandRing4",
+          "mixamorigRightHandPinky1",
+          "mixamorigRightHandPinky2",
+          "mixamorigRightHandPinky3",
+          "mixamorigRightHandPinky4",
+          "mixamorigLeftUpLeg",
+          "mixamorigLeftLeg",
+          "mixamorigLeftFoot",
+          "mixamorigLeftToeBase",
+          "mixamorigLeftToe_End",
+          "mixamorigRightUpLeg",
+          "mixamorigRightLeg",
+          "mixamorigRightFoot",
+          "mixamorigRightToeBase",
+          "mixamorigRightToe_End"
+        ],
+        "materials": [
+          {
+            "name": "AuthoredPanelsAColor",
+            "pixels": [
+              51,
+              26,
+              255,
+              255,
+              128,
+              153,
+              179,
+              255,
+              255,
+              51,
+              26,
+              255,
+              26,
+              255,
+              51,
+              255
+            ]
+          }
+        ],
+        "attributes": {
+          "position": {
+            "count": 585,
+            "item_size": 3,
+            "sha256": "ac559c2022ce88c6e55a4da3c74fa19af91dac2967996a18c5c5d795d93b8e6d"
+          },
+          "normal": {
+            "count": 585,
+            "item_size": 3,
+            "sha256": "929fdb8c951733c5c0b28d1d7d84c30b0fcc1dfd93d9f2e87710c7031f2327a5"
+          },
+          "uv": {
+            "count": 585,
+            "item_size": 2,
+            "sha256": "3d37dc7648bbeec847d00b63f3cfb6ab2f1a87d849fa9ebee20020b7429f0daf"
+          },
+          "skinIndex": {
+            "count": 585,
+            "item_size": 4,
+            "sha256": "10a7438d4d76545dd9b85c906ed36bc4a44e35f9a59fc667549b62956a0f6656"
+          },
+          "skinWeight": {
+            "count": 585,
+            "item_size": 4,
+            "sha256": "9f0213d1e6dc93db9b9a2f16b321e252809a17eff450dc8db62b5c92a8e6ae3c"
+          }
+        }
+      },
+      {
+        "name": "AuthoredPanelsB",
+        "skinned": true,
+        "vertices": 585,
+        "indices": 0,
+        "bone_names": [
+          "mixamorigHips",
+          "mixamorigSpine",
+          "mixamorigSpine1",
+          "mixamorigSpine2",
+          "mixamorigNeck",
+          "mixamorigHead",
+          "mixamorigHeadTop_End",
+          "mixamorigLeftShoulder",
+          "mixamorigLeftArm",
+          "mixamorigLeftForeArm",
+          "mixamorigLeftHand",
+          "mixamorigLeftHandThumb1",
+          "mixamorigLeftHandThumb2",
+          "mixamorigLeftHandThumb3",
+          "mixamorigLeftHandThumb4",
+          "mixamorigLeftHandIndex1",
+          "mixamorigLeftHandIndex2",
+          "mixamorigLeftHandIndex3",
+          "mixamorigLeftHandIndex4",
+          "mixamorigLeftHandMiddle1",
+          "mixamorigLeftHandMiddle2",
+          "mixamorigLeftHandMiddle3",
+          "mixamorigLeftHandMiddle4",
+          "mixamorigLeftHandRing1",
+          "mixamorigLeftHandRing2",
+          "mixamorigLeftHandRing3",
+          "mixamorigLeftHandRing4",
+          "mixamorigLeftHandPinky1",
+          "mixamorigLeftHandPinky2",
+          "mixamorigLeftHandPinky3",
+          "mixamorigLeftHandPinky4",
+          "mixamorigRightShoulder",
+          "mixamorigRightArm",
+          "mixamorigRightForeArm",
+          "mixamorigRightHand",
+          "mixamorigRightHandThumb1",
+          "mixamorigRightHandThumb2",
+          "mixamorigRightHandThumb3",
+          "mixamorigRightHandThumb4",
+          "mixamorigRightHandIndex1",
+          "mixamorigRightHandIndex2",
+          "mixamorigRightHandIndex3",
+          "mixamorigRightHandIndex4",
+          "mixamorigRightHandMiddle1",
+          "mixamorigRightHandMiddle2",
+          "mixamorigRightHandMiddle3",
+          "mixamorigRightHandMiddle4",
+          "mixamorigRightHandRing1",
+          "mixamorigRightHandRing2",
+          "mixamorigRightHandRing3",
+          "mixamorigRightHandRing4",
+          "mixamorigRightHandPinky1",
+          "mixamorigRightHandPinky2",
+          "mixamorigRightHandPinky3",
+          "mixamorigRightHandPinky4",
+          "mixamorigLeftUpLeg",
+          "mixamorigLeftLeg",
+          "mixamorigLeftFoot",
+          "mixamorigLeftToeBase",
+          "mixamorigLeftToe_End",
+          "mixamorigRightUpLeg",
+          "mixamorigRightLeg",
+          "mixamorigRightFoot",
+          "mixamorigRightToeBase",
+          "mixamorigRightToe_End"
+        ],
+        "materials": [
+          {
+            "name": "AuthoredPanelsBColor",
+            "pixels": [
+              51,
+              26,
+              255,
+              255,
+              128,
+              153,
+              179,
+              255,
+              255,
+              51,
+              26,
+              255,
+              26,
+              255,
+              51,
+              255
+            ]
+          }
+        ],
+        "attributes": {
+          "position": {
+            "count": 585,
+            "item_size": 3,
+            "sha256": "42bb330a12e2a28924d994a1d29e2dcee74cd253e42d88999762c73157945f46"
+          },
+          "normal": {
+            "count": 585,
+            "item_size": 3,
+            "sha256": "6221e0d8bac353eed212472042c2d75e01dcdea9a1471c5d7f77ac69840d6bdb"
+          },
+          "uv": {
+            "count": 585,
+            "item_size": 2,
+            "sha256": "3d37dc7648bbeec847d00b63f3cfb6ab2f1a87d849fa9ebee20020b7429f0daf"
+          },
+          "skinIndex": {
+            "count": 585,
+            "item_size": 4,
+            "sha256": "10a7438d4d76545dd9b85c906ed36bc4a44e35f9a59fc667549b62956a0f6656"
+          },
+          "skinWeight": {
+            "count": 585,
+            "item_size": 4,
+            "sha256": "9f0213d1e6dc93db9b9a2f16b321e252809a17eff450dc8db62b5c92a8e6ae3c"
+          }
+        }
+      }
+    ],
+    "materials_unique": 2
+  },
+  "animations": [
+    {
+      "name": "Scene",
+      "duration": 2.0333333015441895,
+      "track_count": 198,
+      "tracks": [
+        {
+          "name": "mixamorigHead.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "5a68de6750e720de8299ddc6c2f1426773aef650669d918ab7f1a94b1149ca6a"
+        },
+        {
+          "name": "mixamorigHead.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "e25204a1913cd5f0d96cb29376b13f6f6356e7659ddc26d40411c1cb3af8b721"
+        },
+        {
+          "name": "mixamorigHead.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "b9fe10b899538f7c71555ebfb4027ada3ee459c2a04a4dffbc7b4e53d7ce497a"
+        },
+        {
+          "name": "mixamorigHeadTop_End.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "233f4c5b1a3f77b54c945273ed1e39bec8bb0edb89bbdb9e17734b89a37028a4"
+        },
+        {
+          "name": "mixamorigHeadTop_End.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "73bc339849ebac2f762d72c06a302156e085cf9df1758630824e10552072d480"
+        },
+        {
+          "name": "mixamorigHeadTop_End.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "61c2a04d8dfb88bfd77d998c907ace6128895714386e0d8432581d64b69c43b6"
+        },
+        {
+          "name": "mixamorigHips.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "4fe2c7d6e4a5e6ae2363f770e371449ec9dca81e108cd157149b4ad852779da7"
+        },
+        {
+          "name": "mixamorigHips.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "4ff1a6bf8dcdc81cd4e479113355f69cbe708ab05b211f77f8d09761ccecc56d"
+        },
+        {
+          "name": "mixamorigHips.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "4028bd373a0e60c5e4a8b39062693138c91813ab29c6a54a17aa2e01d73a0d59"
+        },
+        {
+          "name": "mixamorigLeftArm.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "a814cd7e1cdbd4a224d5038cf8cb3afeb3dbcbfb3a8d8f36f359d53cf12a6b10"
+        },
+        {
+          "name": "mixamorigLeftArm.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "cd49df2a32430b479b151e5b7149560010bedade21b1095748a6c34a69463bb2"
+        },
+        {
+          "name": "mixamorigLeftArm.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "0250622d89a47ac873707e8aae4c05414d5a087fe88b7cf677185ca74c1be534"
+        },
+        {
+          "name": "mixamorigLeftFoot.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "98e11622ef75cb3848e655c2404108b8e566430c78372a7dfeb78ecc30dfdf5d"
+        },
+        {
+          "name": "mixamorigLeftFoot.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "6186f1e479f1271ff0fdfa876b79d5cebbcf7d1c13372726d50d1b28974862f9"
+        },
+        {
+          "name": "mixamorigLeftFoot.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "95d2ef6e5caad8fd93b185d936041f5cccfbce748b0f5d7620f103e2d20a032d"
+        },
+        {
+          "name": "mixamorigLeftForeArm.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "1f755f4837abbf902a644242892c80d967c8f910462ec48850a302c2ed7b6b94"
+        },
+        {
+          "name": "mixamorigLeftForeArm.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "c6053974de627695c87790e3111a8ad70941a8f63752b6973dac544e1efd00d6"
+        },
+        {
+          "name": "mixamorigLeftForeArm.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "12519876147e39e76c8d6e0518c6272962cbd1f518d1d730a44717a20e607b06"
+        },
+        {
+          "name": "mixamorigLeftHand.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "bad7d6f31c4eb30329fae09d41911bc2646e68a83a4030ddca7ab2de3913550f"
+        },
+        {
+          "name": "mixamorigLeftHand.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "d99c0e792a490f0adf7ce346f8f0da2b88a0bcd58db2b301cade4d2285610875"
+        },
+        {
+          "name": "mixamorigLeftHand.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "6f02b9b411a2f0e28e06e50df641c28f4c0b17fd252558c544cbc57ce885fcc1"
+        },
+        {
+          "name": "mixamorigLeftHandIndex1.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "f37dcea80aad2fe7d0a8c0f50c6bb9cd27564b28ca76e5d939ff26ad58301b14"
+        },
+        {
+          "name": "mixamorigLeftHandIndex1.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "b7373b113bf579c457189eea497b21e06de7a5a62d1c7aae09f906a81ca5722d"
+        },
+        {
+          "name": "mixamorigLeftHandIndex1.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "d7d1002e9b5e022cba7adc9ac13d9ebdf58dc8c7bec35dfb1236ef982cf35770"
+        },
+        {
+          "name": "mixamorigLeftHandIndex2.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "bed6f584c7a0d51f83ee5e8cb6d5327e62a7769407014d761b804a3b1d2f4144"
+        },
+        {
+          "name": "mixamorigLeftHandIndex2.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "2e99cd57b900a5d50834c9c452b454e04d308c8fc4fafd4a17bd592730126fbc"
+        },
+        {
+          "name": "mixamorigLeftHandIndex2.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "f152a6cc6479ad353204f512ddf962487bba4ab8427f90a9707ae0784c68f861"
+        },
+        {
+          "name": "mixamorigLeftHandIndex3.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "899a3d1ea5ce3f18813cab51554ea02db5569823a88bad8d2d9b5da7a02c9e4a"
+        },
+        {
+          "name": "mixamorigLeftHandIndex3.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "cdd507d521775c761e42358aee7f58ed06ab9a34c0981e987476d65f6751e212"
+        },
+        {
+          "name": "mixamorigLeftHandIndex3.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "4a009132b8c2a18597139112d030edce23ae474d3cd3e517fc60cbbb03830209"
+        },
+        {
+          "name": "mixamorigLeftHandIndex4.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "e63654be1e2f30e7d6347ccfef3d690c1cfa4d6226ff6e668c8d31e508dc20fd"
+        },
+        {
+          "name": "mixamorigLeftHandIndex4.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "1c3871b1e5425423ecef18853669b76eedc6965638bfbe029187bcf5a6a9d332"
+        },
+        {
+          "name": "mixamorigLeftHandIndex4.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "77eaa3b0f346eeef08c4aa0dcb14f6219599a6ba9e252f3fc4794e4e006da04c"
+        },
+        {
+          "name": "mixamorigLeftHandMiddle1.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "2715d0f4b28cf239f5ff23be4b6f1302f1a87d288b94d492b94878fe5261c5b7"
+        },
+        {
+          "name": "mixamorigLeftHandMiddle1.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "2207dafea2a99fe98bd84e20d7ad74cba5512b8b6b2ef0758979a2c84150cc33"
+        },
+        {
+          "name": "mixamorigLeftHandMiddle1.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "f284a8526f0470f9aa05523a50a6d7daf386d73598f2dac74a4a68334ef9837e"
+        },
+        {
+          "name": "mixamorigLeftHandMiddle2.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "4877172e5cf40ee9716f019823667bea34aa8e093fb42f73651242ba03e365d6"
+        },
+        {
+          "name": "mixamorigLeftHandMiddle2.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "162ac5be792fa699cc547679d5f4a79ff25fda4cfcbcf55e94216d6bca968fb4"
+        },
+        {
+          "name": "mixamorigLeftHandMiddle2.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "af8c854742aad04b5f70fc5b23a47190e13cd9484a0abbb3e186219c1ff480aa"
+        },
+        {
+          "name": "mixamorigLeftHandMiddle3.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "6550e626fa1ef5cf88a16e0eb7881b78bf06605b2546588411d42c4c40793a6c"
+        },
+        {
+          "name": "mixamorigLeftHandMiddle3.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "b59dbceb65890669f71035b2515376443d080ffc30ef6154f776a5ad0179ab97"
+        },
+        {
+          "name": "mixamorigLeftHandMiddle3.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "b76366011cbea21bf86b365aff002501ec826e736e2c56d44b59f46cd378fc91"
+        },
+        {
+          "name": "mixamorigLeftHandMiddle4.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "1d988fc58bdaf11c3c33a839588a00866bebf44c3eb82a30b224a891a2d07356"
+        },
+        {
+          "name": "mixamorigLeftHandMiddle4.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "6200a6a8091397e4d28d29cbb4816869323221c6abdb736d47c0a0500bcbc4d7"
+        },
+        {
+          "name": "mixamorigLeftHandMiddle4.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "106abebb2c521f6302952b2674ab00b20a1a1faab014e63c9d471deadc3478d6"
+        },
+        {
+          "name": "mixamorigLeftHandPinky1.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "f0930416f9a3eb8266503c330a77d62d353f44ecf72ad6bd873a097a49a88b5b"
+        },
+        {
+          "name": "mixamorigLeftHandPinky1.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "0e7fc28df82ef20b374c0412943a384e511acb84ba27741693ef3e0e23cdd024"
+        },
+        {
+          "name": "mixamorigLeftHandPinky1.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "c5f47ca58135a4d77f8875ad0e55e662b90ac7ac7c4250090daf173b2d58c98b"
+        },
+        {
+          "name": "mixamorigLeftHandPinky2.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "84a120ae2548703f9fccc315c719295416bad2e3e4d3a08a142f5c81d1de526c"
+        },
+        {
+          "name": "mixamorigLeftHandPinky2.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "b1b592740784b779588878eae7e39d4d61dfb2779c22e93851169e0ea67b4497"
+        },
+        {
+          "name": "mixamorigLeftHandPinky2.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "d8d6c6df9cf517062182f13ca32555abeba030cc55014fa3dc3bb7c995db165c"
+        },
+        {
+          "name": "mixamorigLeftHandPinky3.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "e8ee80f72f1ca9ba5d685d7175c1be946e43ff0e44818e404a3344cac71a5a39"
+        },
+        {
+          "name": "mixamorigLeftHandPinky3.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "70dbd428ceb671719a764236f6edcf51cfabd292d98e28abfc23205e1414f54e"
+        },
+        {
+          "name": "mixamorigLeftHandPinky3.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "deda1f513f785a7fb7fa593d8b97d956a8caeab6056b7779d9cbe03a2b9176fb"
+        },
+        {
+          "name": "mixamorigLeftHandPinky4.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "b9d3284ed769f61920e66a574f43f686ee8e1847cea0999b8c4ee90c5fe1c3e7"
+        },
+        {
+          "name": "mixamorigLeftHandPinky4.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "655ca7b5753819387f5476f28449d9e60254f87ea112f7350da31f5568aed414"
+        },
+        {
+          "name": "mixamorigLeftHandPinky4.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "1596b38b8912763e68b7bc7801007dae6f439fd3aa5df63d54ad59e7e535c1f4"
+        },
+        {
+          "name": "mixamorigLeftHandRing1.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "24f153e58826fe69f9edd37164d7d5efc0104b59ff6b894ba93f9332a98afd90"
+        },
+        {
+          "name": "mixamorigLeftHandRing1.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "1ea1ec1ae076aa7d722a0a4c03c575380fd17f30574b204b9766c37a4a0afda1"
+        },
+        {
+          "name": "mixamorigLeftHandRing1.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "e554a8357cb807ed4dcb0f1cb00d3e84c3c599adc971b8e715e90335f0c2bc38"
+        },
+        {
+          "name": "mixamorigLeftHandRing2.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "f7eaf581bfc9c035c993ded36751bd383b31e81a10ede32dfb60fcfe7b62cdc4"
+        },
+        {
+          "name": "mixamorigLeftHandRing2.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "f648b39cdc1a4cf6600c0b850fb6b7fa27c91e9cea2f1033a731d5d591770940"
+        },
+        {
+          "name": "mixamorigLeftHandRing2.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "5bc649a62fd2690705e598f29f9206d4152d85f46ccb7dd1457ab91d44bece39"
+        },
+        {
+          "name": "mixamorigLeftHandRing3.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "26797c3e3b8683922318165005f163820283e864fa99746d7b287516fea92102"
+        },
+        {
+          "name": "mixamorigLeftHandRing3.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "1c71cf8da27423d517dd99a2eeec0ae804a7703166afae2bf3c548f5d82c116e"
+        },
+        {
+          "name": "mixamorigLeftHandRing3.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "74d85c401ff137e7cbbbc97804f61c486f52d46b7ae10f52e74740ec437debc2"
+        },
+        {
+          "name": "mixamorigLeftHandRing4.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "c642d9b7ed39e7ba2ce2cf7009d607c6ca34a4b3ee345ff04792b8d8902995b9"
+        },
+        {
+          "name": "mixamorigLeftHandRing4.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "88e5340da447459b395f45a61b6b56c0ec9192169f67c6e48a8f4d4adfc88b93"
+        },
+        {
+          "name": "mixamorigLeftHandRing4.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "b781ae01d3d59a77321f7c0279816c1ddabef9b8e4a0c17589fb4662d4b8f65f"
+        },
+        {
+          "name": "mixamorigLeftHandThumb1.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "bb353953c32c353f55764718836b633f3b746dcac9e2479dfe045b21841617b5"
+        },
+        {
+          "name": "mixamorigLeftHandThumb1.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "bff2604ec92896de8ac4e71b51ac10b2526c6e9acb067277280f9180e8fea583"
+        },
+        {
+          "name": "mixamorigLeftHandThumb1.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "81f41ae5eb1cd3b4ab4f1b0191d91d6a581ee675bd91085f34493ac96fa1def7"
+        },
+        {
+          "name": "mixamorigLeftHandThumb2.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "4068d7be10bbfeaa827ad5364251cf8b3c3e4945b472a5e039b3ef4c0efa4d1a"
+        },
+        {
+          "name": "mixamorigLeftHandThumb2.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "64f81047909aeb4c86080157953f48b15f5f743ed7a3cc1a02621a01bc76fee5"
+        },
+        {
+          "name": "mixamorigLeftHandThumb2.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "919cf87e8c2c6b131e87f1cfe1e97169be5e374d180c2c81c5030a24d7012bb6"
+        },
+        {
+          "name": "mixamorigLeftHandThumb3.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "fed50d8f567189c4d9a9fca6bf877eb27ab7a3b507841a9806358209afa814a1"
+        },
+        {
+          "name": "mixamorigLeftHandThumb3.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "db8842e5f475ffa284e63c1f7edc1a2056861000f05161a57f66b83383141268"
+        },
+        {
+          "name": "mixamorigLeftHandThumb3.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "539cbfeed4fcae0734d2c4f8580c1d0431d0b320ac8c8fecb528b23082e83b6d"
+        },
+        {
+          "name": "mixamorigLeftHandThumb4.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "7aa29bc3da0c8f3bc8539c85549d835e469d086c746ac7844e7f9332eb54de4d"
+        },
+        {
+          "name": "mixamorigLeftHandThumb4.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "56cea6d7a9839d6531bdf17ed9b96a0aff1de3143f12e4cb799a279d6b832247"
+        },
+        {
+          "name": "mixamorigLeftHandThumb4.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "9dbdaa70bf560c5f9b415ded5c3d5a77e2b7769b9efc00f1894b7e8cb8f5a65c"
+        },
+        {
+          "name": "mixamorigLeftLeg.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "f2731436c148395da41eb2de2099b7dbe9076a89a1bcf30e75a524730d6d36ce"
+        },
+        {
+          "name": "mixamorigLeftLeg.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "f5ffe6d6218631cbd53d231085384a4216b6f37849e9de83ae403d48c5858f3c"
+        },
+        {
+          "name": "mixamorigLeftLeg.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "049d5be33c5dcf0289a89d350635b670f8f59244df0190ac0054fb675f3b1d23"
+        },
+        {
+          "name": "mixamorigLeftShoulder.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "d97c5176c598c6723dc293e9eb867b7df71ae6bc8d10d0e8488989d82a23adb1"
+        },
+        {
+          "name": "mixamorigLeftShoulder.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "907feb29951ce0e4d099a6689bc49c4cec42f176bb6c8b24e3e3b82df486bf49"
+        },
+        {
+          "name": "mixamorigLeftShoulder.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "6add1ec4eafa482271022b95c1b95daa106f2853ffac5e3ba4ca509314fe9f47"
+        },
+        {
+          "name": "mixamorigLeftToe_End.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "4b44e719e7f6ef55e69d4d3d68c2175021099e835a0ed6f8c70d61e1eec06bdd"
+        },
+        {
+          "name": "mixamorigLeftToe_End.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "0346422a01868b206c85c460040860c8f613f8c2d58ec35aa30e93c1bf735ee9"
+        },
+        {
+          "name": "mixamorigLeftToe_End.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "4b9c3c5424a96c7e530a9c50c6278d83345201b8e084a1790d09c9db1263f24b"
+        },
+        {
+          "name": "mixamorigLeftToeBase.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "a5a10b7f964b227f147f25c2dba1a461609667079f13a42ec664f39d4fcc0975"
+        },
+        {
+          "name": "mixamorigLeftToeBase.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "721cc19f57b4728d090733177869e8e2b4eb3a72b22765833619c67e4a9f03b0"
+        },
+        {
+          "name": "mixamorigLeftToeBase.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "d43bf86976fb6e09270869b5de4c20023139479b6d946e01262c7b968fdac6e0"
+        },
+        {
+          "name": "mixamorigLeftUpLeg.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "661f7c8fdda85079eff631748db69537593566d139bcb27babf7abe0c50bc0bc"
+        },
+        {
+          "name": "mixamorigLeftUpLeg.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "0c76908ff539107083f9e38e98343214f6d3254c33ff08d248aae446e1621ce9"
+        },
+        {
+          "name": "mixamorigLeftUpLeg.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "d151101ba330d166b4448b723cce5d99dab13dc64bd67c2efd3d58e76fd79324"
+        },
+        {
+          "name": "mixamorigNeck.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "46341af2e967b2eb952dc5735894ad91c72f575531ec6687cac4ec3df34a7e0d"
+        },
+        {
+          "name": "mixamorigNeck.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "577b4539bd123ac16196af63f8b652958ebedbfdbbbf38bfac2dc9c217996e7c"
+        },
+        {
+          "name": "mixamorigNeck.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "58f651670e37796c9ef6c270245a65f02c4018fb01583ff3f9b4d30659c8954e"
+        },
+        {
+          "name": "mixamorigRightArm.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "26816391a73872f4511c0bcf8b6249eadc7dfccc687199a01972fd2965413f13"
+        },
+        {
+          "name": "mixamorigRightArm.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "b99625826ba59310a779e6938abf54ed89e89ab1330074518bfcd13a43d8f56f"
+        },
+        {
+          "name": "mixamorigRightArm.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "ec20ca7ed51d165a97d56ce567018149616c515d13525189e9239b45bea3ac3a"
+        },
+        {
+          "name": "mixamorigRightFoot.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "bf8c0cfe6afca6802355f0a299007829c7fa186d2a6f01bcc6c8279bdefeecaa"
+        },
+        {
+          "name": "mixamorigRightFoot.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "5d92ba9930d2e290537739b7545f00e2f0660bc850cf0c02af70b7a9b0296a18"
+        },
+        {
+          "name": "mixamorigRightFoot.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "52e634a1e082b2ed2a9bfd18c176653cb043d931d089f26bd5dc7f640b84db43"
+        },
+        {
+          "name": "mixamorigRightForeArm.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "3810721424af4ebdc9394514c9a3d463e57d23be3ada981623015c2f4c43aba8"
+        },
+        {
+          "name": "mixamorigRightForeArm.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "f25467094977bb56babb5c89347693ff520543dd0d3a98e8b1d4511f067f0378"
+        },
+        {
+          "name": "mixamorigRightForeArm.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "38c1347acf8f17bd1f165a6f392bcfc37577b365b4813066ef5427e7822325f7"
+        },
+        {
+          "name": "mixamorigRightHand.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "af7102c3834de0aff1ee993c0bd2c6add17d1aae11fa895ba2ba2f454af145be"
+        },
+        {
+          "name": "mixamorigRightHand.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "a82fec37e0d19e8761ad037d9f66e457e4e79c5e8127fad14bd0e68b9d28c723"
+        },
+        {
+          "name": "mixamorigRightHand.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "ae90cae9c1dbf1d193beac555b76da08c3ae8e48dc36c11710fa5ef5e33e5f17"
+        },
+        {
+          "name": "mixamorigRightHandIndex1.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "a469620d9bcb5302e9459b0aac053a0cea4e44650653596dcb9cd6c25c45b88a"
+        },
+        {
+          "name": "mixamorigRightHandIndex1.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "f7c40cc61cd128789660d12bf16f12cce6888ba3614392bc05dc256a8f5ea176"
+        },
+        {
+          "name": "mixamorigRightHandIndex1.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "f09133f4f49ddfb27e61326e3fdea0cb8248f150bfbabda1f180f5a353c506aa"
+        },
+        {
+          "name": "mixamorigRightHandIndex2.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "148eebaa37e0dfb7fb155ab2857ec1332de38b2b6fbddeed2404ec9e2c47a1cd"
+        },
+        {
+          "name": "mixamorigRightHandIndex2.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "ad56d46a52ef5281e34819d4a8f0f91afdf61d1b3068de565c3f06b6595b40f0"
+        },
+        {
+          "name": "mixamorigRightHandIndex2.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "eeb83a7d5e8995ee8d2ca57fc84a25952d005e021f6cb10c15d5f58b5d605da3"
+        },
+        {
+          "name": "mixamorigRightHandIndex3.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "c06f2a757c4e6f7e097408248c5bda6810f4a32c6c8e06c8bdf43db49d06b886"
+        },
+        {
+          "name": "mixamorigRightHandIndex3.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "81214ff3b6cc172032e94c50766e9816576fea244a947338dc8f2f5194d4b9da"
+        },
+        {
+          "name": "mixamorigRightHandIndex3.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "27f8bf2ceae0a80f1db04a258576aa9e32e6f934440c7f954763e447352ea4c3"
+        },
+        {
+          "name": "mixamorigRightHandIndex4.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "e20994a80c498d8121d1df6eb6cb0a5e866da259ffe0a83eb875a8c8affdfe6b"
+        },
+        {
+          "name": "mixamorigRightHandIndex4.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "0176957ef392ec6dc0d230d6fffac1f0833168830f1c68c3267aa7598a4071d0"
+        },
+        {
+          "name": "mixamorigRightHandIndex4.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "e18c088569c45cd65896403df80ca4b0f575f02f9005016ce3a3aab50091c57a"
+        },
+        {
+          "name": "mixamorigRightHandMiddle1.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "3e3ae97421cbe8041fb42982253f1637b30dec474eb82bd2c5ca8e834746c07a"
+        },
+        {
+          "name": "mixamorigRightHandMiddle1.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "c958b35b76b455c828cdcaef0be20613cc16509b9d1285aabc4937363c4c54e0"
+        },
+        {
+          "name": "mixamorigRightHandMiddle1.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "ebbf0e7395ae760d3cb304a2add6b3e82050ab12738f749e354f4584d0e8ac10"
+        },
+        {
+          "name": "mixamorigRightHandMiddle2.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "b34fe4c87de4fede1566bbadc4b411581dcc04c6da5d0329b5121acfb43dc3c2"
+        },
+        {
+          "name": "mixamorigRightHandMiddle2.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "ebb6327c15bb6e6501da2b48011f1bab78d1a1b72619f939a41d5f30c14f370b"
+        },
+        {
+          "name": "mixamorigRightHandMiddle2.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "adead07cec701ff370e814122265c744c77d711370084ab6c5f0857e6a307cf4"
+        },
+        {
+          "name": "mixamorigRightHandMiddle3.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "7220666d49a31f8d1e693e5a87ef8ce8e318a506a4d9cf8f622db6907fc47dbb"
+        },
+        {
+          "name": "mixamorigRightHandMiddle3.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "21fe578df0b2cf03386863b53065ce8c2924ee444102b1304acb7c50d17b084a"
+        },
+        {
+          "name": "mixamorigRightHandMiddle3.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "fe272fa8cdbb4926afef2ef22c2dda58354e8c1bef12cb68a65d53e0567afefa"
+        },
+        {
+          "name": "mixamorigRightHandMiddle4.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "5b858ebbe4a8a5f0e7cae0080f36e270db9ae2baf8aae16389163fd4da996e7f"
+        },
+        {
+          "name": "mixamorigRightHandMiddle4.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "48a4a896f9e1d74e8b48fbcb98bcebbb8995e4bd800211ff8622e330b2d78cb2"
+        },
+        {
+          "name": "mixamorigRightHandMiddle4.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "e9334c6b9c1b93e7917174a7b2bc313a5b3c0802a0caf41f1f69419615a224ed"
+        },
+        {
+          "name": "mixamorigRightHandPinky1.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "3fcb49708114b22266e6901b492b40e7633bba2cd08830dac658a835c7e13f34"
+        },
+        {
+          "name": "mixamorigRightHandPinky1.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "2137c788b60cd365b9636e167f2f22a029f8b4a8285b97a3f96880e75cefbec9"
+        },
+        {
+          "name": "mixamorigRightHandPinky1.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "6125e759f8c5e4d25f16118b5d52b93849d9ee35b6336d9f848ce1bf2ab7f50e"
+        },
+        {
+          "name": "mixamorigRightHandPinky2.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "b1d78c5a0e5f9ba1251acf621dd71df6869a86b6f4863f5712d828590720d6db"
+        },
+        {
+          "name": "mixamorigRightHandPinky2.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "0ef64e4dc6d2125d5f9f855e54b5d1e716e5677623832b0c4cfdf671836f78cf"
+        },
+        {
+          "name": "mixamorigRightHandPinky2.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "a54d5238115d4b6c95c2e76dc0108d60b4e88896ce12409432420961736bd7e5"
+        },
+        {
+          "name": "mixamorigRightHandPinky3.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "cab6a79de814b07892fef6a2644980d4f107bda850e7badb53cb1fa3c9a768c3"
+        },
+        {
+          "name": "mixamorigRightHandPinky3.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "a9a8d517a1f8d501aa596a0b47223f67e3575c1a71eb78683e7ac95a77d5bb9e"
+        },
+        {
+          "name": "mixamorigRightHandPinky3.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "bb9aa53cba0bf68fa3ca287d0e8a617c0db38830a122fe336f492824e3bdf7ab"
+        },
+        {
+          "name": "mixamorigRightHandPinky4.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "32f72134a6807a4b790b06b2b2f7740333f67a7c6a59e1817763b80e370303dc"
+        },
+        {
+          "name": "mixamorigRightHandPinky4.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "02b855d7f79a83691e822ff250876cb7ac3d44c7e8c66430830b77ee7c8b9fe7"
+        },
+        {
+          "name": "mixamorigRightHandPinky4.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "b91cc969d135fe47b75d1c994a8cd622b66e554a1ce623552c450df8f433acde"
+        },
+        {
+          "name": "mixamorigRightHandRing1.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "b6d39bdd42e8e9962ca023700810a09a69180208802db879592af6d033fb5eea"
+        },
+        {
+          "name": "mixamorigRightHandRing1.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "859d4d93157f6d26d0857b764b6424a4b11227ee1210f05fe941b9572eb5658a"
+        },
+        {
+          "name": "mixamorigRightHandRing1.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "fb358e5ff2b0c30b8a83e833170db0246822c657054cd3350b5835f4c1fce3a5"
+        },
+        {
+          "name": "mixamorigRightHandRing2.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "d6f1a1c773db3d12aeac6b82e25ba85e899e0b88de42caf1004f79d0600b894b"
+        },
+        {
+          "name": "mixamorigRightHandRing2.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "70d1bc2320a2a252bb3fcd651a35fdeb9f7e31f583b4339200e90412b5845e38"
+        },
+        {
+          "name": "mixamorigRightHandRing2.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "c799e7d8f393805baab5cb8dee41297e61c601016753a89aa473f59b33fc7dda"
+        },
+        {
+          "name": "mixamorigRightHandRing3.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "309029954618a118d297f228cff3a457505a58863f551133f1cf45ace6a31360"
+        },
+        {
+          "name": "mixamorigRightHandRing3.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "bffcfb69d5b80130ef16e4d35ce0d62610dd2932f2e2872ee44a00810801d59d"
+        },
+        {
+          "name": "mixamorigRightHandRing3.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "52264b38501c16a4f7aa873aab8766192b60098bfdcbaa3a576879bd43d2deb1"
+        },
+        {
+          "name": "mixamorigRightHandRing4.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "2d1ca1353f11fa440bd44f4edca45816c990ca3e071431a22814bf8229464060"
+        },
+        {
+          "name": "mixamorigRightHandRing4.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "743ffbac8432e57d21fadb646eac1e55f3828848ca58d562b3c0ea26a5943e66"
+        },
+        {
+          "name": "mixamorigRightHandRing4.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "89a38ec9e664e86adefab77dd1ff4953095c5095978b601cdc44b50369e1d82a"
+        },
+        {
+          "name": "mixamorigRightHandThumb1.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "f9533a08696da3befb91432c60bbe8ff210ceb7ca3bd21203f0277212850765b"
+        },
+        {
+          "name": "mixamorigRightHandThumb1.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "d9ff3bcf7ee9966376c9c6c01a1fcf4b45158c67cb65b7c2c5448721be51ad70"
+        },
+        {
+          "name": "mixamorigRightHandThumb1.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "57bd94a2983a90bde9080670add33b31146004f8f2a413d4172271230bee05ef"
+        },
+        {
+          "name": "mixamorigRightHandThumb2.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "4793b291a33a56b0c76520b60384829688ebfa54a0c947ca34441630b81189d2"
+        },
+        {
+          "name": "mixamorigRightHandThumb2.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "8b22dad69ed8a0976a9187116934ac7ff72b846f76590816a1a22584f709f046"
+        },
+        {
+          "name": "mixamorigRightHandThumb2.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "b91e933ca897764c8e7b41663323eaedd116c0cf394d7cc25083d323c35e35f4"
+        },
+        {
+          "name": "mixamorigRightHandThumb3.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "2b462d19d89b2f25be1dc1d8d15d4be7531baee20dccd0ec5cddd0c8596ac0d5"
+        },
+        {
+          "name": "mixamorigRightHandThumb3.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "31518f5f42d93fc78d8b2fbf4946d548a81203fc71978eed216fcb6e835707b2"
+        },
+        {
+          "name": "mixamorigRightHandThumb3.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "9be7307d6cad6fb0894e65d1d25479d89fa6471f4371ec135b9a0a222ee7dc77"
+        },
+        {
+          "name": "mixamorigRightHandThumb4.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "d74dde76a73525c85e5b5ec404f88b580ce29730d8fe414cf54f86563c406337"
+        },
+        {
+          "name": "mixamorigRightHandThumb4.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "720b02be71ba54fd1fdb940d4df71efc2cc5b5617aef3a3a2ec4665e6925fbe2"
+        },
+        {
+          "name": "mixamorigRightHandThumb4.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "db0ddf686ea87eaade08f16158e8dfc4a5cddca0153446ee80b167e314e923a3"
+        },
+        {
+          "name": "mixamorigRightLeg.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "e9721d56a13225b6f154a1c187982ebc12c1ca2409b8664109aa1f664dcf46bb"
+        },
+        {
+          "name": "mixamorigRightLeg.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "708a61d153d314997382685668c81ddcc127b62c21e0fbc6ad540c31a7970d2b"
+        },
+        {
+          "name": "mixamorigRightLeg.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "833e0a058f491235967bef59850e097bfa4bf20e1f755440e650da4207a2d5bc"
+        },
+        {
+          "name": "mixamorigRightShoulder.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "504269de2f8d486dae35550cf1a1830816baa995da105d348cd5ff3b25cbe290"
+        },
+        {
+          "name": "mixamorigRightShoulder.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "1e37c23b3d26147136e3aff305a4cd825b6b137003cf2c12814b1d263b854ca1"
+        },
+        {
+          "name": "mixamorigRightShoulder.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "c7c1e1d11ff6fe5be7a12da49e61ac68a2cf577d0cda6ad485e144eaa5ce25cc"
+        },
+        {
+          "name": "mixamorigRightToe_End.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "e8373bdddb619b8bfd8512709bd8d0ecedd695ec71dd8812b520ffffb0f51840"
+        },
+        {
+          "name": "mixamorigRightToe_End.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "6e9bc963606f33f482cf90063224b81429771defea68c678ffb687d4cdc53fe8"
+        },
+        {
+          "name": "mixamorigRightToe_End.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "749d5fabb2931af23218e03212e10c699bbe2af6f6a78bfa2f0e47fade74fa33"
+        },
+        {
+          "name": "mixamorigRightToeBase.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "6a7267bbf6eb6c17e37c24040621fa6602d26f51854c8ffb2bb6d1c40527f709"
+        },
+        {
+          "name": "mixamorigRightToeBase.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "805e4982fa15ba19f4fb0674a7f43a517916d83d36ebcea50fdf05e31ce5a275"
+        },
+        {
+          "name": "mixamorigRightToeBase.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "ec7132922a61f499025a74b3f5729793ea4a5702aace30598ac4d62c796a082e"
+        },
+        {
+          "name": "mixamorigRightUpLeg.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "97ac8ea7dbd239aaa275ebcdb63f4acd1418e9b297ef3a9bcf8dccbff3697cde"
+        },
+        {
+          "name": "mixamorigRightUpLeg.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "bb9f8fcf97da7d5a792303b13ec4c094b34fedefbca34124018bd48360151c44"
+        },
+        {
+          "name": "mixamorigRightUpLeg.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "1b45dad248f9fcd00e4e5791fa32ede8b19d6c5b35c14089e8dc704608bba310"
+        },
+        {
+          "name": "mixamorigSpine.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "81e1be68eea7a56f2d0b0b1fa93db85fd138b034b2d711f2c32db3ed403e9b32"
+        },
+        {
+          "name": "mixamorigSpine.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "2a192846456ef129438b220aff9cacad3f402ffe0e6beecd9642f38da2dfd94f"
+        },
+        {
+          "name": "mixamorigSpine.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "80156bf34418fd5c59f046880a0392cced4c29f6054283882a63537b59c98485"
+        },
+        {
+          "name": "mixamorigSpine1.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "8eef04915dd5139815c704cedc3061fd2d578e13cc2143d677646ceb945d5261"
+        },
+        {
+          "name": "mixamorigSpine1.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "ac999caa629fb6bd83f3370af186a66280a97102b1fa641051e6c9524672f70f"
+        },
+        {
+          "name": "mixamorigSpine1.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "20633e6ec0d63c219e0647cf1f8ee41f3baf6d9fd01593d11d6800546bde7256"
+        },
+        {
+          "name": "mixamorigSpine2.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "9a11a56a55607b39bef7e069e0fa6ffa0a96d001cd4cd85a91515553c59bd389"
+        },
+        {
+          "name": "mixamorigSpine2.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "b167f1f6a38355a74d4be226b2d23cd829283c28a2ca5407862f92b2940be303"
+        },
+        {
+          "name": "mixamorigSpine2.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "6efea25b3ecf452c52f062f4d869ca6a9bba3fd4aa5633d5658888352c26b7d8"
+        },
+        {
+          "name": "SyntheticArmature.position",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "ad0bf5709cffb3acb2891388e5d7b989edd80e906189743556353456d58a13c0"
+        },
+        {
+          "name": "SyntheticArmature.quaternion",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "ba7afd3a297da42167bf858a8e9812fb8f110656dad329b9b6c84ecba31082c4"
+        },
+        {
+          "name": "SyntheticArmature.scale",
+          "keys": 61,
+          "time_sha256": "202170ae319f58c0daa7d1f012b66458a7c006d3d07b76be1b46ffdaad639e78",
+          "value_sha256": "1e88964a4e39beaf8dd5a90e467e3d08bc1d6c7b3476efc00905b43ed63569ad"
+        }
+      ]
+    }
+  ],
+  "png_sha256": [
+    "3c5f7b6ffa21611f48734e54da0f6f3cb4ca918043b675d2388aea86836cab6d",
+    "3c5f7b6ffa21611f48734e54da0f6f3cb4ca918043b675d2388aea86836cab6d"
+  ],
+  "pixels": [
+    [
+      51,
+      26,
+      255,
+      255,
+      128,
+      153,
+      179,
+      255,
+      255,
+      51,
+      26,
+      255,
+      26,
+      255,
+      51,
+      255
+    ],
+    [
+      51,
+      26,
+      255,
+      255,
+      128,
+      153,
+      179,
+      255,
+      255,
+      51,
+      26,
+      255,
+      26,
+      255,
+      51,
+      255
+    ]
+  ]
+}

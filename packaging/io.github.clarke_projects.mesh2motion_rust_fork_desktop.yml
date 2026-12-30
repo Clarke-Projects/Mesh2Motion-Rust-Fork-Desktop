@@ -1,0 +1,22 @@
+app-id: io.github.clarke_projects.mesh2motion_rust_fork_desktop
+runtime: org.gnome.Platform
+runtime-version: '50'
+sdk: org.gnome.Sdk
+command: mesh2motion-rust-fork-desktop
+# Network is off by default. Users may explicitly opt into the host
+# network namespace for the local-loopback MCP HTTP integration.
+finish-args:
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+modules:
+  - name: mesh2motion-native-sdk-built
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 bin/mesh2motion-rust-fork-desktop /app/bin/mesh2motion-rust-fork-desktop
+      - install -Dm755 bin/mesh2motion-rust-fork-desktop-mcp /app/bin/mesh2motion-rust-fork-desktop-mcp
+      - cp -a share/. /app/share/
+      - install -Dm644 package-manifest.json /app/share/mesh2motion/package-manifest.json
+    sources:
+      - type: dir
+        path: files

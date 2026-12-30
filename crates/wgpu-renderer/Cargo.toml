@@ -1,0 +1,46 @@
+[package]
+name = "mesh2motion-rust-fork-desktop-wgpu-renderer"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+description = "Native offscreen wgpu renderer for Mesh2Motion (M2M-034)"
+
+[features]
+# Dedicated native viewport window (used where the webview surface is unsafe).
+native-window = ["dep:winit"]
+
+scene-diagnostic = []
+
+[dependencies]
+raw-window-handle = "0.6"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+wgpu = "22.1.0"
+png = "0.17.16"
+m2m-glb = { path = "../m2m-glb" }
+m2m-scene-render-plan = { path = "../m2m-scene-render-plan" }
+m2m-glb-scene = { path = "../m2m-glb-scene" }
+m2m-scene = { path = "../m2m-scene" }
+winit = { version = "0.30", optional = true, default-features = false, features = ["rwh_06", "x11", "wayland", "wayland-dlopen", "wayland-csd-adwaita"] }
+
+[dev-dependencies]
+m2m-fbx-transfer = { path = "../m2m-fbx-transfer" }
+# Exact standalone f64 fixture roundtrip; examples only.
+serde_json = { version = "1", features = ["float_roundtrip"] }
+m2m-observation-geometry = { path = "../m2m-observation-geometry" }
+
+[[example]]
+name = "scene_diagnostic_smoke"
+required-features = ["scene-diagnostic"]
+
+[[example]]
+name = "six_camera_diagnostic"
+required-features = ["scene-diagnostic"]
+
+[[example]]
+name = "animated_source_world_diagnostic"
+required-features = ["scene-diagnostic"]
+
+[lints.rust]
+unsafe_code = "forbid"

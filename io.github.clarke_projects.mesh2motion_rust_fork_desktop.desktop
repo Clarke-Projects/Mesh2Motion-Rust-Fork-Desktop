@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Mesh2Motion (Rust Fork Desktop)
+Comment=Independent desktop fork for rigging and animating 3D characters
+Exec=mesh2motion-rust-fork-desktop
+Icon=io.github.clarke_projects.mesh2motion_rust_fork_desktop
+Terminal=false
+Categories=Graphics;3DGraphics;
+StartupNotify=true
+StartupWMClass=io.github.clarke_projects.mesh2motion_rust_fork_desktop

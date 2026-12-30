@@ -1,0 +1,1092 @@
+{
+  "description": "Shared analytic source samples checked against actual TypeScript observation evaluator and pure Rust evaluator; mixed interpolation is exact document sampling, not an export compatibility claim.",
+  "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "catalog": [
+    {
+      "id": "synthetic:bone:000",
+      "display_name": "root",
+      "index": 0,
+      "parent_id": null
+    },
+    {
+      "id": "synthetic:bone:001",
+      "display_name": "child",
+      "index": 1,
+      "parent_id": "synthetic:bone:000"
+    }
+  ],
+  "cases": [
+    {
+      "id": "mixed-outgoing-0",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "clip": {
+          "name": "Analytic source pose samples",
+          "duration_seconds": 2
+        },
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "step"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  10,
+                  20,
+                  30
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 2,
+                "values": [
+                  20,
+                  40,
+                  60
+                ],
+                "interpolation": "step"
+              }
+            ]
+          }
+        ]
+      },
+      "time": 0,
+      "values": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mixed-outgoing-0.5",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "clip": {
+          "name": "Analytic source pose samples",
+          "duration_seconds": 2
+        },
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "step"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  10,
+                  20,
+                  30
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 2,
+                "values": [
+                  20,
+                  40,
+                  60
+                ],
+                "interpolation": "step"
+              }
+            ]
+          }
+        ]
+      },
+      "time": 0.5,
+      "values": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mixed-outgoing-1",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "clip": {
+          "name": "Analytic source pose samples",
+          "duration_seconds": 2
+        },
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "step"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  10,
+                  20,
+                  30
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 2,
+                "values": [
+                  20,
+                  40,
+                  60
+                ],
+                "interpolation": "step"
+              }
+            ]
+          }
+        ]
+      },
+      "time": 1,
+      "values": [
+        [
+          10,
+          20,
+          30
+        ]
+      ]
+    },
+    {
+      "id": "mixed-outgoing-1.5",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "clip": {
+          "name": "Analytic source pose samples",
+          "duration_seconds": 2
+        },
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "step"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  10,
+                  20,
+                  30
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 2,
+                "values": [
+                  20,
+                  40,
+                  60
+                ],
+                "interpolation": "step"
+              }
+            ]
+          }
+        ]
+      },
+      "time": 1.5,
+      "values": [
+        [
+          15,
+          30,
+          45
+        ]
+      ]
+    },
+    {
+      "id": "mixed-outgoing-2",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "clip": {
+          "name": "Analytic source pose samples",
+          "duration_seconds": 2
+        },
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "step"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  10,
+                  20,
+                  30
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 2,
+                "values": [
+                  20,
+                  40,
+                  60
+                ],
+                "interpolation": "step"
+              }
+            ]
+          }
+        ]
+      },
+      "time": 2,
+      "values": [
+        [
+          20,
+          40,
+          60
+        ]
+      ]
+    },
+    {
+      "id": "endpoint-and-linear-0",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "clip": {
+          "name": "Analytic source pose samples",
+          "duration_seconds": 2
+        },
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:001",
+            "property": "scale",
+            "keyframes": [
+              {
+                "time_seconds": 0.25,
+                "values": [
+                  1,
+                  1,
+                  1
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1.25,
+                "values": [
+                  3,
+                  5,
+                  7
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ]
+      },
+      "time": 0,
+      "values": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "endpoint-and-linear-0.75",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "clip": {
+          "name": "Analytic source pose samples",
+          "duration_seconds": 2
+        },
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:001",
+            "property": "scale",
+            "keyframes": [
+              {
+                "time_seconds": 0.25,
+                "values": [
+                  1,
+                  1,
+                  1
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1.25,
+                "values": [
+                  3,
+                  5,
+                  7
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ]
+      },
+      "time": 0.75,
+      "values": [
+        [
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "endpoint-and-linear-2",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "clip": {
+          "name": "Analytic source pose samples",
+          "duration_seconds": 2
+        },
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:001",
+            "property": "scale",
+            "keyframes": [
+              {
+                "time_seconds": 0.25,
+                "values": [
+                  1,
+                  1,
+                  1
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1.25,
+                "values": [
+                  3,
+                  5,
+                  7
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          }
+        ]
+      },
+      "time": 2,
+      "values": [
+        [
+          3,
+          5,
+          7
+        ]
+      ]
+    },
+    {
+      "id": "half-turn",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "clip": {
+          "name": "Analytic source pose samples",
+          "duration_seconds": 2
+        },
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:001",
+            "property": "quaternion",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "interpolation": "slerp"
+              },
+              {
+                "time_seconds": 2,
+                "values": [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "interpolation": "slerp"
+              }
+            ]
+          }
+        ]
+      },
+      "time": 1,
+      "values": [
+        [
+          0,
+          0,
+          0.7071067811865476,
+          0.7071067811865476
+        ]
+      ]
+    },
+    {
+      "id": "shortest-arc-negative-hemisphere",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "clip": {
+          "name": "Analytic source pose samples",
+          "duration_seconds": 2
+        },
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:001",
+            "property": "quaternion",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "interpolation": "slerp"
+              },
+              {
+                "time_seconds": 2,
+                "values": [
+                  0,
+                  0,
+                  -0.7071067811865476,
+                  -0.7071067811865476
+                ],
+                "interpolation": "slerp"
+              }
+            ]
+          }
+        ]
+      },
+      "time": 1,
+      "values": [
+        [
+          0,
+          0,
+          0.3826834323650898,
+          0.9238795325112867
+        ]
+      ]
+    },
+    {
+      "id": "negative-endpoint-raw-sign",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "clip": {
+          "name": "Analytic source pose samples",
+          "duration_seconds": 2
+        },
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:001",
+            "property": "quaternion",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "interpolation": "slerp"
+              },
+              {
+                "time_seconds": 2,
+                "values": [
+                  0,
+                  0,
+                  -0.7071067811865476,
+                  -0.7071067811865476
+                ],
+                "interpolation": "slerp"
+              }
+            ]
+          }
+        ]
+      },
+      "time": 2,
+      "values": [
+        [
+          0,
+          0,
+          -0.7071067811865476,
+          -0.7071067811865476
+        ]
+      ]
+    },
+    {
+      "id": "near-parallel-normalized",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "clip": {
+          "name": "Analytic source pose samples",
+          "duration_seconds": 2
+        },
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:001",
+            "property": "quaternion",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "interpolation": "slerp"
+              },
+              {
+                "time_seconds": 2,
+                "values": [
+                  0,
+                  0.009999833334166664,
+                  0,
+                  0.9999500004166653
+                ],
+                "interpolation": "slerp"
+              }
+            ]
+          }
+        ]
+      },
+      "time": 1,
+      "values": [
+        [
+          0,
+          0.004999979166692708,
+          0,
+          0.9999875000260416
+        ]
+      ]
+    },
+    {
+      "id": "quaternion-step",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "clip": {
+          "name": "Analytic source pose samples",
+          "duration_seconds": 2
+        },
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:001",
+            "property": "quaternion",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "interpolation": "step"
+              },
+              {
+                "time_seconds": 2,
+                "values": [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "interpolation": "slerp"
+              }
+            ]
+          }
+        ]
+      },
+      "time": 1,
+      "values": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "authored-channel-order",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "clip": {
+          "name": "Analytic source pose samples",
+          "duration_seconds": 2
+        },
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        },
+        "channels": [
+          {
+            "bone_id": "synthetic:bone:001",
+            "property": "scale",
+            "keyframes": [
+              {
+                "time_seconds": 0.25,
+                "values": [
+                  1,
+                  1,
+                  1
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 1.25,
+                "values": [
+                  3,
+                  5,
+                  7
+                ],
+                "interpolation": "linear"
+              }
+            ]
+          },
+          {
+            "bone_id": "synthetic:bone:000",
+            "property": "position",
+            "keyframes": [
+              {
+                "time_seconds": 0,
+                "values": [
+                  0,
+                  0,
+                  0
+                ],
+                "interpolation": "step"
+              },
+              {
+                "time_seconds": 1,
+                "values": [
+                  10,
+                  20,
+                  30
+                ],
+                "interpolation": "linear"
+              },
+              {
+                "time_seconds": 2,
+                "values": [
+                  20,
+                  40,
+                  60
+                ],
+                "interpolation": "step"
+              }
+            ]
+          }
+        ]
+      },
+      "time": 1.5,
+      "values": [
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          15,
+          30,
+          45
+        ]
+      ]
+    },
+    {
+      "id": "empty-draft",
+      "document": {
+        "schema_version": "animation-document/v1",
+        "rig": {
+          "identifier": "synthetic",
+          "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "bones": [
+          {
+            "id": "synthetic:bone:000",
+            "display_name": "root",
+            "index": 0,
+            "parent_id": null
+          },
+          {
+            "id": "synthetic:bone:001",
+            "display_name": "child",
+            "index": 1,
+            "parent_id": "synthetic:bone:000"
+          }
+        ],
+        "clip": {
+          "name": "Analytic source pose samples",
+          "duration_seconds": 2
+        },
+        "revision": 1,
+        "validation": {
+          "state": "draft",
+          "errors": []
+        },
+        "channels": []
+      },
+      "time": 1,
+      "values": []
+    }
+  ]
+}

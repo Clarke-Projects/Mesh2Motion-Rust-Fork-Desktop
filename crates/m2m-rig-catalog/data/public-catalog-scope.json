@@ -1,0 +1,100 @@
+{
+  "schema": "m2m-publication-candidate-catalog-scope/v1",
+  "source_commit": "b3293d2d872d95dcc6d363e093c82e8fd940dc26",
+  "original_manifest_sha256": "8923c433cc1aab1161e5fd6e62205144ace5e31af4213bd50c45dc28d98efa84",
+  "public_subset_manifest_sha256": "1fc37bce9a04d069e47196a96328ed7251886f9cf67e3c7d842c46614843b253",
+  "original_settings_sha256": "feda6165980a146d84e9b9ebd3209794f9fb53f3964195813ace3b83ee7743d5",
+  "public_subset_settings_sha256": "5fb132dcf4ae7416fc1d58f38a840f176534ec4639c37c37e2f83701f32c2167",
+  "historical_ts_oracle_sha256": "c3d360353394ed5dd6c277ec1dda5120a5d759545e7c29d7d2a2215793ffd136",
+  "historical_rig_source_oracle_sha256": "16b888348ed6dc0d52e338da34085eecd618bc647eba91f4ef868bb80802311d",
+  "withheld": {
+    "human": [
+      "bunny",
+      "jay",
+      "psx-05",
+      "psx-06",
+      "psx-10",
+      "psx-15",
+      "psx-17-female-police",
+      "psx-18-police",
+      "psx-21-police",
+      "psx-26-doctor",
+      "psx-28-female-hm",
+      "psx-28-hm",
+      "psx-31-female",
+      "psx-32",
+      "psx-female-08",
+      "psx-female-09",
+      "psx-killer-04",
+      "psx-killer-05",
+      "psx-killer-06",
+      "psx-killer-07",
+      "psx-monster-03",
+      "psx-monster-04",
+      "psx-monster-05",
+      "psx-monster",
+      "sintel",
+      "sophia"
+    ],
+    "fox": [
+      "cat"
+    ]
+  },
+  "retained_visible_variants": {
+    "human": [
+      "base",
+      "zombie",
+      "mannequin-female"
+    ],
+    "fox": [
+      "base",
+      "dog",
+      "panda"
+    ],
+    "bird": [
+      "seagull",
+      "eagle"
+    ],
+    "dragon": [],
+    "kaiju": [
+      "base",
+      "trex"
+    ],
+    "spider": [],
+    "snake": [],
+    "shark": [
+      "shark",
+      "whale"
+    ],
+    "horse": []
+  },
+  "manifest_variants": 13,
+  "visible_variants": 12,
+  "native_visible_variants": 13,
+  "families": 9,
+  "animations": 326,
+  "status": "Frozen earlier base projection kept for original oracle comparisons; not the current runtime catalog. Current native curated overlay is separately declared below.",
+  "native_curated": {
+    "schema": "m2m-curated-humanoid-catalog/v1",
+    "families": 9,
+    "animations": 326,
+    "visible_variants": 14,
+    "human_visible_order": [
+      "mannequin-split-face",
+      "mannequin-female",
+      "zombie",
+      "sintel",
+      "bunny"
+    ],
+    "restored_licensed_ids": [
+      "sintel",
+      "bunny"
+    ],
+    "license_notice": "docs/licenses/PUBLIC-CURATED-ASSET-LICENSES.md",
+    "hidden_reference_models": [
+      "human/base",
+      "fox/horse"
+    ],
+    "overlay_sha256": "a984b9c75904a6990cb496d4711f250c0ddc5de5ef596c5d20d606124743ea7f"
+  }
+}

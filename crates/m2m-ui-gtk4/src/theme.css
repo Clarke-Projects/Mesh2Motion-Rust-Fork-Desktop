@@ -1,0 +1,345 @@
+
+@define-color wk_app      #151722;
+@define-color wk_paper    #11141F;
+@define-color wk_viewport #191D29;
+@define-color wk_panel    #232838;
+@define-color wk_control  #2D3342;
+@define-color wk_border   #353C4B;
+@define-color wk_indigo   #444D76;
+@define-color wk_amber    #F6A34C;
+@define-color wk_text     #E3E9F3;
+@define-color wk_second   #929BAB;
+@define-color wk_success  #76BC95;
+
+window          { background: @wk_app; }
+.navbar         { background: @wk_paper; border-bottom: 1px solid @wk_border; padding: 6px 10px; }
+.logo           { color: @wk_amber; font-weight: 800; font-size: 15px; }
+.wordmark       { color: @wk_text; font-weight: 700; font-size: 14px; margin-right: 16px; }
+.tab-button     { background: transparent; color: @wk_second; border: none; outline: none; box-shadow: none; padding: 6px 12px; font-size: 13px; }
+.tab-button:hover { color: @wk_text; }
+.tab-active     { color: @wk_text; box-shadow: inset 0 -3px 0 @wk_amber; }
+.gear           { background: transparent; color: @wk_second; border: none; box-shadow: none; padding: 6px 10px; font-size: 16px; }
+.panel          { background: @wk_panel; border: 1px solid @wk_border; }
+.panel-header   { color: @wk_text; font-weight: 700; font-size: 12px; padding: 8px 10px; }
+.panel-item     { color: @wk_second; font-size: 12px; padding: 5px 10px; }
+.panel-item-sel { color: @wk_amber; font-weight: 600; background: rgba(246,163,76,0.14); border-radius: 6px; }
+.viewport       { background: @wk_viewport; }
+.vp-toolbar     { background: @wk_viewport; padding: 4px 6px; }
+.tool-btn       { background: @wk_control; color: @wk_second; border: 1px solid @wk_border; box-shadow: none; padding: 3px 9px; font-size: 11px; }
+.tool-btn:hover { color: @wk_text; }
+.playback       { background: @wk_panel; border-top: 1px solid @wk_border; padding: 6px 10px; }
+.pb-title       { color: @wk_text; font-size: 12px; font-weight: 600; }
+.scrub-track    { background: @wk_control; min-height: 4px; border-radius: 2px; }
+.statusbar      { background: @wk_paper; border-top: 1px solid @wk_border; padding: 3px 10px; }
+.status-ready   { color: @wk_success; font-size: 11px; }
+.status-text    { color: @wk_second; font-size: 11px; }
+.placeholder    { color: @wk_second; font-size: 13px; }
+.panel-controls { padding: 5px 8px; }
+.panel-footer   { padding: 6px 8px; border-top: 1px solid @wk_border; }
+.seg-btn        { background: @wk_control; color: @wk_second; border: 1px solid @wk_border; box-shadow: none; padding: 3px 10px; font-size: 11px; }
+.seg-active     { background: @wk_amber; color: @wk_app; font-weight: 600; }
+.chip           { background: transparent; color: @wk_second; border: 1px solid @wk_border; box-shadow: none; padding: 2px 9px; font-size: 11px; border-radius: 10px; }
+.chip-active    { border-color: @wk_amber; color: @wk_amber; }
+.filter-entry   { background: @wk_control; color: @wk_text; border: 1px solid @wk_border; box-shadow: none; padding: 3px 8px; font-size: 11px; min-height: 0; }
+.icon-btn       { background: transparent; color: @wk_second; border: none; box-shadow: none; padding: 3px 7px; font-size: 13px; }
+.icon-btn:hover { color: @wk_text; }
+.anim-poster-area { background: @wk_viewport; border-radius: 4px; }
+.anim-star       { background: @wk_viewport; color: @wk_text; border: 1px solid @wk_border; border-radius: 4px; font-size: 18px; padding: 0; min-width: 27px; min-height: 27px; }
+.anim-row       { margin-top: 3px; margin-bottom: 3px; }
+.anim-name      { color: @wk_text; font-size: 11px; }
+
+.rail { background:@wk_panel;border-radius:6px;border:1px solid @wk_border; }
+.anim-cell { background:@wk_panel;border:1px solid @wk_border;border-radius:6px;padding:2px; }
+.anim-cell-selected { border-color:@wk_amber; }
+.anim-star-active { color:@wk_amber; }
+.model-tile { background:@wk_viewport;border:1px solid @wk_border;border-radius:5px; }
+.model-selected { border-color:@wk_amber; }
+.dock-title { background:@wk_control;padding:6px 8px; }
+.viewport-tools { background:rgba(25,29,41,0.9);border-radius:4px;padding:5px; }
+scale trough { background:@wk_control; min-height:4px; }
+scale highlight { background:@wk_amber; }
+scale slider { background:@wk_amber; border-radius:12px; min-width:14px; min-height:14px; margin:0; padding:0; border:1px solid @wk_border; box-shadow:none; }
+.status-error { color:@wk_amber; }
+
+/* Native screenshot parity corrections: explicitly style toolkit defaults,
+ * rather than inheriting the desktop's light button/entry/list palette. */
+button.panel-item { background:@wk_viewport; color:@wk_text; border:1px solid @wk_border; border-radius:4px; box-shadow:none; padding:4px 10px; min-height:20px; }
+button.panel-item-sel { background:rgba(246,163,76,0.14); color:@wk_text; border:1px solid @wk_amber; box-shadow:inset 4px 0 @wk_amber; }
+button.panel-item:hover { border-color:@wk_amber; }
+button:disabled { background:@wk_control; color:@wk_second; box-shadow:none; }
+searchentry, entry { background:@wk_viewport; color:@wk_text; border:1px solid @wk_border; box-shadow:none; }
+gridview, gridview > child, listview, listview > row { background:@wk_viewport; color:@wk_text; }
+gridview > child:selected { background:@wk_viewport; color:@wk_text; outline:1px solid @wk_amber; }
+scrollbar, scrollbar trough { background:@wk_viewport; }
+scrollbar slider { background:@wk_border; border:1px solid @wk_border; border-radius:6px; min-width:6px; min-height:6px; margin:0; padding:0; }
+checkbutton check { background:@wk_control; border:1px solid @wk_second; box-shadow:none; }
+checkbutton check:checked { background:@wk_amber; color:@wk_app; }
+.hint { color:@wk_text; }
+.btn-primary { background:@wk_amber; color:@wk_app; border:1px solid @wk_amber; box-shadow:none; }
+
+.tool-btn-on { border:1px solid @wk_amber; color:@wk_text; }
+window.solid-background { background:@wk_app; }
+window:not(.solid-background) { background-image: linear-gradient(to bottom, @wk_viewport, @wk_app); }
+
+window:not(.solid-background) .viewport { background-image: linear-gradient(to bottom, @wk_viewport, @wk_app); }
+
+.settings-panel .settings-label { color: @wk_text; font-size: 13px; }
+.settings-panel .panel-header { font-size: 14px; }
+.settings-panel button, .settings-panel dropdown button {
+    background: @wk_control; color: @wk_text; border: 1px solid @wk_border;
+    border-radius: 4px; box-shadow: none;
+}
+.settings-panel button:hover { border-color: @wk_amber; }
+.settings-panel button:disabled { color: @wk_second; }
+.settings-panel link { color: @wk_amber; }
+
+.settings-panel checkbutton, .settings-panel checkbutton label,
+.settings-panel scale value, .settings-panel dropdown label { color: @wk_text; }
+.settings-panel checkbutton check:checked { color: @wk_app; }
+
+/* Match the approved Workshop token document and actual prior desktop UI. */
+.logo-badge { background:@wk_indigo; color:@wk_text; border:1px solid #68749a; border-bottom:3px solid @wk_amber; border-radius:5px; padding:3px 6px; font-size:15px; font-weight:800; }
+.navbar { background:@wk_paper; background-image:none; padding:8px 12px; }
+.tab-button { color:@wk_text; font-size:14px; font-weight:500; background-image:none; border-radius:0; }
+.tab-active { background:@wk_panel; box-shadow:inset 0 -3px 0 @wk_amber; }
+.rail,.dock-title,.workshop-viewport,.playback,.catalog-scroll { background-image:none; }
+.dock-title { background:@wk_control; border:1px solid @wk_border; border-radius:5px; margin:8px 8px 0; padding:3px 5px; }
+.panel-header { font-size:13px; font-weight:650; padding:4px 5px; }
+button.panel-item,button.panel-item-sel { font-size:14px; font-weight:500; padding:4px 10px; min-height:22px; background-image:none; }
+button.panel-item-sel { background:rgba(246,163,76,0.15); box-shadow:inset 3px 0 @wk_amber; }
+.workshop-viewport { background:@wk_viewport; border:1px solid @wk_border; border-radius:6px; }
+.viewport-tools { background:@wk_paper; border:1px solid @wk_border; border-radius:5px; padding:4px; }
+.tool-btn { color:@wk_text; font-size:13px; min-height:22px; border-radius:4px; background-image:none; }
+.tool-btn-on { border:1px solid @wk_amber; color:@wk_text; background:rgba(246,163,76,0.16); }
+.viewport-hints { background:@wk_viewport; border-radius:5px; padding:4px 6px; }
+.hint { color:@wk_text; font-size:13px; }
+.playback { border:1px solid @wk_border; border-radius:5px; padding:6px 8px; }
+.pb-title { font-size:14px; }
+.status-text { font-size:12px; }
+.anim-name { font-size:13px; }
+.model-tile { padding:3px; border:2px solid @wk_border; border-radius:6px; background-image:none; box-shadow:none; }
+.model-selected { border-color:@wk_amber; }
+.license-chip { padding:2px 3px; background:rgba(17,20,31,0.8); border-radius:3px; font-size:10px; color:@wk_text; }
+.catalog-scroll { background:@wk_viewport; border:1px solid @wk_border; border-radius:5px; }
+.segmented { border:1px solid @wk_border; border-radius:14px; padding:2px; background:@wk_panel; }
+.segmented button { font-size:13px; border:0; border-radius:12px; padding:3px 10px; box-shadow:none; background-image:none; }
+.segmented .seg-btn { background:transparent; color:@wk_text; }
+.segmented .seg-active { color:@wk_app; background:@wk_amber; }
+.chip { border-radius:4px; font-size:13px; background:@wk_control; color:@wk_text; }
+.chip-active { border-color:@wk_amber; background:rgba(246,163,76,0.16); color:@wk_text; }
+.filter-entry { background:@wk_viewport; font-size:13px; }
+scale trough,scale highlight { background-image:none; min-height:4px; border-radius:2px; padding:0; }
+scale slider { min-width:16px; min-height:16px; margin:-5px 0; padding:0; border-radius:9px; background-image:none; }
+.props-button { background:@wk_control; background-image:none; color:@wk_text; border:1px solid @wk_border; border-radius:4px; padding:4px 8px; font-size:13px; }
+
+.props-panel { background:@wk_panel; border:1px solid @wk_border; border-radius:5px; padding:8px; }
+.props-panel list { background:@wk_paper; }
+.props-panel row { padding:3px; border-bottom:1px solid @wk_border; }
+
+.props-panel button { background:@wk_control; background-image:none; color:@wk_text; border:1px solid @wk_border; border-radius:4px; box-shadow:none; }
+.props-panel button:hover { border-color:@wk_amber; }
+.props-panel .status-text { color:@wk_text; }
+
+/* Installed Remix slot figure, dotted grip, and mounted catalog markers. */
+button.remix-slot {
+    background: @wk_viewport; color: @wk_text; border: 2px dashed @wk_border;
+    border-radius: 6px; padding: 8px; box-shadow: none;
+}
+button.remix-slot.remix-drop-ready { border-color: @wk_amber; }
+button.remix-slot.remix-drop-over { border-style: solid; background: @wk_control; border-color: @wk_amber; }
+.remix-tile.remix-in-slot { border-color: @wk_amber; }
+.remix-tile.remix-dragging { opacity: 0.7; }
+.remix-tile:focus { outline: 2px solid @wk_amber; }
+.remix-slot-badge {
+    border-radius: 9px; background: @wk_amber; color: @wk_app;
+    font-size: 10px; font-weight: 600; padding: 1px 5px;
+}
+
+
+/* Toolkit widget nodes shared by the semantic palette. This catches the
+ * authoring/rigging/retarget controls that previously leaked Adwaita gray
+ * or blue. Keep native controls, checkmarks, arrows, focus and sensitivity.
+ * settings::palette remaps the existing @wk_* colors for Dark and Light. */
+dropdown > button,
+spinbutton,
+entry, searchentry {
+    background-color: @wk_viewport;
+    background-image: none;
+    color: @wk_text;
+    border: 1px solid @wk_border;
+    border-radius: 5px;
+    box-shadow: none;
+}
+dropdown > button {
+    background-color: @wk_control;
+    min-height: 22px;
+    padding: 3px 8px;
+    font-size: 13px;
+}
+dropdown > button:hover:not(:disabled),
+spinbutton:hover:not(:disabled) {
+    border-color: @wk_amber;
+}
+dropdown > button label,
+dropdown > button arrow {
+    color: @wk_text;
+}
+dropdown > button:disabled,
+spinbutton:disabled,
+entry:disabled, searchentry:disabled {
+    background-color: @wk_control;
+    color: @wk_second;
+    border-color: @wk_border;
+    box-shadow: none;
+}
+dropdown > button:disabled label,
+dropdown > button:disabled arrow,
+spinbutton:disabled text {
+    color: @wk_second;
+}
+
+/* Popup is an actual GTK drop-down list; retain its native checkmark and
+ * keyboard navigation while giving the popup the same Workshop surfaces. */
+dropdown popover contents {
+    background-color: @wk_panel;
+    background-image: none;
+    color: @wk_text;
+    border: 1px solid @wk_border;
+    border-radius: 6px;
+    box-shadow: none;
+}
+dropdown popover listview,
+dropdown popover listview row,
+dropdown popover searchentry {
+    background-color: @wk_viewport;
+    background-image: none;
+    color: @wk_text;
+}
+dropdown popover listview row:hover,
+dropdown popover listview row:focus {
+    background-color: @wk_control;
+    color: @wk_text;
+}
+dropdown popover listview row:selected,
+dropdown popover listview row:selected label {
+    background-color: @wk_control;
+    background-image: none;
+    color: @wk_text;
+}
+dropdown popover listview row:selected {
+    box-shadow: inset 3px 0 @wk_amber;
+}
+
+/* GTK4 spinbutton contains text and +/- button nodes, not just an entry. */
+spinbutton > text,
+spinbutton > entry {
+    background: transparent;
+    color: @wk_text;
+    border: none;
+    box-shadow: none;
+    padding: 3px 5px;
+    font-size: 13px;
+}
+spinbutton > button {
+    background-color: @wk_control;
+    background-image: none;
+    color: @wk_text;
+    border: none;
+    border-left: 1px solid @wk_border;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 3px 6px;
+    min-width: 22px;
+    min-height: 22px;
+}
+spinbutton > button:hover:not(:disabled),
+spinbutton > button:active:not(:disabled) {
+    background-color: @wk_indigo;
+    color: @wk_text;
+}
+spinbutton > button:disabled {
+    color: @wk_second;
+}
+/* Grouped radio buttons have a distinct radio node from checkbuttons. */
+checkbutton,
+checkbutton label {
+    color: @wk_text;
+    font-size: 13px;
+}
+checkbutton radio,
+checkbutton check {
+    background-color: @wk_control;
+    background-image: none;
+    border: 1px solid @wk_second;
+    box-shadow: none;
+    color: @wk_text;
+}
+checkbutton radio:checked,
+checkbutton check:checked {
+    background-color: @wk_amber;
+    background-image: none;
+    border-color: @wk_amber;
+    color: @wk_app;
+}
+checkbutton:disabled label,
+checkbutton:disabled radio,
+checkbutton:disabled check {
+    color: @wk_second;
+    border-color: @wk_border;
+}
+
+/* GtkListBox has the CSS node "list" (GTK4 Gtk-4.0 GIR), unlike
+ * listview/gridview. The row selection must use the Workshop palette. */
+list, list > row {
+    background-color: @wk_viewport;
+    background-image: none;
+    color: @wk_text;
+}
+list > row:hover {
+    background-color: @wk_control;
+}
+list > row:selected,
+list > row:selected label {
+    background-color: @wk_control;
+    background-image: none;
+    color: @wk_text;
+}
+list > row:selected {
+    box-shadow: inset 3px 0 @wk_amber;
+}
+list > row:selected:disabled,
+list > row:disabled label {
+    color: @wk_second;
+}
+.btn-primary:disabled,
+.seg-active:disabled {
+    background-color: @wk_control;
+    background-image: none;
+    color: @wk_second;
+    border-color: @wk_border;
+    box-shadow: none;
+}
+/* White/primary-text focus is independent of the amber selection border.
+ * The dark/light semantic palette keeps this high-contrast. */
+button:focus-visible,
+dropdown > button:focus-visible,
+spinbutton:focus-within,
+entry:focus-within, searchentry:focus-within,
+checkbutton:focus-visible,
+list > row:focus-visible,
+listview > row:focus-visible,
+gridview > child:focus-visible {
+    outline: 2px solid @wk_text;
+    outline-offset: -3px;
+}
+
+
+/* Large brand surfaces use the approved illustrated logo, not concept art. */
+.workshop-splash { background: @wk_paper; color: @wk_text; }
+.workshop-splash-title { color: @wk_text; font-size: 32px; font-weight: 750; }
+.workshop-brand-caption { color: @wk_second; font-size: 13px; }
+.workshop-startup-progress trough { background: @wk_control; border: 1px solid @wk_border; min-height: 7px; border-radius: 4px; }
+.workshop-startup-progress progress { background: @wk_amber; border-radius: 4px; }
+.workshop-about { background: @wk_paper; color: @wk_text; padding: 24px; }
+.workshop-about-title { color: @wk_text; font-size: 24px; font-weight: 700; }
+.workshop-build { color: @wk_second; font-family: monospace; font-size: 12px; }

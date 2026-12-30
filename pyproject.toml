@@ -1,0 +1,16 @@
+# Mesh2Motion — lint config (ruff). Ty uses defaults; pytest uses repo root.
+#
+# coordination/audits/** holds one-off GTK/WebKit diagnostic probes written for a
+# past audit task (M2M-025). They are throwaway scaffolding, not product code, so
+# they are exempted from the rules that would force fragile rewrites there:
+#   - I001  gi.require_version() MUST run before importing gi.repository; isort
+#           would reorder it and break runtime binding.
+#   - RUF100/BLE001/S110  catch-and-record / catch-and-continue are intentional
+#           in these probes (WebKit JS-finish errors are transient).
+[tool.ruff.lint.per-file-ignores]
+"coordination/audits/**/*.py" = [
+    "I001",
+    "RUF100",
+    "BLE001",
+    "S110",
+]

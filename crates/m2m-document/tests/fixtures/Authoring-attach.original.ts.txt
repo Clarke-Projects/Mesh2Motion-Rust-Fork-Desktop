@@ -1,0 +1,290 @@
+/**
+ * M2M-028A/028B — install/reinstall the authoring bridge with the live rig.
+ *
+ * The engine watcher survives unloads and model switches. A native Tauri
+ * adapter is attached only while a real supported rig exists; it is disposed
+ * when that rig goes away. MCP authoring requests enable the new bridge's
+ * in-memory permission state.
+ */
+
+import './confirmationPanel.css'
+import type { AuthoringBridgeApp, FrontendAuthoringBridge } from './service'
+import { watch_rig_lifecycle, type RigLifecycleEngine, type RigLifecycleHandle } from './rigLifecycle'
+import {
+  attachTauriAuthoringAdapter,
+  type TauriAuthoringAdapter
+} from './tauriAdapter'
+import { is_authoring_request, type AuthoringRequest, type AuthoringResponse } from './types'
+import { ReplayLedger } from './replayLedger'
+import type { RiggingOperation } from './createWorkflow'
+
+export const AUTHORING_REQUEST_EVENT = 'm2m-authoring-request'
+export const AUTHORING_RESPONSE_EVENT = 'm2m-authoring-response'
+
+declare global {
+  interface Window {
+    m2mAuthoringAdapter?: TauriAuthoringAdapter
+    m2mAuthoringRigWatch?: RigLifecycleHandle
+  }
+}
+
+interface AuthoringInstall {
+  bridge: FrontendAuthoringBridge
+  adapter: TauriAuthoringAdapter
+  fingerprint: string
+  identifier: string
+  skeleton: AuthoringBridgeApp['skeleton']
+}
+
+let install: AuthoringInstall | null = null
+let installing: Promise<void> | null = null
+let requested_generation = 0
+let adapter_promise: Promise<TauriAuthoringAdapter> | null = null
+type PageEngine = RigLifecycleEngine & {
+  control_navigate_page? (page: unknown, can_leave_editor?: () => boolean): Record<string, unknown>
+  control_cancel_navigation? (): void
+  control_cancel_rigging? (session?: string): void
+  set_control_draft_exit_guard? (guard: () => boolean): void
+  control_viewport_state? (): Record<string, unknown>
+  control_viewport? (payload: Record<string, unknown>, can_apply: () => boolean): Record<string, unknown>
+  control_retarget_is_active? (): boolean
+  control_retarget_action? (operation: string, payload: Record<string, unknown>, can_apply: () => boolean, session: string): Promise<Record<string, unknown>>
+  control_remix_is_active? (): boolean
+  control_remix_action? (operation: string, payload: Record<string, unknown>, can_apply: () => boolean): Promise<Record<string, unknown>>
+  control_rigging_action? (operation: RiggingOperation, payload: Record<string, unknown>, can_apply: () => boolean, session: string): Promise<Record<string, unknown>>
+}
+let page_engine: PageEngine | null = null
+const page_replay = new ReplayLedger()
+let page_active_request: { request_id: string, session_id: string, deadline: number } | null = null
+const RIGGING_OPERATIONS: readonly RiggingOperation[] = ['rigging.state', 'rigging.load_reference', 'rigging.select_template', 'rigging.bind', 'rigging.transform_model', 'rigging.edit_bone', 'rigging.undo', 'rigging.redo', 'rigging.import_begin', 'rigging.import_chunk', 'rigging.import_finish', 'rigging.import_abort', 'rigging.weight_preview', 'rigging.mesh_vertices', 'rigging.paint_vertices', 'rigging.weight_undo', 'rigging.weight_redo', 'rigging.weight_test_mode', 'rigging.weight_finish']
+
+function unavailable_response (value: unknown): AuthoringResponse {
+  const request = value !== null && typeof value === 'object' ? value as Record<string, unknown> : {}
+  return {
+    protocol: 'authoring-bridge/v1',
+    request_id: typeof request.request_id === 'string' ? request.request_id : '',
+    session_id: typeof request.session_id === 'string' ? request.session_id : '',
+    sequence: typeof request.sequence === 'number' ? request.sequence : 0,
+    ok: false,
+    error: { code: 'RIG_UNAVAILABLE', message: 'authoring bridge has no live rig' }
+  }
+}
+
+async function dispatch_request (input: unknown, auto_approve: boolean): Promise<AuthoringResponse> {
+  const request = is_authoring_request(input) ? input : null
+  const rigging = request !== null && RIGGING_OPERATIONS.includes(request.operation as RiggingOperation)
+  const retarget_export = request !== null && ['export.prepare', 'export.chunk', 'export.release'].includes(request.operation) &&
+    page_engine?.control_retarget_is_active?.() === true
+  const retarget = request !== null && (request.operation.startsWith('retarget.') || retarget_export)
+  if (request?.operation === 'export.prepare' && request.payload.retarget === true && !retarget_export) return unavailable_response(request)
+  const viewport = request !== null && request.operation.startsWith('viewport.')
+  const remix = request !== null && request.operation.startsWith('remix.')
+  // Remix has its own actual composer library and mixer; do not make the
+  // hidden animation-listing editor writable merely because the preview rig is live.
+  if (request !== null && page_engine?.control_remix_is_active?.() === true && !remix && !viewport &&
+      !['rig.catalog.get', 'application.set_page', 'session.cancel', 'session.status',
+        'export.prepare', 'export.chunk', 'export.release'].includes(request.operation)) {
+    const response = unavailable_response(request)
+    response.error = { code: 'RIG_UNAVAILABLE', message: 'use Remix operations; the separate animation editor is not mounted here' }
+    return response
+  }
+  if (install?.bridge !== undefined && !rigging && !remix && !retarget && !viewport) return install.bridge.handle_mcp_request(input, auto_approve)
+  // Rigging commands use the actual Create editor before the first skinned
+  // mesh exists. Other authoring operations never receive a fabricated rig.
+  const engine = page_engine
+  if (request === null || engine === null ||
+      (rigging ? engine.control_rigging_action === undefined
+        : viewport ? engine.control_viewport_state === undefined || engine.control_viewport === undefined
+        : retarget ? engine.control_retarget_action === undefined
+        : remix ? engine.control_remix_action === undefined
+        : request.operation !== 'session.cancel' && (request.operation !== 'application.set_page' || engine.control_navigate_page === undefined))) {
+    return unavailable_response(input)
+  }
+  const refused = unavailable_response(request)
+  const replay = page_replay.check(request.request_id, request.session_id, request.sequence)
+  if (replay !== null) {
+    refused.error = { code: replay === 'duplicate' ? 'DUPLICATE_REQUEST_ID' : replay === 'stale' ? 'BAD_REQUEST' : 'SESSION_CONFLICT', message: 'invalid or repeated page control request' }
+    return refused
+  }
+  const is_unfinished = (): boolean => install?.bridge.has_unfinished_draft() === true || install?.bridge.is_previewing() === true
+  if (page_active_request !== null || (request.operation !== 'rigging.state' && request.operation !== 'rigging.import_abort' && request.operation !== 'rigging.mesh_vertices' && request.operation !== 'remix.state' && request.operation !== 'retarget.state' && request.operation !== 'retarget.listing_state' && !viewport && is_unfinished())) {
+    refused.error = { code: 'SESSION_CONFLICT', message: 'unfinished or concurrent editor work was preserved' }
+    return refused
+  }
+  page_replay.record(request.request_id, request.session_id, request.sequence)
+  const accepted = { request_id: request.request_id, session_id: request.session_id, deadline: Date.now() + request.deadline_ms }
+  page_active_request = accepted
+  const can_apply = (): boolean => page_active_request === accepted && Date.now() < accepted.deadline && (viewport || !is_unfinished())
+  try {
+    let result: Record<string, unknown>
+    if (rigging && engine.control_rigging_action !== undefined) {
+      result = await engine.control_rigging_action(request.operation as RiggingOperation, request.payload, can_apply, request.session_id)
+    } else if (viewport && engine.control_viewport_state !== undefined && engine.control_viewport !== undefined) {
+      result = request.operation === 'viewport.state' ? engine.control_viewport_state() : engine.control_viewport(request.payload, can_apply)
+    } else if (retarget && engine.control_retarget_action !== undefined) {
+      result = await engine.control_retarget_action(request.operation, request.payload, can_apply, request.session_id)
+    } else if (remix && engine.control_remix_action !== undefined) {
+      result = await engine.control_remix_action(request.operation, request.payload, can_apply)
+    } else if (request.operation === 'session.cancel') {
+      // A client disconnect/cancel before a rig exists releases only its own
+      // staged model bytes, never a different client or the owner's model.
+      engine.control_cancel_rigging?.(request.session_id)
+      result = { cancelled: true }
+    } else if (engine.control_navigate_page !== undefined) {
+      result = engine.control_navigate_page(request.payload.page, () => !is_unfinished())
+    } else {
+      throw new Error('RIG_UNAVAILABLE: page action unavailable')
+    }
+    if (page_active_request !== accepted || Date.now() >= accepted.deadline) throw new Error('DEADLINE_EXCEEDED')
+    return { protocol: request.protocol, request_id: request.request_id, session_id: request.session_id, sequence: request.sequence, ok: true, result }
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error)
+    const code = message.split(':')[0]
+    const codes = ['BAD_REQUEST', 'STALE_REVISION', 'RIG_UNAVAILABLE', 'RIG_MISMATCH', 'SESSION_CONFLICT', 'DEADLINE_EXCEEDED', 'PAYLOAD_TOO_LARGE'] as const
+    refused.error = { code: codes.find(candidate => candidate === code) ?? 'INTERNAL', message }
+    return refused
+  } finally {
+    if (page_active_request === accepted) page_active_request = null
+  }
+}
+
+function dispatch_cancel (payload: unknown): void {
+  install?.bridge.handle_cancel(payload)
+  if (payload === null || typeof payload !== 'object') return
+  const event = payload as { reason?: unknown, request_id?: unknown, session_id?: unknown }
+  if (event.reason === 'host_stopped' || (page_active_request !== null &&
+      page_active_request.request_id === event.request_id && page_active_request.session_id === event.session_id)) {
+    page_active_request = null
+    page_engine?.control_cancel_navigation?.()
+    page_engine?.control_cancel_rigging?.(event.reason === 'host_stopped' ? undefined : typeof event.session_id === 'string' ? event.session_id : undefined)
+  }
+}
+
+async function ensure_adapter (): Promise<TauriAuthoringAdapter> {
+  if (adapter_promise === null) {
+    adapter_promise = attachTauriAuthoringAdapter(dispatch_request, dispatch_cancel).catch(error => {
+      // A desktop build without the optional host must still have its normal
+      // GUI animation editor. Retry on future rig attachment, not via a fake
+      // native listener or a bypass of authorization.
+      console.error('M2M page control adapter failed', error)
+      adapter_promise = null
+      return { listening: () => false, dispose: async () => {} }
+    })
+  }
+  return adapter_promise
+}
+
+async function clear_install (): Promise<void> {
+  const generation = ++requested_generation
+  if (installing !== null) await installing.catch(() => {})
+  if (generation !== requested_generation) return
+  const previous = install
+  install = null
+  // The transport is stable for the page lifetime and resolves the current
+  // bridge dynamically. Dispose only rig-specific bridge state on model swaps.
+  previous?.bridge.dispose()
+}
+
+function apply_app (app: AuthoringBridgeApp, fingerprint: string): Promise<void> {
+  if (install !== null && install.fingerprint === fingerprint &&
+      install.identifier === app.rig_identifier && install.skeleton === app.skeleton) {
+    return Promise.resolve()
+  }
+  const generation = ++requested_generation
+  if (installing !== null) {
+    // A rapid modelLoaded/skeletonLoaded/variation sequence can publish a
+    // newer rig while dynamic imports or the Tauri adapter are still pending.
+    // Wait for that work, then install only the latest requested identity.
+    return installing.catch(() => {}).then(async () => {
+      if (generation === requested_generation) await apply_app(app, fingerprint)
+    })
+  }
+  installing = (async () => {
+    const previous = install
+    install = null
+    previous?.bridge.dispose()
+
+    const { FrontendAuthoringBridge: Bridge } = await import('./service')
+    const { AuthoringPermission } = await import('./permission')
+    const permission = new AuthoringPermission()
+    const active_bridge = new Bridge(app, undefined, permission)
+
+    const adapter = await ensure_adapter()
+    window.m2mAuthoringAdapter = adapter
+    if (generation !== requested_generation) {
+      active_bridge.dispose()
+      return
+    }
+    install = { bridge: active_bridge, adapter, fingerprint, identifier: app.rig_identifier, skeleton: app.skeleton }
+  })().finally(() => { installing = null })
+  return installing
+}
+
+/** Install a rig watcher. Safe to call from every page bootstrap. */
+export function attachAuthoringBridge (engine: PageEngine): void {
+  if (window.m2mAuthoringRigWatch !== undefined) return
+  page_engine = engine
+  engine.set_control_draft_exit_guard?.(() => install?.bridge.has_unfinished_draft() !== true && install?.bridge.is_previewing() !== true)
+  // Install the app-owned native listener even on Create/Retarget before a
+  // rig exists. It resolves the rig-specific bridge lazily when available.
+  void ensure_adapter().then(adapter => { window.m2mAuthoringAdapter = adapter }).catch(error => {
+    console.error('M2M page control adapter failed', error)
+  })
+
+  const on_change = (snapshot: import('./rigLifecycle').RigSnapshot | null): void => {
+    if (snapshot === null) {
+      void clear_install()
+      return
+    }
+    const app: AuthoringBridgeApp = {
+      engine: engine as unknown as AuthoringBridgeApp['engine'],
+      skeleton: snapshot.skeleton,
+      rig_identifier: snapshot.identifier
+    }
+    void apply_app(app, snapshot.fingerprint).catch((error: unknown) => {
+      console.error('M2M authoring bridge rig attachment failed', error)
+    })
+  }
+
+  window.m2mAuthoringRigWatch = watch_rig_lifecycle(engine, on_change)
+
+  // Browser compatibility path (tests/dev only). Not an approval boundary.
+  window.addEventListener(AUTHORING_REQUEST_EVENT, (event: Event) => {
+    const request = (event as CustomEvent<AuthoringRequest>).detail
+    const bridge = install?.bridge
+    if (bridge === undefined) return
+    void bridge.handle(request).then((response: AuthoringResponse) => {
+      window.dispatchEvent(new CustomEvent(AUTHORING_RESPONSE_EVENT, { detail: response }))
+    })
+  })
+  window.addEventListener('pagehide', () => { void teardown() }, { once: true })
+}
+
+/**
+ * Same-origin access for trusted application modules (New Animation workspace
+ * and MCP pose observations). Never exposed on `window`; browser CustomEvents
+ * and page scripts still cannot reach it.
+ */
+export function get_active_authoring_bridge (): FrontendAuthoringBridge | undefined {
+  return install?.bridge
+}
+
+/** @internal Test-only inspection; the bridge is not exposed on `window`. */
+export function get_authoring_bridge_for_testing (): FrontendAuthoringBridge | undefined {
+  return install?.bridge
+}
+
+export async function teardown (): Promise<void> {
+  window.m2mAuthoringRigWatch?.dispose()
+  window.m2mAuthoringRigWatch = undefined
+  await clear_install()
+  page_engine?.control_cancel_navigation?.()
+  page_engine?.control_cancel_rigging?.()
+  page_engine = null
+  page_active_request = null
+  page_replay.clear()
+  const adapter = await adapter_promise?.catch(() => null) ?? null
+  if (adapter !== null) await adapter.dispose()
+  adapter_promise = null
+  if (window.m2mAuthoringAdapter === adapter) window.m2mAuthoringAdapter = undefined
+}

@@ -1,0 +1,17 @@
+[package]
+name = "m2m-remix"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[dependencies]
+m2m-document = { path = "../m2m-document" }
+serde = { version = "=1.0.228", features = ["derive"] }
+sha2 = "=0.11.1"
+
+[dev-dependencies]
+serde_json = { version = "=1.0.150", features = ["float_roundtrip"] }
+
+[lints.rust]
+unsafe_code = "forbid"

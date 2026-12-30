@@ -1,0 +1,895 @@
+{
+  "source": "mesh2motion-app/src/lib/processes/weight-painting/StepWeightPainting.ts (row223 numerical picker/heatmap kernels)",
+  "version": 1,
+  "vertex_weight": [
+    {
+      "label": "single-match",
+      "skin_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "skin_weights": [
+        0.5,
+        0.3,
+        0.1,
+        0.1
+      ],
+      "vertex_index": 0,
+      "bone_index": 0,
+      "output": 0.5
+    },
+    {
+      "label": "multi-match-ordered-sum",
+      "skin_indices": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "skin_weights": [
+        0.25,
+        0.25,
+        0.3,
+        0.2
+      ],
+      "vertex_index": 0,
+      "bone_index": 0,
+      "output": 0.5
+    },
+    {
+      "label": "no-match",
+      "skin_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "skin_weights": [
+        0.5,
+        0.3,
+        0.1,
+        0.1
+      ],
+      "vertex_index": 0,
+      "bone_index": 0,
+      "output": 0
+    },
+    {
+      "label": "bone_index-negative",
+      "skin_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "skin_weights": [
+        0.5,
+        0.3,
+        0.1,
+        0.1
+      ],
+      "vertex_index": 0,
+      "bone_index": -1,
+      "output": 0
+    },
+    {
+      "label": "bone_index-out-of-range",
+      "skin_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "skin_weights": [
+        0.5,
+        0.3,
+        0.1,
+        0.1
+      ],
+      "vertex_index": 0,
+      "bone_index": 7,
+      "output": 0
+    },
+    {
+      "label": "signed-zero-weight",
+      "skin_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "skin_weights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "vertex_index": 0,
+      "bone_index": 0,
+      "output": 0
+    },
+    {
+      "label": "NaN-weight-match",
+      "skin_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "skin_weights": [
+        null,
+        0.3,
+        0.1,
+        0.1
+      ],
+      "vertex_index": 0,
+      "bone_index": 0,
+      "output": "NaN"
+    },
+    {
+      "label": "all-four-match",
+      "skin_indices": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "skin_weights": [
+        0.1,
+        0.2,
+        0.3,
+        0.4
+      ],
+      "vertex_index": 0,
+      "bone_index": 2,
+      "output": 1
+    },
+    {
+      "label": "vertex1-offset-multi",
+      "skin_indices": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        0,
+        1,
+        1
+      ],
+      "skin_weights": [
+        0.5,
+        0.3,
+        0.1,
+        0.1,
+        0.2,
+        0.2,
+        0.4,
+        0.2
+      ],
+      "vertex_index": 1,
+      "bone_index": 0,
+      "output": 0.4
+    },
+    {
+      "label": "vertex-out-of-range",
+      "skin_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "skin_weights": [
+        0.5,
+        0.3,
+        0.1,
+        0.1
+      ],
+      "vertex_index": 5,
+      "bone_index": 0,
+      "output": 0
+    },
+    {
+      "label": "cancel-to-positive-zero",
+      "skin_indices": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "skin_weights": [
+        0.5,
+        -0.5,
+        0.2,
+        0.1
+      ],
+      "vertex_index": 0,
+      "bone_index": 0,
+      "output": 0
+    },
+    {
+      "label": "tiny-weights",
+      "skin_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "skin_weights": [
+        1e-8,
+        2e-8,
+        0,
+        0
+      ],
+      "vertex_index": 0,
+      "bone_index": 0,
+      "output": 1e-8
+    },
+    {
+      "label": "mirror-side-bone-index",
+      "skin_indices": [
+        3,
+        3,
+        0,
+        1
+      ],
+      "skin_weights": [
+        0.4,
+        0.2,
+        0.3,
+        0.1
+      ],
+      "vertex_index": 0,
+      "bone_index": 3,
+      "output": 0.6000000000000001
+    }
+  ],
+  "bone_name_at_intersection": [
+    {
+      "label": "nearest-corner-a",
+      "selectable": [
+        "bone_0",
+        "bone_1",
+        "bone_2"
+      ],
+      "positions": [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      "skin_indices": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "skin_weights": [
+        0.7,
+        0.2,
+        0.1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "face": {
+        "a": 0,
+        "b": 1,
+        "c": 2
+      },
+      "point": [
+        0.1,
+        0,
+        0
+      ],
+      "output": "bone_0"
+    },
+    {
+      "label": "nearest-corner-b",
+      "selectable": [
+        "bone_0",
+        "bone_1",
+        "bone_2"
+      ],
+      "positions": [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      "skin_indices": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "skin_weights": [
+        0.7,
+        0.2,
+        0.1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "face": {
+        "a": 0,
+        "b": 1,
+        "c": 2
+      },
+      "point": [
+        9,
+        0,
+        0
+      ],
+      "output": null
+    },
+    {
+      "label": "tie-corners-first-wins-a",
+      "selectable": [
+        "bone_0",
+        "bone_1",
+        "bone_2"
+      ],
+      "positions": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "skin_indices": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "skin_weights": [
+        0.5,
+        0.3,
+        0.2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "face": {
+        "a": 0,
+        "b": 1,
+        "c": 2
+      },
+      "point": [
+        1,
+        0,
+        0
+      ],
+      "output": "bone_0"
+    },
+    {
+      "label": "strongest-slot-not-first",
+      "selectable": [
+        "bone_0",
+        "bone_1",
+        "bone_2"
+      ],
+      "positions": [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      "skin_indices": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "skin_weights": [
+        0.1,
+        0.8,
+        0.05,
+        0.05,
+        0,
+        0,
+        0,
+        0
+      ],
+      "face": {
+        "a": 0,
+        "b": 1,
+        "c": 2
+      },
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "output": "bone_1"
+    },
+    {
+      "label": "zero-weight-skipped",
+      "selectable": [
+        "bone_0",
+        "bone_1"
+      ],
+      "positions": [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      "skin_indices": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "skin_weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "face": {
+        "a": 0,
+        "b": 1,
+        "c": 0
+      },
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "output": null
+    },
+    {
+      "label": "negative-weight-skipped",
+      "selectable": [
+        "bone_0",
+        "bone_1"
+      ],
+      "positions": [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      "skin_indices": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "skin_weights": [
+        -0.5,
+        -0.2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "face": {
+        "a": 0,
+        "b": 1,
+        "c": 0
+      },
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "output": null
+    },
+    {
+      "label": "signed-zero-weight-skipped",
+      "selectable": [
+        "bone_0",
+        "bone_1"
+      ],
+      "positions": [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      "skin_indices": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "skin_weights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "face": {
+        "a": 0,
+        "b": 1,
+        "c": 0
+      },
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "output": null
+    },
+    {
+      "label": "non-selectable-slot-skipped",
+      "selectable": [
+        "bone_0"
+      ],
+      "positions": [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      "skin_indices": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "skin_weights": [
+        0.2,
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "face": {
+        "a": 0,
+        "b": 1,
+        "c": 0
+      },
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "output": "bone_0"
+    },
+    {
+      "label": "undefined-bone-skipped",
+      "selectable": [
+        "bone_0",
+        "bone_1",
+        "bone_2"
+      ],
+      "positions": [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      "skin_indices": [
+        0,
+        99,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "skin_weights": [
+        0.3,
+        0.9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "face": {
+        "a": 0,
+        "b": 1,
+        "c": 0
+      },
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "output": "bone_0"
+    },
+    {
+      "label": "NaN-weight-slot",
+      "selectable": [
+        "bone_0",
+        "bone_1",
+        "bone_2"
+      ],
+      "positions": [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      "skin_indices": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "skin_weights": [
+        null,
+        0.3,
+        0.1,
+        0.1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "face": {
+        "a": 0,
+        "b": 1,
+        "c": 2
+      },
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "output": "bone_1"
+    },
+    {
+      "label": "face-c-nearest",
+      "selectable": [
+        "bone_0",
+        "bone_1",
+        "bone_2"
+      ],
+      "positions": [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      "skin_indices": [
+        0,
+        1,
+        2,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "skin_weights": [
+        0.1,
+        0.1,
+        0.1,
+        0.7,
+        0,
+        0,
+        0,
+        0
+      ],
+      "face": {
+        "a": 0,
+        "b": 1,
+        "c": 2
+      },
+      "point": [
+        0,
+        9,
+        0
+      ],
+      "output": null
+    },
+    {
+      "label": "missing-skinIndex-attr",
+      "output": "null"
+    },
+    {
+      "label": "null-face",
+      "output": "null"
+    },
+    {
+      "label": "non-skinnedmesh-object",
+      "output": "null"
+    }
+  ],
+  "write_weight_color": [
+    {
+      "label": "ramp-via-caller",
+      "weights": [
+        0,
+        -0.5,
+        -1,
+        0.25,
+        0.5,
+        0.75,
+        1,
+        1.5,
+        "NaN",
+        0.1,
+        0.9,
+        0.0001
+      ],
+      "alpha_expected": 0.9,
+      "output": [
+        {
+          "i": 0,
+          "r": 0,
+          "g": 0,
+          "b": 1,
+          "a": 0.9
+        },
+        {
+          "i": 1,
+          "r": 0,
+          "g": 0,
+          "b": 1,
+          "a": 0.9
+        },
+        {
+          "i": 2,
+          "r": 0,
+          "g": 0,
+          "b": 1,
+          "a": 0.9
+        },
+        {
+          "i": 3,
+          "r": 0,
+          "g": 1,
+          "b": 1,
+          "a": 0.9
+        },
+        {
+          "i": 4,
+          "r": 0,
+          "g": 1,
+          "b": 0,
+          "a": 0.9
+        },
+        {
+          "i": 5,
+          "r": 1,
+          "g": 1,
+          "b": 0,
+          "a": 0.9
+        },
+        {
+          "i": 6,
+          "r": 1,
+          "g": 0,
+          "b": 0,
+          "a": 0.9
+        },
+        {
+          "i": 7,
+          "r": 1,
+          "g": 0,
+          "b": 0,
+          "a": 0.9
+        },
+        {
+          "i": 8,
+          "r": 1,
+          "g": "NaN",
+          "b": 0,
+          "a": 0.9
+        },
+        {
+          "i": 9,
+          "r": 0,
+          "g": 0.4,
+          "b": 1,
+          "a": 0.9
+        },
+        {
+          "i": 10,
+          "r": 1,
+          "g": 0.3999999999999999,
+          "b": 0,
+          "a": 0.9
+        },
+        {
+          "i": 11,
+          "r": 0,
+          "g": 0.0004,
+          "b": 1,
+          "a": 0.9
+        }
+      ]
+    }
+  ]
+}

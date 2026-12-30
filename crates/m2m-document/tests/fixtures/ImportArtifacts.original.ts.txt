@@ -1,0 +1,116 @@
+import { sha256_bytes_hex } from '../animation-document/sha256'
+
+const MAX_BYTES = 16 * 1024 * 1024
+const MAX_CHUNK = 96 * 1024
+const TTL_MS = 5 * 60 * 1000
+
+interface ImportUpload {
+  id: string
+  session: string
+  file_name: string
+  sha256: string
+  state_token: string
+  bytes: Uint8Array
+  received: number
+  expires_at: number
+}
+
+function embedded_uris (value: unknown): boolean {
+  if (Array.isArray(value)) return value.every(embedded_uris)
+  if (value !== null && typeof value === 'object') {
+    return Object.entries(value).every(([key, child]) =>
+      (key !== 'uri' || (typeof child === 'string' && child.startsWith('data:'))) && embedded_uris(child))
+  }
+  return true
+}
+
+export function assert_contained_glb (bytes: Uint8Array, kind: 'model' | 'animation' = 'model'): void {
+  if (bytes.length < 20 || bytes.length > MAX_BYTES) throw new Error('BAD_REQUEST: invalid GLB size')
+  const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength)
+  if (view.getUint32(0, true) !== 0x46546c67 || view.getUint32(4, true) !== 2 ||
+      view.getUint32(8, true) !== bytes.length || view.getUint32(16, true) !== 0x4e4f534a) throw new Error('BAD_REQUEST: invalid GLB 2.0 header')
+  const length = view.getUint32(12, true)
+  if (length > 2 * 1024 * 1024 || length + 20 > bytes.length) throw new Error('BAD_REQUEST: invalid GLB JSON size')
+  let gltf: Record<string, unknown>
+  try {
+    gltf = JSON.parse(new TextDecoder().decode(bytes.subarray(20, 20 + length)))
+  } catch { throw new Error('BAD_REQUEST: invalid GLB JSON') }
+  const asset = gltf?.asset as { version?: string } | undefined
+  if (asset?.version !== '2.0' || (kind === 'model' ? !Array.isArray(gltf?.meshes) || gltf.meshes.length === 0 : !Array.isArray(gltf?.animations) || gltf.animations.length < 1 || gltf.animations.length > 8) || !embedded_uris(gltf)) {
+    throw new Error('BAD_REQUEST: only self-contained embedded GLB models are supported')
+  }
+}
+
+function valid_name (value: unknown): value is string {
+  return typeof value === 'string' && value.length <= 128 && value.length > 4 &&
+    !value.startsWith('.') && /^[a-zA-Z0-9._-]+\.glb$/i.test(value)
+}
+
+function valid_digest (value: unknown): value is string { return typeof value === 'string' && /^[a-f0-9]{64}$/.test(value) }
+
+/** Single bounded owner/session upload. Never exposed as an unrestricted path. */
+export class ImportArtifacts {
+  private upload: ImportUpload | null = null
+  private sequence = 0
+
+  constructor (private readonly kind: 'model' | 'animation' = 'model') {}
+
+  private prune (): void {
+    if (this.upload !== null && this.upload.expires_at <= Date.now()) this.upload = null
+  }
+
+  active (): boolean { this.prune(); return this.upload !== null }
+
+  begin (session: string, payload: Record<string, unknown>): Record<string, unknown> {
+    this.prune()
+    if (this.upload !== null) throw new Error('SESSION_CONFLICT: another model upload is active')
+    const { file_name, sha256, byte_len, expected_state_token } = payload
+    if (!valid_name(file_name) || !valid_digest(sha256) || !valid_digest(expected_state_token) ||
+        typeof byte_len !== 'number' || !Number.isSafeInteger(byte_len) || byte_len < 20 || byte_len > MAX_BYTES) throw new Error('BAD_REQUEST: invalid import metadata')
+    const id = `import-${Date.now().toString(36)}-${(++this.sequence).toString(36)}`
+    this.upload = { id, session, file_name, sha256, state_token: expected_state_token, bytes: new Uint8Array(byte_len), received: 0, expires_at: Date.now() + TTL_MS }
+    return { artifact_id: id, byte_len, next_offset: 0, max_chunk_bytes: MAX_CHUNK }
+  }
+
+  private require (session: string, id: unknown): ImportUpload {
+    this.prune()
+    const upload = this.upload
+    if (upload === null || upload.session !== session || upload.id !== id) throw new Error('SESSION_CONFLICT: import artifact is unavailable or belongs to another session')
+    return upload
+  }
+
+  append (session: string, payload: Record<string, unknown>): Record<string, unknown> {
+    const upload = this.require(session, payload.artifact_id)
+    if (payload.offset !== upload.received || typeof payload.bytes_base64 !== 'string' ||
+        payload.bytes_base64.length > Math.ceil(MAX_CHUNK / 3) * 4 ||
+        !/^[A-Za-z0-9+/]*={0,2}$/.test(payload.bytes_base64)) throw new Error('BAD_REQUEST: invalid import chunk')
+    let raw: string
+    try { raw = atob(payload.bytes_base64) } catch { throw new Error('BAD_REQUEST: invalid base64 import chunk') }
+    const expected = Math.min(MAX_CHUNK, upload.bytes.length - upload.received)
+    if (expected <= 0 || raw.length !== expected || btoa(raw) !== payload.bytes_base64) throw new Error('BAD_REQUEST: incorrect import chunk length')
+    for (let index = 0; index < raw.length; index++) upload.bytes[upload.received + index] = raw.charCodeAt(index)
+    upload.received += raw.length
+    return { artifact_id: upload.id, next_offset: upload.received, complete: upload.received === upload.bytes.length }
+  }
+
+  take (session: string, id: unknown): { file_name: string, state_token: string, bytes: ArrayBuffer, sha256: string } {
+    const upload = this.require(session, id)
+    if (upload.received !== upload.bytes.length) throw new Error('BAD_REQUEST: unfinished import upload')
+    // Drop the upload reference before parsing; no stale bytes remain reusable.
+    this.upload = null
+    if (sha256_bytes_hex(upload.bytes) !== upload.sha256) throw new Error('BAD_REQUEST: import SHA-256 mismatch')
+    assert_contained_glb(upload.bytes, this.kind)
+    return { file_name: upload.file_name, state_token: upload.state_token, bytes: upload.bytes.buffer as ArrayBuffer, sha256: upload.sha256 }
+  }
+
+  abort (session: string, id: unknown): boolean {
+    this.prune()
+    if (this.upload?.session !== session || this.upload.id !== id) return false
+    this.upload = null
+    return true
+  }
+
+  cancel_session (session?: string): void {
+    if (session === undefined || this.upload?.session === session) this.upload = null
+  }
+}

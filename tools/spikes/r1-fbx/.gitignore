@@ -1,0 +1,4 @@
+# R1 spike working artifacts — keep evidence, exclude third-party source and build output
+vendor/
+target/
+**/*.rs.bk

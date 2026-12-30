@@ -1,0 +1,55 @@
+{
+  "schema": "m2m-curated-humanoid-catalog/v1",
+  "source_manifest_sha256": "8923c433cc1aab1161e5fd6e62205144ace5e31af4213bd50c45dc28d98efa84",
+  "source_settings_sha256": "feda6165980a146d84e9b9ebd3209794f9fb53f3964195813ace3b83ee7743d5",
+  "restored": [
+    {
+      "manifest": {
+        "name": "sintel",
+        "file": "human/variations/sintel.glb",
+        "hash": "4279836f77e30189",
+        "source": "rig-variations/human-sintel.blend"
+      },
+      "settings": {
+        "name": "sintel",
+        "display_name": "Sintel",
+        "attribution": "Blender Studio",
+        "license": "CC-BY 4.0"
+      },
+      "original_settings": {
+        "name": "sintel",
+        "display_name": "Sintel",
+        "attribution": "Blender Studio",
+        "license": "CC-BY"
+      },
+      "model_sha256": "4279836f77e3018964382cb74f1b4b681c1b76fb5a54809219e32c9de99ae117",
+      "preview_sha256": "fc5301abd9205babaeb8ffc3f1399e64d0f2a9530b8ba6745f41e0614917a260",
+      "publication": "CC BY 4.0; redistribution requires attribution and modification notice"
+    },
+    {
+      "manifest": {
+        "name": "bunny",
+        "file": "human/variations/bunny.glb",
+        "hash": "149d8658c6b2acbd",
+        "source": "rig-variations/human-bunny.blend"
+      },
+      "settings": {
+        "name": "bunny",
+        "display_name": "Bunny",
+        "attribution": "Blender Studio",
+        "license": "CC-BY 4.0",
+        "expand_arms": -30
+      },
+      "original_settings": {
+        "name": "bunny",
+        "display_name": "Bunny",
+        "attribution": "Blender Studio",
+        "license": "CC-BY",
+        "expand_arms": -30
+      },
+      "model_sha256": "149d8658c6b2acbdee3d9031c1e8c9873f0ef099268253d822e31fb61e6bcf64",
+      "preview_sha256": "366c587f9b52f274ac813f3623fcb941bbc04828b795fac936a9741b0d6f6ecf",
+      "publication": "CC BY 4.0; redistribution requires attribution and modification notice"
+    }
+  ]
+}
