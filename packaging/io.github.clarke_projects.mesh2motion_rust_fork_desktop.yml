@@ -3,6 +3,9 @@ runtime: org.gnome.Platform
 runtime-version: '50'
 sdk: org.gnome.Sdk
 command: mesh2motion-rust-fork-desktop
+build-options:
+  strip: false
+  no-debuginfo: true
 # Network is off by default. Users may explicitly opt into the host
 # network namespace for the local-loopback MCP HTTP integration.
 finish-args:

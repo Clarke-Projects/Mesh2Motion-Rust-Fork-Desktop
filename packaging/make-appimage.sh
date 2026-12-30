@@ -38,6 +38,10 @@ export NO_STRIP=1
     --exclude-library 'libc.so*' --exclude-library 'ld-linux*'
 # linuxdeploy may patch native RUNPATH. Keep the original binary identity in
 # source-package-manifest; record final binary hashes in the final AppDir.
+# linuxdeploy creates an AppRun symlink to the main ELF. Never follow it
+# when writing the package launcher.
+if [[ -L "$APPDIR/AppRun" ]]; then unlink "$APPDIR/AppRun"; fi
+[[ ! -e "$APPDIR/AppRun" ]]
 cat > "$APPDIR/AppRun" <<'RUN'
 #!/bin/sh
 set -eu
@@ -50,11 +54,18 @@ fi
 exec "$HERE/usr/bin/mesh2motion-rust-fork-desktop" "$@"
 RUN
 chmod 0755 "$APPDIR/AppRun"
+# appimagetool normally adds this link at pack time. Materialize the exact
+# root icon link before the closure manifest.
+[[ -e "$APPDIR/$ID.png" ]]
+[[ -e "$APPDIR/.DirIcon" || -L "$APPDIR/.DirIcon" ]] || ln -s "$ID.png" "$APPDIR/.DirIcon"
+# The packer defaults to network URL validation. Validate exact metadata
+# offline ourselves, then disable only its redundant network check.
+appstreamcli validate --no-net "$APPDIR/usr/share/metainfo/$ID.metainfo.xml"
 # Verify final AppDir and write closure manifest before packing.
 python3 "$SELF/verify-appdir.py" "$APPDIR" "$PREFIX/package-manifest.json" "$WORK/appdir-manifest.json"
 STAGE=$(mktemp -d "$(dirname "$OUT")/.m2m-appimage.XXXXXX")
 trap 'rm -rf -- "$STAGE"' EXIT
-ARCH=x86_64 "$WORK/appimagetool/squashfs-root/AppRun" --runtime-file "$WORK/runtime-x86_64" "$APPDIR" "$STAGE/$(basename "$OUT")"
+ARCH=x86_64 "$WORK/appimagetool/squashfs-root/AppRun" --no-appstream --runtime-file "$WORK/runtime-x86_64" "$APPDIR" "$STAGE/$(basename "$OUT")"
 test -s "$STAGE/$(basename "$OUT")"
 chmod 0755 "$STAGE/$(basename "$OUT")"
 mkdir "$WORK/reextract"

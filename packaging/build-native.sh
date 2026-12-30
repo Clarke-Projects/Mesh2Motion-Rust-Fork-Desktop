@@ -13,8 +13,11 @@ export M2M_UI_REVISION="source-manifest-sha256:$(sha256sum "$MANIFEST" | cut -d"
 export CARGO_TARGET_DIR="$TARGET" CARGO_BUILD_JOBS=1 CARGO_NET_OFFLINE=true CARGO_INCREMENTAL=0
 # Use one encoded argument per remap, including paths containing spaces.
 # Release binaries must not expose the builder's absolute project paths.
-REG=$(realpath "${CARGO_HOME:-$HOME/.cargo}/registry")
-export CARGO_ENCODED_RUSTFLAGS="$(printf '%s\037%s\037%s\037%s' "--remap-path-prefix=$HOME=/home/build" "--remap-path-prefix=$SOURCE=/usr/src/mesh2motion" "--remap-path-prefix=$TARGET=/build/target" "--remap-path-prefix=$REG=/cargo/registry")"
+# Cargo passes registry source filenames through the logical Cargo-home
+# symlink, not only its canonical target. Remap both lexical identities.
+REG_LOGICAL="${CARGO_HOME:-$HOME/.cargo}/registry"
+REG=$(realpath "$REG_LOGICAL")
+export CARGO_ENCODED_RUSTFLAGS="$(printf '%s\037%s\037%s\037%s\037%s' "--remap-path-prefix=$HOME=/home/build" "--remap-path-prefix=$SOURCE=/usr/src/mesh2motion" "--remap-path-prefix=$TARGET=/build/target" "--remap-path-prefix=$REG=/cargo/registry" "--remap-path-prefix=$REG_LOGICAL=/cargo/registry")"
 unset RUSTFLAGS
 args=(--locked --offline --jobs 1)
 [[ "$PROFILE" == debug ]] || args+=(--release)
