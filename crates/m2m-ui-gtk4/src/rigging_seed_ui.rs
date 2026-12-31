@@ -32,7 +32,7 @@ enum Job {
     Preview(Draft, Vec<JointProposal>),
     Bind(Draft),
     ReturnEdit(Draft),
-    Export(Draft, PathBuf),
+    Export(Draft, PathBuf, Option<crate::file_access::FolderGrant>),
 }
 enum ResultKind {
     Draft(Draft, String),
@@ -94,9 +94,12 @@ fn work(job: Job) -> Result<ResultKind, String> {
                 "Returned to edited skeleton; explicit rebind required".into(),
             )
         }
-        Job::Export(d, path) => {
+        Job::Export(d, path, grant) => {
             let bytes = d.export_full_skin()?;
-            crate::full_glb_export::write_new_seed_glb(&path, &bytes)?;
+            match grant.as_ref() {
+                Some(grant) => crate::full_glb_export::write_new_seed_glb_scoped(&path, &bytes, Some(grant))?,
+                None => crate::full_glb_export::write_new_seed_glb(&path, &bytes)?,
+            }
             ResultKind::Saved(format!("Saved independent GLB: {}", path.display()))
         }
     };
@@ -586,6 +589,7 @@ pub(super) fn present(
                 return;
             };
             a.borrow_mut().chooser = true;
+            let generation = a.borrow().generation;
             let dialog = gtk::FileChooserDialog::new(
                 Some("Choose authored GLB/glTF and companions"),
                 Some(&window),
@@ -611,24 +615,23 @@ pub(super) fn present(
             }
             dialog.add_filter(&filter);
             let (a, t, s) = (a.clone(), t.clone(), s.clone());
-            let keep = Rc::new(RefCell::new(Some(dialog.clone())));
-            dialog.connect_response(move |d, r| {
+            let guard = a.clone();
+            let owner = window.downgrade();
+            let status = s.clone();
+            crate::file_access::Browser::in_process(dialog).run(&status, move || {
+                let state = guard.borrow();
+                owner.upgrade().is_some_and(|w| w.is_mapped())
+                    && state.chooser && !state.pending && state.stage.is_none()
+                    && state.current.is_none() && state.generation == generation
+            }, move |selection| {
                 a.borrow_mut().chooser = false;
-                if r == gtk::ResponseType::Accept {
-                    let files = d.files();
-                    let paths = (0..files.n_items())
-                        .map(|i| files.item(i)?.downcast::<gtk::gio::File>().ok()?.path())
-                        .collect::<Option<Vec<_>>>();
-                    if let Some(p) = paths.filter(|p| !p.is_empty()) {
-                        queue(&a, &t, Job::Import(p), &s);
-                    } else {
-                        s.set_text("Choose local model files");
+                if let Some(selection) = selection {
+                    match selection.paths() {
+                        Ok(paths) => queue(&a, &t, Job::Import(paths), &s),
+                        Err(e) => s.set_text(&e),
                     }
                 }
-                d.close();
-                keep.borrow_mut().take();
             });
-            dialog.present();
         });
     }
     for (b, mode, values) in [
@@ -783,6 +786,7 @@ pub(super) fn present(
                 return;
             };
             a.borrow_mut().chooser = true;
+            let generation = a.borrow().generation;
             let dlg = gtk::FileChooserDialog::new(
                 Some("Export independent seed GLB (new file only)"),
                 Some(&w),
@@ -799,20 +803,25 @@ pub(super) fn present(
             f.add_pattern("*.glb");
             dlg.add_filter(&f);
             let (a, t, s) = (a.clone(), t.clone(), s.clone());
-            let keep = Rc::new(RefCell::new(Some(dlg.clone())));
-            dlg.connect_response(move |dlg, r| {
+            let guard = a.clone();
+            let owner = w.downgrade();
+            let status = s.clone();
+            let exact = d.clone();
+            crate::file_access::Browser::in_process(dlg).run(&status, move || {
+                let state = guard.borrow();
+                owner.upgrade().is_some_and(|w| w.is_mapped())
+                    && state.chooser && !state.pending && state.stage.is_none()
+                    && state.generation == generation
+                    && state.current.as_ref().is_some_and(|v| Arc::ptr_eq(v, &exact))
+            }, move |selection| {
                 a.borrow_mut().chooser = false;
-                if r == gtk::ResponseType::Accept {
-                    if let Some(p) = dlg.file().and_then(|f| f.path()) {
-                        queue(&a, &t, Job::Export(d.clone(), p), &s);
-                    } else {
-                        s.set_text("Choose local export filename");
+                if let Some(selection) = selection {
+                    match selection.path() {
+                        Ok(path) => queue(&a, &t, Job::Export(d, path, selection.grant()), &s),
+                        Err(e) => s.set_text(&e),
                     }
                 }
-                dlg.close();
-                keep.borrow_mut().take();
             });
-            dlg.present();
         });
     }
     {

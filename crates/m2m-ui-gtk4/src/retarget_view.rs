@@ -3608,7 +3608,7 @@ pub fn build(
     let a = state.clone();
     let st = status.clone();
     export_original.connect_clicked(move |b| {
-        let (bytes, ordinary) = {
+        let (bytes, ordinary, job, revision) = {
             let mut s = a.borrow_mut();
             if s.pending || s.dialog_open || s.listing_active {
                 return;
@@ -3632,7 +3632,7 @@ pub fn build(
             s.dialog_open = true;
             s.playing = false;
             s.clock = Instant::now();
-            (bytes, ordinary)
+            (bytes, ordinary, s.job, s.revision)
         };
         let dlg = gtk::FileChooserDialog::new(
             Some(if ordinary {
@@ -3664,29 +3664,22 @@ pub fn build(
         }
         let st = st.clone();
         let a = a.clone();
-        let keep = Rc::new(RefCell::new(Some(dlg.clone())));
-        dlg.connect_response(move |d, r| {
-            if r == gtk::ResponseType::Accept {
-                if let Some(path) = d.file().and_then(|f| f.path()) {
-                    crate::full_glb_export::save_async_from_chooser(
-                        d,
-                        d.transient_for(),
-                        path,
-                        bytes.clone(),
-                        true,
-                        st.clone(),
-                    );
-                } else {
-                    st.set_text("No original animation export destination");
-                }
+        let guard = a.clone();
+        let button = b.downgrade();
+        let status = st.clone();
+        crate::file_access::Browser::in_process(dlg).run(&status, move || {
+            let state = guard.borrow();
+            button.upgrade().is_some_and(|b| b.is_mapped())
+                && state.dialog_open && !state.pending && !state.listing_active
+                && state.owner.is_some() && state.job == job && state.revision == revision
+        }, move |selection| {
+            a.borrow_mut().dialog_open = false;
+            if let Some(selection) = selection {
+                crate::full_glb_export::save_async_selection(&selection, bytes, true, st.clone());
             } else {
                 st.set_text("Original animation export cancelled");
             }
-            a.borrow_mut().dialog_open = false;
-            d.close();
-            keep.borrow_mut().take();
         });
-        dlg.present();
     });
     let aut = button("Auto-Map + review", "tool-btn");
     aut.set_sensitive(false);
@@ -3912,6 +3905,7 @@ pub fn build(
         }
         a.borrow_mut().dialog_open = true;
         let family = chosen_source.borrow().family;
+        let (job, revision) = { let s = a.borrow(); (s.job, s.revision) };
         let dlg = gtk::FileChooserDialog::new(
             Some("Choose one rigged model and any required companion resources"),
             b.root().and_downcast::<gtk::Window>().as_ref(),
@@ -3939,16 +3933,21 @@ pub fn build(
         let sender = sender.clone();
         let a = a.clone();
         let st = st.clone();
-        let keep = Rc::new(RefCell::new(Some(dlg.clone())));
-        dlg.connect_response(move |d, r| {
+        let guard = a.clone();
+        let source = chosen_source.clone();
+        let button = b.downgrade();
+        let status = st.clone();
+        crate::file_access::Browser::in_process(dlg).run(&status, move || {
+            let state = guard.borrow();
+            button.upgrade().is_some_and(|b| b.is_mapped())
+                && state.dialog_open && !state.pending
+                && state.job == job && state.revision == revision
+                && source.borrow().family == family
+        }, move |selection| {
             a.borrow_mut().dialog_open = false;
-            if r == gtk::ResponseType::Accept {
-                let files = d.files();
-                let paths = (0..files.n_items())
-                    .map(|i| files.item(i)?.downcast::<gtk::gio::File>().ok()?.path())
-                    .collect::<Option<Vec<_>>>();
-                match paths {
-                    Some(paths) if !paths.is_empty() => {
+            if let Some(selection) = selection {
+                match selection.paths() {
+                    Ok(paths) if !paths.is_empty() => {
                         let mut state = a.borrow_mut();
                         state.last_import_dir = paths[0].parent().map(PathBuf::from);
                         let job = state.job.wrapping_add(1);
@@ -3959,13 +3958,11 @@ pub fn build(
                             st.set_text("Import worker busy; retry");
                         }
                     }
-                    _ => st.set_text("Choose local model files and companion resources"),
+                    Ok(_) => st.set_text("Choose local model files and companion resources"),
+                    Err(e) => st.set_text(&e),
                 }
             }
-            d.close();
-            keep.borrow_mut().take();
         });
-        dlg.present();
     });
     let drop_target = gtk::DropTargetAsync::new(
         Some(gdk::ContentFormats::new(&["text/uri-list"])),
@@ -3981,7 +3978,9 @@ pub fn build(
             return false;
         }
         let family = chosen_source.borrow().family;
+        let source = chosen_source.clone();
         a.borrow_mut().dialog_open = true;
+        let (expected_job, expected_revision) = { let s = a.borrow(); (s.job, s.revision) };
         let a = a.clone();
         let sender = sender.clone();
         let st = st.clone();
@@ -4006,12 +4005,17 @@ pub fn build(
                     }
                     bytes.extend_from_slice(part.as_ref());
                 }
-                crate::rigging_view::parse_model_drop(&bytes)
+                crate::rigging_view::parse_model_drop(&bytes).and_then(crate::file_access::checked_model_drop)
             }
             .await;
             let mut s = a.borrow_mut();
             s.dialog_open = false;
             let accepted = result.and_then(|paths| {
+                if crate::file_access::flatpak()
+                    && (s.job != expected_job || s.revision != expected_revision || source.borrow().family != family)
+                {
+                    return Err("Model context changed during drop; retry the operation".into());
+                }
                 s.last_import_dir = paths[0].parent().map(PathBuf::from);
                 let job = s.job.wrapping_add(1);
                 sender
@@ -4376,31 +4380,32 @@ pub fn build(
                 dlg.set_current_name("rig-mapping.json");
             }
             pane.state.borrow_mut().dialog_open = true;
-            let keep = Rc::new(RefCell::new(Some(dlg.clone())));
             let p = pane.clone();
-            dlg.connect_response(move |d, r| {
+            let guard = p.state.clone();
+            let owner = button.downgrade();
+            let status = p.status.clone();
+            crate::file_access::Browser::in_process(dlg).run(&status, move || {
+                let s = guard.borrow();
+                owner.upgrade().is_some_and(|b| b.is_mapped())
+                    && s.dialog_open && !s.pending && !s.listing_active
+                    && s.job == job && s.revision == revision && s.owner.is_some()
+            }, move |selection| {
                 let mut s = p.state.borrow_mut();
-                let current = s.job == job
-                    && s.revision == revision
-                    && s.owner.is_some()
-                    && !s.pending
-                    && !s.listing_active;
+                let current = s.job == job && s.revision == revision
+                    && s.owner.is_some() && !s.pending && !s.listing_active;
                 s.dialog_open = false;
-                let outcome = if r != gtk::ResponseType::Accept {
-                    Ok("Mapping profile cancelled")
-                } else if !current {
-                    Err("Mapping changed; reopen the profile chooser".to_string())
-                } else if let Some(path) = d.file().and_then(|f| f.path()) {
-                    if let Some(bytes) = &bytes {
-                        crate::retarget::write_mapping_profile(&path, bytes)
-                            .map(|_| "Mapping profile saved")
-                    } else {
-                        crate::retarget::read_mapping_profile(&path)
-                            .and_then(|data| s.edit_mapping(MappingEdit::LoadProfile(&data)))
-                            .map(|_| "Mapping profile restored")
-                    }
-                } else {
-                    Err("Choose a local mapping profile file".to_string())
+                let outcome = match selection {
+                    None => Ok("Mapping profile cancelled"),
+                    Some(_) if !current => Err("Mapping changed; reopen the profile chooser".to_string()),
+                    Some(selection) => selection.path().and_then(|path| {
+                        if let Some(bytes) = &bytes {
+                            crate::retarget::write_mapping_profile(&path, bytes).map(|_| "Mapping profile saved")
+                        } else {
+                            crate::retarget::read_mapping_profile(&path)
+                                .and_then(|data| s.edit_mapping(MappingEdit::LoadProfile(&data)))
+                                .map(|_| "Mapping profile restored")
+                        }
+                    }),
                 };
                 drop(s);
                 match outcome {
@@ -4408,10 +4413,7 @@ pub fn build(
                     Err(e) => p.status.set_text(&e),
                 }
                 p.refresh();
-                d.close();
-                keep.borrow_mut().take();
             });
-            dlg.present();
         });
     }
     let weak = Rc::downgrade(&mapping);
@@ -4629,81 +4631,74 @@ pub fn build(
             let state = l.state.clone();
             let sender = l.sender.clone();
             let status = l.status.clone();
-            let keep = Rc::new(RefCell::new(Some(dlg.clone())));
-            dlg.connect_response(move |d, response| {
+            let (expected_job, revision) = { let s = state.borrow(); (s.job, s.revision) };
+            let guard = state.clone();
+            let button = b.downgrade();
+            let worker_button = button.clone();
+            let message = status.clone();
+            crate::file_access::Browser::in_process(dlg).run(&message, move || {
+                let s = guard.borrow();
+                button.upgrade().is_some_and(|b| b.is_mapped())
+                    && s.dialog_open && !s.pending && s.listing_active
+                    && s.owner.is_some() && s.job == expected_job && s.revision == revision
+            }, move |selection| {
                 state.borrow_mut().dialog_open = false;
-                if response != gtk::ResponseType::Accept {
-                    d.close();
-                    keep.borrow_mut().take();
+                let Some(selection) = selection else { return; };
+                if let Err(e) = selection.path() {
+                    status.set_text(&e);
                     return;
                 }
-                let Some(path) = d.file().and_then(|f| f.path()) else {
-                    d.close();
-                    keep.borrow_mut().take();
-                    return;
-                };
                 let native_fbx =
-                    d.filter().and_then(|f| f.name()).as_deref() == Some("FBX (source skin)");
+                    selection.filter_name() == Some("FBX (source skin)");
                 if native_fbx && mixamo {
                     status.set_text("Source-skin FBX requires original bone naming");
-                    d.close();
-                    keep.borrow_mut().take();
                     return;
                 }
                 let job = {
                     let mut s = state.borrow_mut();
-                    match s.start_export(&sender, indices.clone(), true, mixamo, native_fbx, None) {
+                    match s.start_export(&sender, indices, true, mixamo, native_fbx, None) {
                         Ok(job) => {
                             s.dialog_open = true;
                             job
                         }
                         Err(e) => {
                             status.set_text(&e);
-                            d.close();
-                            keep.borrow_mut().take();
                             return;
                         }
                     }
                 };
                 status.set_text("Preparing selected retargeted animations…");
-                let state = state.clone();
-                let status = status.clone();
-                let dlg = d.clone();
                 glib::timeout_add_local(std::time::Duration::from_millis(50), move || {
                     let result = {
                         let mut s = state.borrow_mut();
                         if s.job != job {
-                            s.dialog_open = false;
-                            dlg.close();
                             return glib::ControlFlow::Break;
                         }
                         if s.pending {
                             return glib::ControlFlow::Continue;
                         }
                         s.dialog_open = false;
-                        s.export_result
-                            .take()
-                            .unwrap_or_else(|| Err("Retarget export ended without receipt".into()))
+                        let result = s.export_result.take()
+                            .unwrap_or_else(|| Err("Retarget export ended without receipt".into()));
+                        if selection.grant().is_some()
+                            && (s.revision != revision || !s.listing_active || s.owner.is_none()
+                                || !worker_button.upgrade().is_some_and(|b| b.is_mapped()))
+                        {
+                            status.set_text("Retarget changed during export; prepared bytes discarded");
+                            return glib::ControlFlow::Break;
+                        }
+                        result
                     };
                     match result {
-                        Ok(bytes) => crate::full_glb_export::save_async_from_chooser(
-                            &dlg,
-                            dlg.transient_for(),
-                            path.clone(),
-                            bytes,
-                            true,
-                            status.clone(),
-                        ),
+                        Ok(bytes) => crate::full_glb_export::save_async_selection(&selection, bytes, true, status.clone()),
                         Err(e) => status.set_text(&e),
                     }
-                    dlg.close();
                     glib::ControlFlow::Break
                 });
-                keep.borrow_mut().take();
             });
-            dlg.present();
             return;
         }
+        let revision = l.state.borrow().revision;
         let job = {
             let mut s = l.state.borrow_mut();
             if mixamo
@@ -4776,29 +4771,22 @@ pub fn build(
                     }
                     let st = st.clone();
                     let a = a.clone();
-                    let keep = Rc::new(RefCell::new(Some(dlg.clone())));
-                    dlg.connect_response(move |d, r| {
-                        if r == gtk::ResponseType::Accept {
-                            if let Some(path) = d.file().and_then(|f| f.path()) {
-                                crate::full_glb_export::save_async_from_chooser(
-                                    d,
-                                    d.transient_for(),
-                                    path,
-                                    bytes.clone(),
-                                    full,
-                                    st.clone(),
-                                );
-                            } else {
-                                st.set_text("No export destination selected");
-                            }
+                    let guard = a.clone();
+                    let owner = b.downgrade();
+                    let status = st.clone();
+                    crate::file_access::Browser::in_process(dlg).run(&status, move || {
+                        let s = guard.borrow();
+                        owner.upgrade().is_some_and(|b| b.is_mapped())
+                            && s.dialog_open && !s.pending && s.listing_active
+                            && s.owner.is_some() && s.job == job && s.revision == revision
+                    }, move |selection| {
+                        a.borrow_mut().dialog_open = false;
+                        if let Some(selection) = selection {
+                            crate::full_glb_export::save_async_selection(&selection, bytes, full, st.clone());
                         } else {
                             st.set_text("Retarget export cancelled");
                         }
-                        a.borrow_mut().dialog_open = false;
-                        d.close();
-                        keep.borrow_mut().take();
                     });
-                    dlg.present();
                 }
                 Err(e) => {
                     a.borrow_mut().dialog_open = false;

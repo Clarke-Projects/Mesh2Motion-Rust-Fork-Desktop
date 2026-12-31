@@ -1548,62 +1548,63 @@ pub fn build(
             export_notice(parent.as_ref(), &st, Err(e.to_string()), "");
             return;
         }
-        let snapshot = {
+        let (snapshot, revision) = {
             let s = a.borrow();
             if !s.ready() || observe.interacting("Remix") {
                 return;
             }
             let Some(c) = &s.result else { return };
-            NativeRemix {
+            (NativeRemix {
                 name: c.result.name.clone(),
                 duration: c.result.duration,
                 bytes: c.result.bytes.clone(),
                 model: c.result.model.clone(),
-            }
+            }, s.revision)
         };
         let name = clean_export_name(&snapshot.name);
-        let dlg = gtk::FileChooserNative::new(
-            Some("Export Remix animation"),
+        let dlg = crate::file_access::Browser::native(
+            "Export Remix animation",
             parent.as_ref(),
             gtk::FileChooserAction::Save,
-            Some("Save"),
-            Some("Cancel"),
+            "Save",
+            "Cancel",
         );
-        dlg.set_current_name(&format!("{name}.{}", selected.extension()));
+        dlg.chooser().set_current_name(&format!("{name}.{}", selected.extension()));
         let filter = gtk::FileFilter::new();
         filter.set_name(Some(selected.filter_name()));
         filter.add_pattern(&format!("*.{}", selected.extension()));
-        dlg.add_filter(&filter);
-        dlg.set_filter(&filter);
+        dlg.chooser().add_filter(&filter);
+        dlg.chooser().set_filter(&filter);
         // Keep installed is_exporting semantics across chooser AND native worker.
         busy.set(true);
         b.set_sensitive(false);
         let st = st.clone();
         let busy = busy.clone();
-        let keep = Rc::new(RefCell::new(Some(dlg.clone())));
-        let snapshot = Rc::new(RefCell::new(Some(snapshot)));
-        dlg.connect_response(move |d, r| {
-            let path = if r == gtk::ResponseType::Accept {
-                d.file().and_then(|f| f.path())
-            } else {
-                None
+        let guard = a.clone();
+        let owner = b.downgrade();
+        let status = st.clone();
+        dlg.run(&status, move || {
+            let s = guard.borrow();
+            owner.upgrade().is_some_and(|b| b.is_mapped()) && !s.dirty && !s.pending_commit
+                && s.result.is_some() && s.revision == revision
+        }, move |selection| {
+            let Some(selection) = selection else { busy.set(false); return; };
+            let parent = selection.parent();
+            let path = match selection.path() {
+                Ok(path) => path,
+                Err(e) => {
+                    busy.set(false);
+                    export_notice(parent.as_ref(), &st, Err(e), "");
+                    return;
+                }
             };
-            let parent = d.transient_for();
-            d.destroy();
-            keep.borrow_mut().take();
-            let Some(path) = path else {
-                busy.set(false);
-                return;
-            };
+            let grant = selection.grant();
             if let Err(e) = selected.validate_path(&path) {
                 busy.set(false);
                 export_notice(parent.as_ref(), &st, Err(e.to_string()), "");
                 return;
             }
-            let Some(snapshot) = snapshot.borrow_mut().take() else {
-                busy.set(false);
-                return;
-            };
+
             let clip_name = name.clone();
             let filename = path
                 .file_name()
@@ -1621,10 +1622,8 @@ pub fn build(
                         Some(&clip_name),
                     )
                     .and_then(|bytes| {
-                        crate::full_glb_export::write_selected_with_preset(
-                            &path,
-                            &bytes,
-                            selected.preset(),
+                        crate::full_glb_export::write_selected_scoped(
+                            &path, &bytes, selected.preset(), grant.as_ref(),
                         )
                     });
                     let _ = tx.send(result);
@@ -1652,7 +1651,6 @@ pub fn build(
                 glib::ControlFlow::Break
             });
         });
-        dlg.show();
     });
     let a = state.clone();
     let observe = observations.clone();

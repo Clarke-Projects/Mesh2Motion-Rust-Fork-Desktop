@@ -2282,6 +2282,10 @@ pub fn build(
         }
         a.borrow_mut().dialog_open = true;
         let geometry_only = rerig_choice.is_active();
+        let (job, revision, family) = {
+            let state = a.borrow();
+            (state.job, state.revision, state.family)
+        };
         // In-process GTK browser, not a portal on a different/private D-Bus.
         let dlg = gtk::FileChooserDialog::new(
             Some("Choose one model and any required companion resources"),
@@ -2325,37 +2329,33 @@ pub fn build(
         let a = a.clone();
         let sender = sender.clone();
         let st = st.clone();
-        let keep = Rc::new(RefCell::new(Some(dlg.clone())));
-        dlg.connect_response(move |d, r| {
+        let guard = a.clone();
+        let button = b.downgrade();
+        let status = st.clone();
+        crate::file_access::Browser::in_process(dlg).run(&status, move || {
+            let state = guard.borrow();
+            button.upgrade().is_some_and(|b| b.is_mapped())
+                && state.dialog_open && !state.pending && state.rollback.is_none()
+                && state.job == job && state.revision == revision && state.family == family
+        }, move |selection| {
             let mut s = a.borrow_mut();
             s.dialog_open = false;
-            if r == gtk::ResponseType::Accept {
-                let files = d.files();
-                let paths = (0..files.n_items())
-                    .map(|i| files.item(i)?.downcast::<gtk::gio::File>().ok()?.path())
-                    .collect::<Option<Vec<_>>>();
-                match paths {
-                    Some(paths) if !paths.is_empty() => {
+            if let Some(selection) = selection {
+                match selection.paths() {
+                    Ok(paths) if !paths.is_empty() => {
                         s.last_import_dir = paths[0].parent().map(PathBuf::from);
                         let family = s.family;
                         if let Err(e) = s.queue(
-                            &sender,
-                            WorkKind::Import(paths, family, geometry_only),
-                            false,
+                            &sender, WorkKind::Import(paths, family, geometry_only), false,
                         ) {
                             st.set_text(&e);
                         }
                     }
-                    _ => st.set_text(
-                        "Choose local files; remote or empty selections are not supported",
-                    ),
+                    Ok(_) => st.set_text("Choose local model and companion files"),
+                    Err(e) => st.set_text(&e),
                 }
             }
-            drop(s);
-            d.close();
-            keep.borrow_mut().take();
         });
-        dlg.present();
     });
     // Dolphin and other native file managers publish the standard URI list.
     // Use the identical local path/companion validation and staged worker as
@@ -2379,6 +2379,7 @@ pub fn build(
         }
         a.borrow_mut().dialog_open = true;
         let geometry_only = rerig_drop.is_active();
+        let (expected_job, expected_revision) = { let s = a.borrow(); (s.job, s.revision) };
         let a = a.clone();
         let sender = sender.clone();
         let st = st.clone();
@@ -2403,12 +2404,17 @@ pub fn build(
                     }
                     bytes.extend_from_slice(part.as_ref());
                 }
-                parse_model_drop(&bytes)
+                parse_model_drop(&bytes).and_then(crate::file_access::checked_model_drop)
             }
             .await;
             let mut s = a.borrow_mut();
             s.dialog_open = false;
             let accepted = result.and_then(|paths| {
+                if crate::file_access::flatpak()
+                    && (s.job != expected_job || s.revision != expected_revision)
+                {
+                    return Err("Model context changed during drop; retry the operation".into());
+                }
                 s.last_import_dir = paths[0].parent().map(PathBuf::from);
                 let family = s.family;
                 s.queue(
@@ -3537,7 +3543,7 @@ pub fn build(
     let a = state.clone();
     let st = status.clone();
     save.connect_clicked(move |b| {
-        let (bytes,branch_export) = {
+        let (bytes,branch_export,job,revision) = {
             let mut s = a.borrow_mut();
             if s.pending || s.dialog_open || s.rollback.is_some() || s.pointer_edit {
                 return;
@@ -3550,7 +3556,7 @@ pub fn build(
             match result {
                 Ok(bytes) => {
                     s.dialog_open = true;
-                    (bytes,branch_export)
+                    (bytes,branch_export,s.job,s.revision)
                 }
                 Err(e) => {
                     st.set_text(&e);
@@ -3588,32 +3594,28 @@ pub fn build(
         if !branch_export {crate::full_glb_export::configure_formats(&dlg, true);}
         let a = a.clone();
         let st = st.clone();
-        let keep = Rc::new(RefCell::new(Some(dlg.clone())));
-        dlg.connect_response(move |d, r| {
+        let guard = a.clone();
+        let button = b.downgrade();
+        let status = st.clone();
+        crate::file_access::Browser::in_process(dlg).run(&status, move || {
+            let state = guard.borrow();
+            button.upgrade().is_some_and(|b| b.is_mapped())
+                && state.dialog_open && !state.pending && state.rollback.is_none()
+                && state.job == job && state.revision == revision
+        }, move |selection| {
             a.borrow_mut().dialog_open = false;
-            if r == gtk::ResponseType::Accept {
-                if let Some(path) = d.file().and_then(|f| f.path()) {
-                    if branch_export {
-                        match crate::full_glb_export::write_new_seed_glb(&path,&bytes) {
-                            Ok(())=>st.set_text("Saved independent reviewed branch GLB"),
-                            Err(e)=>st.set_text(&e),
-                        }
-                    } else {crate::full_glb_export::save_async_from_chooser(
-                        d,
-                        parent.clone(),
-                        path,
-                        bytes.clone(),
-                        true,
-                        st.clone(),
-                    );}
+            if let Some(selection) = selection {
+                if branch_export {
+                    match selection.path().and_then(|path|
+                        crate::full_glb_export::write_new_seed_glb_scoped(&path,&bytes,selection.grant().as_ref())) {
+                        Ok(()) => st.set_text("Saved independent reviewed branch GLB"),
+                        Err(e) => st.set_text(&e),
+                    }
                 } else {
-                    st.set_text("Choose a local export path");
+                    crate::full_glb_export::save_async_selection(&selection, bytes, true, st.clone());
                 }
             }
-            d.close();
-            keep.borrow_mut().take();
         });
-        dlg.present();
     });
     let worker = ViewportWorker::spawn_editor(EditorFrameSource::StaticPrepared);
     let a = state.clone();

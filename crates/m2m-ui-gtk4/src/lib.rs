@@ -39,6 +39,7 @@ pub mod animation_ingress;
 pub mod display_adjustment;
 pub mod display_export;
 pub mod fbx_export;
+mod file_access;
 pub mod full_glb_export;
 pub mod gltf_ingress;
 mod morph_surface;

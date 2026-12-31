@@ -1091,7 +1091,7 @@ impl ExploreView {
             if busy.get() {
                 return;
             }
-            let (family, variant, generation, model) = {
+            let (family, variant, generation, model, library_revision) = {
                 let s = a.borrow();
                 let model = match s.model_path() {
                     Ok(p) => p,
@@ -1100,16 +1100,16 @@ impl ExploreView {
                         return;
                     }
                 };
-                (s.family, s.variant.clone(), s.generation, model)
+                (s.family, s.variant.clone(), s.generation, model, s.library_revision)
             };
-            let dlg = gtk::FileChooserNative::new(
-                Some("Import animation source and explicit companion resources"),
+            let dlg = crate::file_access::Browser::native(
+                "Import animation source and explicit companion resources",
                 b.root().and_downcast::<gtk::Window>().as_ref(),
                 gtk::FileChooserAction::Open,
-                Some("Import"),
-                Some("Cancel"),
+                "Import",
+                "Cancel",
             );
-            dlg.set_select_multiple(true);
+            dlg.chooser().set_select_multiple(true);
             let f = gtk::FileFilter::new();
             f.set_name(Some("Animation sources and companion resources"));
             for p in [
@@ -1118,24 +1118,43 @@ impl ExploreView {
             ] {
                 f.add_pattern(p);
             }
-            dlg.add_filter(&f);
+            dlg.chooser().add_filter(&f);
             let all = gtk::FileFilter::new();
             all.set_name(Some("All files"));
             all.add_pattern("*");
-            dlg.add_filter(&all);
+            dlg.chooser().add_filter(&all);
             let a = a.clone();
             let l = l.clone();
             let c = c.clone();
             let st = st.clone();
             let busy = busy.clone();
             let button = b.downgrade();
-            let keep = Rc::new(RefCell::new(Some(dlg.clone())));
-            dlg.connect_response(move |d, r| {
-                if r == gtk::ResponseType::Accept {
-                    let files = d.files();
-                    let paths = (0..files.n_items())
-                        .filter_map(|i| files.item(i)?.downcast::<gtk::gio::File>().ok()?.path())
-                        .collect::<Vec<_>>();
+            let guard = a.clone();
+            let guard_variant = variant.clone();
+            let owner = button.clone();
+            let scoped = crate::file_access::flatpak();
+            if scoped {
+                busy.set(true);
+                b.set_sensitive(false);
+            }
+            let message = st.clone();
+            dlg.run(&message, move || {
+                let s = guard.borrow();
+                owner.upgrade().is_some_and(|b| b.is_mapped())
+                    && s.family == family && s.variant == guard_variant
+                    && s.library_revision == library_revision
+            }, move |selection| {
+                if let Some(selection) = selection {
+                    let paths = match selection.paths() {
+                        Ok(paths) => paths,
+                        Err(e) => {
+                            busy.set(false);
+                            if let Some(b) = button.upgrade() { b.set_sensitive(true); }
+                            st.set_text(&e);
+                            return;
+                        }
+                    };
+                    let grant = selection.grant();
                     if !paths.is_empty() {
                         busy.set(true);
                         if let Some(b) = button.upgrade() {
@@ -1146,10 +1165,14 @@ impl ExploreView {
                         let result = std::thread::Builder::new()
                             .name("m2m-native-animation-import".into())
                             .spawn(move || {
-                                let result =
+                                let checked = match grant {
+                                    Some(grant) => grant.inputs(&paths),
+                                    None => Ok(paths),
+                                };
+                                let result = checked.and_then(|paths|
                                     crate::display_export::bounded(&model).and_then(|bytes| {
                                         crate::animation_ingress::load(&paths, &bytes, family.key())
-                                    });
+                                    }));
                                 let _ = tx.send(result);
                             });
                         if let Err(e) = result {
@@ -1185,7 +1208,9 @@ impl ExploreView {
                                     match result {
                                         Ok(rows) => {
                                             let mut state = a.borrow_mut();
-                                            if state.family != family || state.variant != variant {
+                                            if state.family != family || state.variant != variant
+                                                || (scoped && (state.library_revision != library_revision
+                                                    || !button.upgrade().is_some_and(|b| b.is_mapped()))) {
                                                 st.set_text("Source rig changed: import cancelled");
                                                 return glib::ControlFlow::Break;
                                             }
@@ -1243,12 +1268,15 @@ impl ExploreView {
                                 },
                             );
                         }
+                    } else {
+                        busy.set(false);
+                        if let Some(b) = button.upgrade() { b.set_sensitive(true); }
                     }
+                } else if scoped {
+                    busy.set(false);
+                    if let Some(b) = button.upgrade() { b.set_sensitive(true); }
                 }
-                d.destroy();
-                keep.borrow_mut().take();
             });
-            dlg.show();
         });
         let download = button("Download", "btn-primary");
         download.set_hexpand(true);
@@ -1264,7 +1292,7 @@ impl ExploreView {
             if busy.get() {
                 return;
             }
-            let (model, family, clips, props) = {
+            let (model, family, clips, props, authority) = {
                 let s = a.borrow();
                 if s.prior_props.is_some() {
                     st.set_text("Wait for actual prop attachment before exporting");
@@ -1302,7 +1330,8 @@ impl ExploreView {
                         )
                     })
                     .collect::<Vec<_>>();
-                (model, s.family.key().to_owned(), clips, s.props.clone())
+                (model, s.family.key().to_owned(), clips, s.props.clone(),
+                    (s.family, s.variant.clone(), s.library_revision, s.selected.clone(), s.props.clone()))
             };
             if clips.is_empty() {
                 return;
@@ -1340,41 +1369,41 @@ impl ExploreView {
             let st = st.clone();
             let busy = busy.clone();
             let b = b.downgrade();
+            let guard = a.clone();
             glib::timeout_add_local(std::time::Duration::from_millis(50), move || {
                 let Some(b) = b.upgrade() else {
+                    busy.set(false);
                     return glib::ControlFlow::Break;
                 };
                 match rx.try_recv() {
                     Ok(Ok(bytes)) => {
-                        let dlg = gtk::FileChooserNative::new(
-                            Some("Export selected model animations (.glb or .gltf)"),
+                        let dlg = crate::file_access::Browser::native(
+                            "Export selected model animations (.glb or .gltf)",
                             b.root().and_downcast::<gtk::Window>().as_ref(),
                             gtk::FileChooserAction::Save,
-                            Some("Save"),
-                            Some("Cancel"),
+                            "Save",
+                            "Cancel",
                         );
-                        dlg.set_current_name(&name);
-                        crate::full_glb_export::configure_formats(&dlg, true);
+                        dlg.chooser().set_current_name(&name);
+                        crate::full_glb_export::configure_formats(dlg.chooser(), true);
                         let st = st.clone();
                         let busy = busy.clone();
-                        let keep = Rc::new(RefCell::new(Some(dlg.clone())));
-                        dlg.connect_response(move |d, r| {
-                            if r == gtk::ResponseType::Accept {
-                                if let Some(path) = d.file().and_then(|f| f.path()) {
-                                    crate::full_glb_export::save_async(
-                                        d,
-                                        path,
-                                        bytes.clone(),
-                                        true,
-                                        st.clone(),
-                                    );
-                                }
+                        let state = guard.clone();
+                        let authority = authority.clone();
+                        let owner = b.downgrade();
+                        let status = st.clone();
+                        dlg.run(&status, move || {
+                            let s = state.borrow();
+                            owner.upgrade().is_some_and(|b| b.is_mapped())
+                                && (s.family, &s.variant, s.library_revision, &s.selected, &s.props)
+                                    == (authority.0, &authority.1, authority.2, &authority.3, &authority.4)
+                                && s.prior_props.is_none()
+                        }, move |selection| {
+                            if let Some(selection) = selection {
+                                crate::full_glb_export::save_async_selection(&selection, bytes, true, st.clone());
                             }
                             busy.set(false);
-                            d.destroy();
-                            keep.borrow_mut().take();
                         });
-                        dlg.show();
                         glib::ControlFlow::Break
                     }
                     Ok(Err(e)) => {

@@ -2570,9 +2570,13 @@ pub fn build(
             }
         });
     }
+    let file_chooser_open = Rc::new(Cell::new(false));
+    let chooser_busy = file_chooser_open.clone();
     let a = state.clone();
     let st = status.clone();
     export_json.connect_clicked(move |b| {
+        let scoped = crate::file_access::flatpak();
+        if scoped && chooser_busy.get() { return; }
         let s = a.borrow();
         let Some(d) = &s.draft else {
             return;
@@ -2597,41 +2601,52 @@ pub fn build(
                 }
             })
             .collect::<String>();
+        let generation = s.generation;
+        let revision = d.document().revision;
+        drop(s);
         let parent = b.root().and_downcast::<gtk::Window>();
-        let dlg = gtk::FileChooserNative::new(
-            Some("Export animation document"),
+        let dlg = crate::file_access::Browser::native(
+            "Export animation document",
             parent.as_ref(),
             gtk::FileChooserAction::Save,
-            Some("Save"),
-            Some("Cancel"),
+            "Save",
+            "Cancel",
         );
-        dlg.set_current_name(&format!("{title}.animation-document.json"));
+        dlg.chooser().set_current_name(&format!("{title}.animation-document.json"));
         let filter = gtk::FileFilter::new();
         filter.set_name(Some("Animation document JSON"));
         filter.add_pattern("*.json");
-        dlg.add_filter(&filter);
-        let keep = Rc::new(RefCell::new(Some(dlg.clone())));
-        let st = st.clone();
-        dlg.connect_response(move |d, r| {
-            if r == gtk::ResponseType::Accept {
-                if let Some(path) = d.file().and_then(|f| f.path()) {
-                    match AuthorDraft::write_json(&path, &bytes) {
-                        Ok(()) => st.set_text("Animation document exported"),
-                        Err(e) => st.set_text(&e),
-                    }
+        dlg.chooser().add_filter(&filter);
+        let guard = a.clone();
+        let owner = b.downgrade();
+        let message = st.clone();
+        let busy = chooser_busy.clone();
+        if scoped { busy.set(true); }
+        let status = st.clone();
+        dlg.run(&message, move || {
+            let state = guard.borrow();
+            owner.upgrade().is_some_and(|b| b.is_mapped()) && state.generation == generation
+                && !state.rig_change_pending
+                && state.draft.as_ref().is_some_and(|d| d.document().revision == revision)
+        }, move |selection| {
+            if scoped { busy.set(false); }
+            if let Some(selection) = selection {
+                match selection.path().and_then(|path| AuthorDraft::write_json(&path, &bytes)) {
+                    Ok(()) => status.set_text("Animation document exported"),
+                    Err(e) => status.set_text(&e),
                 }
             }
-            d.destroy();
-            keep.borrow_mut().take();
         });
-        dlg.show();
     });
+    let chooser_busy = file_chooser_open.clone();
     let a = state.clone();
     let st = status.clone();
     let refresh2 = refresh.clone();
     let import_assets = authority.assets.clone();
     let picker = authority.rig_picker.clone();
     import_json.connect_clicked(move |b| {
+        let scoped = crate::file_access::flatpak();
+        if scoped && chooser_busy.get() { return; }
         let generation = {
             let s = a.borrow();
             if s.agent.is_some()
@@ -2647,26 +2662,38 @@ pub fn build(
             s.generation
         };
         let parent = b.root().and_downcast::<gtk::Window>();
-        let dlg = gtk::FileChooserNative::new(
-            Some("Import animation document"),
+        let dlg = crate::file_access::Browser::native(
+            "Import animation document",
             parent.as_ref(),
             gtk::FileChooserAction::Open,
-            Some("Import"),
-            Some("Cancel"),
+            "Import",
+            "Cancel",
         );
         let filter = gtk::FileFilter::new();
         filter.set_name(Some("Animation document JSON"));
         filter.add_pattern("*.json");
-        dlg.add_filter(&filter);
-        let keep = Rc::new(RefCell::new(Some(dlg.clone())));
+        dlg.chooser().add_filter(&filter);
         let a = a.clone();
         let st = st.clone();
         let assets = import_assets.clone();
         let change = refresh2.clone();
         let picker = picker.clone();
-        dlg.connect_response(move |d, r| {
-            if r == gtk::ResponseType::Accept {
-                if let Some(path) = d.file().and_then(|f| f.path()) {
+        let guard = a.clone();
+        let owner = b.downgrade();
+        let busy = chooser_busy.clone();
+        if scoped { busy.set(true); }
+        let message = st.clone();
+        dlg.run(&message, move || {
+            let state = guard.borrow();
+            owner.upgrade().is_some_and(|b| b.is_mapped())
+                && state.generation == generation && state.agent.is_none()
+                && !state.rig_change_pending && !state.gui_draft
+                && state.draft.as_ref().is_none_or(|d| d.document().channels.is_empty())
+        }, move |selection| {
+            if scoped { busy.set(false); }
+            if let Some(selection) = selection {
+                match selection.path() {
+                    Ok(path) => {
                     match AuthorDraft::read_json(&assets, &path) {
                         Ok(draft) => {
                             let mut s = a.borrow_mut();
@@ -2703,12 +2730,11 @@ pub fn build(
                         }
                         Err(e) => st.set_text(&e),
                     }
+                    }
+                    Err(e) => st.set_text(&e),
                 }
             }
-            d.destroy();
-            keep.borrow_mut().take();
         });
-        dlg.show();
     });
     let a = state.clone();
     let st = status.clone();
@@ -2771,44 +2797,49 @@ pub fn build(
         });
         dlg.present();
     });
+    let chooser_busy = file_chooser_open;
     let a = state.clone();
     let st = status.clone();
     export.connect_clicked(move |b| {
+        let scoped = crate::file_access::flatpak();
+        if scoped && chooser_busy.get() { return; }
         let s = a.borrow();
         let Some(d) = &s.draft else {
             return;
         };
         match d.export_full() {
             Ok(bytes) => {
+                let generation = s.generation;
+                let revision = d.document().revision;
+                let name = d.document().clip.name.clone();
+                drop(s);
                 let parent = b.root().and_downcast::<gtk::Window>();
-                let dlg = gtk::FileChooserNative::new(
-                    Some("Export animation (.glb or .gltf)"),
+                let dlg = crate::file_access::Browser::native(
+                    "Export animation (.glb or .gltf)",
                     parent.as_ref(),
                     gtk::FileChooserAction::Save,
-                    Some("Save"),
-                    Some("Cancel"),
+                    "Save",
+                    "Cancel",
                 );
-                dlg.set_current_name(&format!("{}.glb", d.document().clip.name));
-                crate::full_glb_export::configure_formats(&dlg, true);
+                dlg.chooser().set_current_name(&format!("{name}.glb"));
+                crate::full_glb_export::configure_formats(dlg.chooser(), true);
                 let st = st.clone();
-                // Keep the native dialog alive across the asynchronous response.
-                let keep = Rc::new(RefCell::new(Some(dlg.clone())));
-                dlg.connect_response(move |d, r| {
-                    if r == gtk::ResponseType::Accept {
-                        if let Some(path) = d.file().and_then(|f| f.path()) {
-                            crate::full_glb_export::save_async(
-                                d,
-                                path,
-                                bytes.clone(),
-                                true,
-                                st.clone(),
-                            );
-                        }
+                let guard = a.clone();
+                let owner = b.downgrade();
+                let busy = chooser_busy.clone();
+                if scoped { busy.set(true); }
+                let message = st.clone();
+                dlg.run(&message, move || {
+                    let state = guard.borrow();
+                    owner.upgrade().is_some_and(|b| b.is_mapped())
+                        && state.generation == generation && !state.rig_change_pending
+                        && state.draft.as_ref().is_some_and(|d| d.document().revision == revision)
+                }, move |selection| {
+                    if scoped { busy.set(false); }
+                    if let Some(selection) = selection {
+                        crate::full_glb_export::save_async_selection(&selection, bytes, true, st.clone());
                     }
-                    d.destroy();
-                    keep.borrow_mut().take();
                 });
-                dlg.show();
             }
             Err(e) => st.set_text(&e),
         }

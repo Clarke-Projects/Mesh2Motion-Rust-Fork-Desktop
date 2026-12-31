@@ -240,15 +240,31 @@ pub fn write_selected_with_preset(
     bytes: &[u8],
     fbx_preset: Option<&str>,
 ) -> Result<(), String> {
-    write_selected_inner(path, bytes, fbx_preset, false)
+    write_selected_inner(path, bytes, fbx_preset, false, None)
+}
+pub(crate) fn write_selected_scoped(
+    path: &std::path::Path,
+    bytes: &[u8],
+    fbx_preset: Option<&str>,
+    grant: Option<&crate::file_access::FolderGrant>,
+) -> Result<(), String> {
+    write_selected_inner(path, bytes, fbx_preset, false, grant)
 }
 /// Explicit private authored-seed export never replaces any existing file,
 /// including its original imported source or companion. Same atomic writer.
 pub(crate) fn write_new_seed_glb(path: &std::path::Path, bytes: &[u8]) -> Result<(), String> {
+    write_new_seed_glb_scoped(path, bytes, None)
+}
+
+pub(crate) fn write_new_seed_glb_scoped(
+    path: &std::path::Path,
+    bytes: &[u8],
+    grant: Option<&crate::file_access::FolderGrant>,
+) -> Result<(), String> {
     if path.extension().and_then(|v| v.to_str()).is_none_or(|v| !v.eq_ignore_ascii_case("glb")) {
         return Err("Choose a new .glb filename for the independent seed draft".into());
     }
-    write_selected_inner(path, bytes, None, true)
+    write_selected_inner(path, bytes, None, true, grant)
 }
 /// Internal encoded source-skin FBX output from the qualified Rust writer.
 pub fn is_native_fbx(bytes: &[u8]) -> bool {
@@ -259,6 +275,7 @@ fn write_selected_inner(
     bytes: &[u8],
     fbx_preset: Option<&str>,
     no_replace: bool,
+    grant: Option<&crate::file_access::FolderGrant>,
 ) -> Result<(), String> {
     use std::{
         fs::OpenOptions,
@@ -293,6 +310,15 @@ fn write_selected_inner(
             _ => return Err("Choose a .glb, .gltf or supported .fbx filename".into()),
         }
     };
+    // A portal grant can disappear while conversion runs. Revalidate the
+    // canonical destination just before creating the atomic temporary sibling.
+    let scoped_path;
+    let path = if let Some(grant) = grant {
+        scoped_path = grant.destination(path)?;
+        &scoped_path
+    } else {
+        path
+    };
     let parent = path
         .parent()
         .filter(|p| !p.as_os_str().is_empty())
@@ -315,6 +341,12 @@ fn write_selected_inner(
         f.write_all(bytes)?;
         f.sync_all()?;
         drop(f);
+        if let Some(grant) = grant {
+            let validated = grant.destination(path).map_err(std::io::Error::other)?;
+            if validated != path {
+                return Err(std::io::Error::other("Destination changed before atomic save"));
+            }
+        }
         if no_replace {
             // Different extension inferred from an explicit filter. GTK has
             // not confirmed an overwrite at this other path. Atomic
@@ -413,11 +445,38 @@ pub fn save_async_from_chooser(
     full: bool,
     status: gtk::Label,
 ) {
+    use gtk::prelude::*;
+    let selected = dlg.filter().and_then(|f| f.name()).map(|v| v.to_string());
+    save_async_inner(selected.as_deref(), parent, path, bytes, full, status, None);
+}
+
+pub(crate) fn save_async_selection(
+    selection: &crate::file_access::Selection,
+    bytes: Vec<u8>,
+    full: bool,
+    status: gtk::Label,
+) {
+    match selection.path() {
+        Ok(path) => save_async_inner(
+            selection.filter_name(), selection.parent(), path, bytes, full, status, selection.grant(),
+        ),
+        Err(error) => status.set_text(&error),
+    }
+}
+
+fn save_async_inner(
+    selected: Option<&str>,
+    parent: Option<gtk::Window>,
+    path: std::path::PathBuf,
+    bytes: Vec<u8>,
+    full: bool,
+    status: gtk::Label,
+    grant: Option<crate::file_access::FolderGrant>,
+) {
     use gtk::{glib, prelude::*};
     let mut path = path;
-    let selected = dlg.filter().and_then(|f| f.name());
     let fbx = if full {
-        Some(if selected.as_deref() == Some("FBX (Unreal)") {
+        Some(if selected == Some("FBX (Unreal)") {
             "unreal"
         } else {
             "unity"
@@ -428,7 +487,7 @@ pub fn save_async_from_chooser(
     // Native GTK may not reflect a filter-driven filename change while the
     // chooser is visible. Honor explicit nondefault format choice without
     // ever overwriting an unconfirmed target of the corrected extension.
-    let format = match selected.as_deref() {
+    let format = match selected {
         Some("FBX (Unity)" | "FBX (Unreal)" | "FBX (source skin)") => Some("fbx"),
         Some("glTF (contained JSON)") => Some("gltf"),
         Some("GLB (binary)") => Some("glb"),
@@ -455,7 +514,7 @@ pub fn save_async_from_chooser(
     let worker = std::thread::Builder::new()
         .name("m2m-native-save".into())
         .spawn(move || {
-            let result = write_selected_inner(&path, &bytes, fbx, changed);
+            let result = write_selected_inner(&path, &bytes, fbx, changed, grant.as_ref());
             let _ = tx.send(result);
         });
     if let Err(e) = worker {
