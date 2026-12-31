@@ -242,29 +242,34 @@ pub fn write_selected_with_preset(
 ) -> Result<(), String> {
     write_selected_inner(path, bytes, fbx_preset, false, None)
 }
-pub(crate) fn write_selected_scoped(
-    path: &std::path::Path,
+pub(crate) fn write_selected_output(
+    target: &crate::file_access::OutputFile,
     bytes: &[u8],
     fbx_preset: Option<&str>,
-    grant: Option<&crate::file_access::FolderGrant>,
 ) -> Result<(), String> {
-    write_selected_inner(path, bytes, fbx_preset, false, grant)
+    write_selected_inner(target.path(), bytes, fbx_preset, false, target.scope())
 }
 /// Explicit private authored-seed export never replaces any existing file,
 /// including its original imported source or companion. Same atomic writer.
 pub(crate) fn write_new_seed_glb(path: &std::path::Path, bytes: &[u8]) -> Result<(), String> {
-    write_new_seed_glb_scoped(path, bytes, None)
-}
-
-pub(crate) fn write_new_seed_glb_scoped(
-    path: &std::path::Path,
-    bytes: &[u8],
-    grant: Option<&crate::file_access::FolderGrant>,
-) -> Result<(), String> {
     if path.extension().and_then(|v| v.to_str()).is_none_or(|v| !v.eq_ignore_ascii_case("glb")) {
         return Err("Choose a new .glb filename for the independent seed draft".into());
     }
-    write_selected_inner(path, bytes, None, true, grant)
+    write_selected_inner(path, bytes, None, true, None)
+}
+
+pub(crate) fn write_new_seed_glb_output(
+    target: &crate::file_access::OutputFile,
+    bytes: &[u8],
+) -> Result<(), String> {
+    let path = target.path();
+    if path.extension().and_then(|v| v.to_str()).is_none_or(|v| !v.eq_ignore_ascii_case("glb")) {
+        return Err("Choose a new .glb filename for the independent seed draft".into());
+    }
+    match target.scope() {
+        Some(scope) => write_selected_inner(path, bytes, None, true, Some(scope)),
+        None => write_new_seed_glb(path, bytes),
+    }
 }
 /// Internal encoded source-skin FBX output from the qualified Rust writer.
 pub fn is_native_fbx(bytes: &[u8]) -> bool {
@@ -275,7 +280,7 @@ fn write_selected_inner(
     bytes: &[u8],
     fbx_preset: Option<&str>,
     no_replace: bool,
-    grant: Option<&crate::file_access::FolderGrant>,
+    scope: Option<&crate::scoped_fs::ScopedDestination>,
 ) -> Result<(), String> {
     use std::{
         fs::OpenOptions,
@@ -310,15 +315,14 @@ fn write_selected_inner(
             _ => return Err("Choose a .glb, .gltf or supported .fbx filename".into()),
         }
     };
-    // A portal grant can disappear while conversion runs. Revalidate the
-    // canonical destination just before creating the atomic temporary sibling.
-    let scoped_path;
-    let path = if let Some(grant) = grant {
-        scoped_path = grant.destination(path)?;
-        &scoped_path
-    } else {
-        path
-    };
+    if let Some(scope) = scope {
+        if scope.path() != path {
+            return Err("Scoped export destination differs from the accepted filename".into());
+        }
+        // Scope is a pinned parent FD and new-only filename, revalidated
+        // inside the atomic publisher immediately after actual encoding.
+        return scope.write_atomic(bytes);
+    }
     let parent = path
         .parent()
         .filter(|p| !p.as_os_str().is_empty())
@@ -341,12 +345,6 @@ fn write_selected_inner(
         f.write_all(bytes)?;
         f.sync_all()?;
         drop(f);
-        if let Some(grant) = grant {
-            let validated = grant.destination(path).map_err(std::io::Error::other)?;
-            if validated != path {
-                return Err(std::io::Error::other("Destination changed before atomic save"));
-            }
-        }
         if no_replace {
             // Different extension inferred from an explicit filter. GTK has
             // not confirmed an overwrite at this other path. Atomic
@@ -447,7 +445,7 @@ pub fn save_async_from_chooser(
 ) {
     use gtk::prelude::*;
     let selected = dlg.filter().and_then(|f| f.name()).map(|v| v.to_string());
-    save_async_inner(selected.as_deref(), parent, path, bytes, full, status, None);
+    save_async_inner(selected.as_deref(), parent, crate::file_access::OutputFile::Host(path), bytes, full, status);
 }
 
 pub(crate) fn save_async_selection(
@@ -456,9 +454,9 @@ pub(crate) fn save_async_selection(
     full: bool,
     status: gtk::Label,
 ) {
-    match selection.path() {
-        Ok(path) => save_async_inner(
-            selection.filter_name(), selection.parent(), path, bytes, full, status, selection.grant(),
+    match selection.output() {
+        Ok(target) => save_async_inner(
+            selection.filter_name(), selection.parent(), target, bytes, full, status,
         ),
         Err(error) => status.set_text(&error),
     }
@@ -467,14 +465,12 @@ pub(crate) fn save_async_selection(
 fn save_async_inner(
     selected: Option<&str>,
     parent: Option<gtk::Window>,
-    path: std::path::PathBuf,
+    mut target: crate::file_access::OutputFile,
     bytes: Vec<u8>,
     full: bool,
     status: gtk::Label,
-    grant: Option<crate::file_access::FolderGrant>,
 ) {
     use gtk::{glib, prelude::*};
-    let mut path = path;
     let fbx = if full {
         Some(if selected == Some("FBX (Unreal)") {
             "unreal"
@@ -495,16 +491,19 @@ fn save_async_inner(
     };
     let mut changed = false;
     if let Some(ext) = format {
-        if path
+        if target.path()
             .extension()
             .and_then(|v| v.to_str())
             .is_none_or(|v| !v.eq_ignore_ascii_case(ext))
         {
-            path.set_extension(ext);
+            target = match target.with_extension(ext) {
+                Ok(target) => target,
+                Err(error) => { status.set_text(&error); return; }
+            };
             changed = true;
         }
     }
-    let label = path
+    let label = target.path()
         .file_name()
         .unwrap_or_default()
         .to_string_lossy()
@@ -514,7 +513,7 @@ fn save_async_inner(
     let worker = std::thread::Builder::new()
         .name("m2m-native-save".into())
         .spawn(move || {
-            let result = write_selected_inner(&path, &bytes, fbx, changed, grant.as_ref());
+            let result = write_selected_inner(target.path(), &bytes, fbx, changed, target.scope());
             let _ = tx.send(result);
         });
     if let Err(e) = worker {

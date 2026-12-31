@@ -24,7 +24,7 @@ use std::{
 
 type Draft = Arc<AuthoredSeedDraft>;
 enum Job {
-    Import(Vec<PathBuf>),
+    Import(crate::file_access::InputFiles),
     Edit(Draft, usize, EditMode, Vec<f64>),
     History(Draft, bool),
     Restore(Draft),
@@ -32,7 +32,7 @@ enum Job {
     Preview(Draft, Vec<JointProposal>),
     Bind(Draft),
     ReturnEdit(Draft),
-    Export(Draft, PathBuf, Option<crate::file_access::FolderGrant>),
+    Export(Draft, crate::file_access::OutputFile),
 }
 enum ResultKind {
     Draft(Draft, String),
@@ -42,8 +42,8 @@ enum ResultKind {
 }
 fn work(job: Job) -> Result<ResultKind, String> {
     let out = match job {
-        Job::Import(paths) => {
-            let model = ImportedModel::open_selected_for_retarget(&paths)?;
+        Job::Import(files) => {
+            let model = ImportedModel::open_input_files(&files, true)?;
             let mut d = RiggingDraft::prepare_authored_seed(model)?;
             d.begin_edit()?;
             ResultKind::Draft(
@@ -94,13 +94,10 @@ fn work(job: Job) -> Result<ResultKind, String> {
                 "Returned to edited skeleton; explicit rebind required".into(),
             )
         }
-        Job::Export(d, path, grant) => {
+        Job::Export(d, target) => {
             let bytes = d.export_full_skin()?;
-            match grant.as_ref() {
-                Some(grant) => crate::full_glb_export::write_new_seed_glb_scoped(&path, &bytes, Some(grant))?,
-                None => crate::full_glb_export::write_new_seed_glb(&path, &bytes)?,
-            }
-            ResultKind::Saved(format!("Saved independent GLB: {}", path.display()))
+            crate::full_glb_export::write_new_seed_glb_output(&target, &bytes)?;
+            ResultKind::Saved(format!("Saved independent GLB: {}", target.path().display()))
         }
     };
     Ok(out)
@@ -626,8 +623,8 @@ pub(super) fn present(
             }, move |selection| {
                 a.borrow_mut().chooser = false;
                 if let Some(selection) = selection {
-                    match selection.paths() {
-                        Ok(paths) => queue(&a, &t, Job::Import(paths), &s),
+                    match selection.inputs() {
+                        Ok(files) => queue(&a, &t, Job::Import(files), &s),
                         Err(e) => s.set_text(&e),
                     }
                 }
@@ -816,8 +813,8 @@ pub(super) fn present(
             }, move |selection| {
                 a.borrow_mut().chooser = false;
                 if let Some(selection) = selection {
-                    match selection.path() {
-                        Ok(path) => queue(&a, &t, Job::Export(d, path, selection.grant()), &s),
+                    match selection.output() {
+                        Ok(target) => queue(&a, &t, Job::Export(d, target), &s),
                         Err(e) => s.set_text(&e),
                     }
                 }

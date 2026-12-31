@@ -321,7 +321,7 @@ impl BrushGesture {
     }
 }
 enum WorkKind {
-    Import(Vec<PathBuf>, SkeletonType, bool),
+    Import(crate::file_access::InputFiles, SkeletonType, bool),
     Managed(PrivateClip, String, String, SkeletonType, bool),
     Reference(String, SkeletonType),
     Refit(
@@ -1947,8 +1947,8 @@ pub fn build(
                 let mut branch_error_code = None;
                 let result = (|| -> Result<Candidate, String> {
                     match kind {
-                        WorkKind::Import(paths, family, rerig) => {
-                            let model = ImportedModel::open_selected(&paths)?;
+                        WorkKind::Import(files, family, rerig) => {
+                            let model = ImportedModel::open_input_files(&files, false)?;
                             let model = if rerig {
                                 model.into_geometry_for_rerig()?
                             } else {
@@ -2341,12 +2341,12 @@ pub fn build(
             let mut s = a.borrow_mut();
             s.dialog_open = false;
             if let Some(selection) = selection {
-                match selection.paths() {
-                    Ok(paths) if !paths.is_empty() => {
-                        s.last_import_dir = paths[0].parent().map(PathBuf::from);
+                match selection.inputs() {
+                    Ok(files) if !files.paths().is_empty() => {
+                        s.last_import_dir = files.paths()[0].parent().map(PathBuf::from);
                         let family = s.family;
                         if let Err(e) = s.queue(
-                            &sender, WorkKind::Import(paths, family, geometry_only), false,
+                            &sender, WorkKind::Import(files, family, geometry_only), false,
                         ) {
                             st.set_text(&e);
                         }
@@ -2409,17 +2409,17 @@ pub fn build(
             .await;
             let mut s = a.borrow_mut();
             s.dialog_open = false;
-            let accepted = result.and_then(|paths| {
+            let accepted = result.and_then(|files| {
                 if crate::file_access::flatpak()
                     && (s.job != expected_job || s.revision != expected_revision)
                 {
                     return Err("Model context changed during drop; retry the operation".into());
                 }
-                s.last_import_dir = paths[0].parent().map(PathBuf::from);
+                s.last_import_dir = files.paths()[0].parent().map(PathBuf::from);
                 let family = s.family;
                 s.queue(
                     &sender,
-                    WorkKind::Import(paths, family, geometry_only),
+                    WorkKind::Import(files, family, geometry_only),
                     false,
                 )
                 .map(|_| ())
@@ -3606,8 +3606,8 @@ pub fn build(
             a.borrow_mut().dialog_open = false;
             if let Some(selection) = selection {
                 if branch_export {
-                    match selection.path().and_then(|path|
-                        crate::full_glb_export::write_new_seed_glb_scoped(&path,&bytes,selection.grant().as_ref())) {
+                    match selection.output().and_then(|target|
+                        crate::full_glb_export::write_new_seed_glb_output(&target,&bytes)) {
                         Ok(()) => st.set_text("Saved independent reviewed branch GLB"),
                         Err(e) => st.set_text(&e),
                     }

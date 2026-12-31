@@ -2,156 +2,112 @@
 //! document IDs. An accepted GTK SelectFolder is the only external directory
 //! authority; actual portal availability and filesystem operations are still
 //! required. Ordinary desktop keeps its original chooser type.
+use crate::scoped_fs::{FolderGrant, ScopedDestination, ScopedInputs};
 use gtk::{gio, prelude::*};
-#[cfg(unix)]
-use std::os::unix::fs::MetadataExt;
 use std::{
     cell::RefCell,
-    collections::HashSet,
-    fs,
     path::{Path, PathBuf},
     rc::Rc,
+    sync::{
+        atomic::{AtomicU64, Ordering},
+        Arc,
+    },
 };
-
 pub(crate) fn flatpak() -> bool {
     Path::new("/.flatpak-info").is_file()
 }
 
-#[derive(Clone, Debug)]
-pub(crate) struct FolderGrant {
-    root: PathBuf,
-    #[cfg(unix)]
-    dev: u64,
-    #[cfg(unix)]
-    ino: u64,
-}
-impl FolderGrant {
-    pub(crate) fn from_selected(path: &Path) -> Result<Self, String> {
-        if !path.is_absolute() {
-            return Err("Choose an absolute local folder".into());
-        }
-        let root = path
-            .canonicalize()
-            .map_err(|e| format!("Folder access unavailable: {e}"))?;
-        let meta = fs::metadata(&root).map_err(|e| e.to_string())?;
-        if !meta.is_dir() {
-            return Err("The selected portal document is not a directory".into());
-        }
-        Ok(Self {
-            root,
-            #[cfg(unix)]
-            dev: meta.dev(),
-            #[cfg(unix)]
-            ino: meta.ino(),
-        })
-    }
-
-    fn verify(&self) -> Result<(), String> {
-        let path = self
-            .root
-            .canonicalize()
-            .map_err(|e| format!("Folder grant unavailable: {e}"))?;
-        let meta = fs::metadata(&path).map_err(|e| e.to_string())?;
-        #[cfg(unix)]
-        let same_identity = meta.dev() == self.dev && meta.ino() == self.ino;
-        #[cfg(not(unix))]
-        let same_identity = true;
-        if path != self.root || !meta.is_dir() || !same_identity {
-            return Err("The selected folder changed; choose it again".into());
-        }
-        Ok(())
-    }
-
-    pub(crate) fn inputs(&self, paths: &[PathBuf]) -> Result<Vec<PathBuf>, String> {
-        self.verify()?;
-        if paths.is_empty() || paths.len() > 257 {
-            return Err("Choose one model and no more than 256 companion files".into());
-        }
-        let mut seen = HashSet::new();
-        let mut result = Vec::with_capacity(paths.len());
-        for path in paths {
-            if !path.is_absolute() {
-                return Err("Choose local files inside the selected folder".into());
-            }
-            let actual = path
-                .canonicalize()
-                .map_err(|e| format!("Selected file unavailable: {e}"))?;
-            if !actual.starts_with(&self.root) || !actual.is_file() || !seen.insert(actual.clone())
-            {
-                return Err(
-                    "Selected files must be distinct regular files inside the granted folder"
-                        .into(),
-                );
-            }
-            result.push(actual);
-        }
-        self.verify()?;
-        Ok(result)
-    }
-
-    pub(crate) fn destination(&self, path: &Path) -> Result<PathBuf, String> {
-        self.verify()?;
-        if !path.is_absolute() {
-            return Err("Choose a local filename inside the selected folder".into());
-        }
-        let name = path.file_name().ok_or("Missing destination filename")?;
-        let parent = path
-            .parent()
-            .ok_or("Missing destination directory")?
-            .canonicalize()
-            .map_err(|e| format!("Destination folder unavailable: {e}"))?;
-        if !parent.starts_with(&self.root) || !parent.is_dir() {
-            return Err("The destination must remain inside the granted folder".into());
-        }
-        let actual = parent.join(name);
-        match fs::symlink_metadata(&actual) {
-            Ok(meta) if !meta.file_type().is_file() => {
-                return Err("Refusing to replace a symlink or non-file destination".into());
-            }
-            Ok(_) => {}
-            Err(e) if e.kind() == std::io::ErrorKind::NotFound => {}
-            Err(e) => return Err(e.to_string()),
-        }
-        self.verify()?;
-        Ok(actual)
+// Unique nonreused tokens prevent stale cancellation from clearing a later
+// scoped chooser. Accepted input/output carries its lease through worker I/O.
+static ACTIVE: AtomicU64 = AtomicU64::new(0);
+static NEXT: AtomicU64 = AtomicU64::new(1);
+#[derive(Debug)]
+pub(crate) struct OperationLease(u64);
+impl OperationLease {
+    fn acquire() -> Result<Arc<Self>, String> {
+        let token = NEXT
+            .fetch_update(Ordering::Relaxed, Ordering::Relaxed, |id| id.checked_add(1))
+            .map_err(|_| "File access transaction sequence exhausted")?;
+        ACTIVE
+            .compare_exchange(0, token, Ordering::AcqRel, Ordering::Acquire)
+            .map_err(|_| "Finish the current scoped file operation first")?;
+        Ok(Arc::new(Self(token)))
     }
 }
-
-/// A dropped URI is not a portal capability: only already-readable local
-/// regular files are accepted in Flatpak. Canonicalization and existing
-/// importer validation preserve companion paths instead of inventing common
-/// roots from unrelated document IDs.
-pub(crate) fn checked_model_drop(paths: Vec<PathBuf>) -> Result<Vec<PathBuf>, String> {
+impl Drop for OperationLease {
+    fn drop(&mut self) {
+        let _ = ACTIVE.compare_exchange(self.0, 0, Ordering::AcqRel, Ordering::Acquire);
+    }
+}
+#[derive(Debug, Clone)]
+pub(crate) enum InputFiles {
+    Host(Vec<PathBuf>),
+    Scoped(ScopedInputs, Arc<OperationLease>),
+}
+impl InputFiles {
+    pub(crate) fn paths(&self) -> Vec<PathBuf> {
+        match self {
+            Self::Host(paths) => paths.clone(),
+            Self::Scoped(scope, _) => scope.paths(),
+        }
+    }
+    pub(crate) fn scope(&self) -> Option<&ScopedInputs> {
+        match self {
+            Self::Host(_) => None,
+            Self::Scoped(scope, _lease) => Some(scope),
+        }
+    }
+}
+#[derive(Debug, Clone)]
+pub(crate) enum OutputFile {
+    Host(PathBuf),
+    Scoped(ScopedDestination, Arc<OperationLease>),
+}
+impl OutputFile {
+    pub(crate) fn path(&self) -> &Path {
+        match self {
+            Self::Host(path) => path,
+            Self::Scoped(destination, _) => destination.path(),
+        }
+    }
+    pub(crate) fn scope(&self) -> Option<&ScopedDestination> {
+        match self {
+            Self::Host(_) => None,
+            Self::Scoped(destination, _) => Some(destination),
+        }
+    }
+    pub(crate) fn with_extension(&self, ext: &str) -> Result<Self, String> {
+        match self {
+            Self::Host(path) => {
+                let mut path = path.clone();
+                path.set_extension(ext);
+                Ok(Self::Host(path))
+            }
+            Self::Scoped(destination, lease) => Ok(Self::Scoped(
+                destination.with_extension(ext)?,
+                lease.clone(),
+            )),
+        }
+    }
+}
+/// An external URI is not a portal capability: only already-readable local
+/// regular files are admitted. Pin the explicitly dropped model's parent
+/// and exact selected file descriptors. Separate document IDs or symlink
+/// escapes do not acquire a manufactured relative resource path.
+pub(crate) fn checked_model_drop(paths: Vec<PathBuf>) -> Result<InputFiles, String> {
     if !flatpak() {
-        return Ok(paths);
+        return Ok(InputFiles::Host(paths));
     }
-    accessible_local_drop(paths).map_err(|error| {
-        format!(
-            "{error}. Use Choose folder to grant file access and select the model and companions."
-        )
-    })
+    let lease = OperationLease::acquire()?;
+    accessible_local_drop(paths)
+        .map(|scope| InputFiles::Scoped(scope, lease))
+        .map_err(|error| format!("{error}. Use Choose folder to grant file access and select the model and companions."))
 }
-
-fn accessible_local_drop(paths: Vec<PathBuf>) -> Result<Vec<PathBuf>, String> {
+fn accessible_local_drop(paths: Vec<PathBuf>) -> Result<ScopedInputs, String> {
     if paths.is_empty() || paths.len() > 64 {
         return Err("Invalid dropped local file inventory".into());
     }
-    let mut canonical = Vec::with_capacity(paths.len());
-    let mut seen = HashSet::new();
-    for path in paths {
-        if !path.is_absolute() {
-            return Err("Only absolute local files may be dropped".into());
-        }
-        let path = path
-            .canonicalize()
-            .map_err(|e| format!("Dropped file is not accessible: {e}"))?;
-        if !path.is_file() || !seen.insert(path.clone()) {
-            return Err("Dropped files must be distinct accessible regular files".into());
-        }
-        fs::File::open(&path).map_err(|e| format!("Dropped file is not readable: {e}"))?;
-        canonical.push(path);
-    }
-    let models = canonical
+    let models = paths
         .iter()
         .filter(|p| {
             p.extension().and_then(|e| e.to_str()).is_some_and(|ext| {
@@ -167,14 +123,8 @@ fn accessible_local_drop(paths: Vec<PathBuf>) -> Result<Vec<PathBuf>, String> {
     let root = models[0]
         .parent()
         .ok_or("Missing dropped model directory")?;
-    if canonical.iter().any(|p| !p.starts_with(root)) {
-        return Err(
-            "Dropped companion files do not share the model's canonical parent directory".into(),
-        );
-    }
-    Ok(canonical)
+    FolderGrant::from_selected(root)?.bind_inputs(&paths)
 }
-
 fn accepted_folder(
     response: gtk::ResponseType,
     current: bool,
@@ -210,10 +160,9 @@ pub(crate) struct Browser {
 }
 pub(crate) struct Selection {
     filter_name: Option<String>,
-    save: bool,
     parent: Option<gtk::Window>,
-    paths: Vec<PathBuf>,
-    grant: Option<FolderGrant>,
+    inputs: Option<InputFiles>,
+    output: Option<OutputFile>,
 }
 impl Selection {
     pub(crate) fn filter_name(&self) -> Option<&str> {
@@ -222,24 +171,15 @@ impl Selection {
     pub(crate) fn parent(&self) -> Option<gtk::Window> {
         self.parent.clone()
     }
-    pub(crate) fn grant(&self) -> Option<FolderGrant> {
-        self.grant.clone()
+    pub(crate) fn inputs(&self) -> Result<InputFiles, String> {
+        self.inputs
+            .clone()
+            .ok_or_else(|| "No selected input files".into())
     }
-    pub(crate) fn paths(&self) -> Result<Vec<PathBuf>, String> {
-        match &self.grant {
-            Some(grant) => grant.inputs(&self.paths),
-            None => Ok(self.paths.clone()),
-        }
-    }
-    pub(crate) fn path(&self) -> Result<PathBuf, String> {
-        let path = self.paths.first().ok_or("No selected file")?;
-        match &self.grant {
-            Some(grant) if self.save => grant.destination(path),
-            Some(grant) => grant
-                .inputs(std::slice::from_ref(path))
-                .map(|paths| paths[0].clone()),
-            None => Ok(path.clone()),
-        }
+    pub(crate) fn output(&self) -> Result<OutputFile, String> {
+        self.output
+            .clone()
+            .ok_or_else(|| "No selected output filename".into())
     }
 }
 
@@ -312,7 +252,7 @@ impl Browser {
         let finish: Finish = Rc::new(RefCell::new(Some(Box::new(finish))));
         let status = status.clone();
         if !flatpak() {
-            self.show_selection(None, current, finish, status);
+            self.show_selection(None, None, current, finish, status);
             return;
         }
         if !current() || !matches!(&self.picker, Picker::Dialog(_)) {
@@ -321,8 +261,17 @@ impl Browser {
             status.set_text("Operation changed; reopen the chooser");
             return;
         }
+        let lease = match OperationLease::acquire() {
+            Ok(lease) => lease,
+            Err(error) => {
+                self.picker.close();
+                finish_once(&finish, None);
+                status.set_text(&error);
+                return;
+            }
+        };
         let title = if self.chooser.action() == gtk::FileChooserAction::Save {
-            "Grant access to a specific export folder"
+            "Grant an export folder (new filename only)"
         } else {
             "Grant access to the folder containing the model and companions"
         };
@@ -339,14 +288,17 @@ impl Browser {
         // signal closure drops its own references at response, including
         // cancellation/stale-state refusal; no inactive ref cycle.
         let pending = Rc::new(RefCell::new(Some(self)));
+        let token = Rc::new(RefCell::new(Some(lease)));
         let keep = Rc::new(RefCell::new(Some(request.clone())));
         status.set_text("Choose a specific folder to grant file access");
         request.connect_response(move |d, response| {
             let browser = pending.borrow_mut().take();
             let Some(browser) = browser else { return; };
+            let lease = token.borrow_mut().take();
+            let Some(lease) = lease else { return; };
             let result = accepted_folder(response, current(), d.file().and_then(|f| f.path()))
                 .and_then(|grant| {
-                    if browser.chooser.set_current_folder(Some(&gio::File::for_path(&grant.root)))
+                    if browser.chooser.set_current_folder(Some(&gio::File::for_path(grant.root())))
                         .map_err(|e| e.to_string())? {
                         Ok(grant)
                     } else {
@@ -356,7 +308,7 @@ impl Browser {
             d.destroy();
             keep.borrow_mut().take();
             match result {
-                Ok(grant) => browser.show_selection(Some(grant), current.clone(), finish.clone(), status.clone()),
+                Ok(grant) => browser.show_selection(Some(grant), Some(lease), current.clone(), finish.clone(), status.clone()),
                 Err(error) => {
                     browser.picker.close();
                     finish_once(&finish, None);
@@ -370,11 +322,13 @@ impl Browser {
     fn show_selection(
         self,
         grant: Option<FolderGrant>,
+        lease: Option<Arc<OperationLease>>,
         current: Current,
         finish: Finish,
         status: gtk::Label,
     ) {
-        let chooser = self.chooser.clone();
+        let chooser = Rc::new(RefCell::new(Some(self.chooser)));
+        let lease = Rc::new(RefCell::new(lease));
         let parent = self.parent.clone();
         let picker = Rc::new(RefCell::new(Some(self.picker)));
         let retained = picker.clone();
@@ -382,12 +336,16 @@ impl Browser {
             if finish.borrow().is_none() {
                 return;
             }
+            let chooser = chooser.borrow_mut().take();
+            let lease = lease.borrow_mut().take();
             let result = if r != gtk::ResponseType::Accept {
                 Ok(None)
             } else if grant.is_some() && !current() {
                 Err("Operation changed; reopen the chooser".to_owned())
+            } else if let Some(chooser) = chooser {
+                read_selection(&chooser, parent.clone(), grant.as_ref(), lease).map(Some)
             } else {
-                read_selection(&chooser, parent.clone(), grant.clone()).map(Some)
+                Err("Chooser response no longer current".into())
             };
             let (selection, error) = match result {
                 Ok(selection) => (selection, None),
@@ -429,7 +387,8 @@ impl Browser {
 fn read_selection(
     chooser: &gtk::FileChooser,
     parent: Option<gtk::Window>,
-    grant: Option<FolderGrant>,
+    grant: Option<&FolderGrant>,
+    lease: Option<Arc<OperationLease>>,
 ) -> Result<Selection, String> {
     let save = chooser.action() == gtk::FileChooserAction::Save;
     let paths = if save {
@@ -445,27 +404,38 @@ fn read_selection(
             .filter(|v| !v.is_empty())
             .ok_or("Choose local model and companion files")?
     };
-    let paths = match &grant {
-        Some(grant) if save => vec![grant.destination(&paths[0])?],
-        Some(grant) => grant.inputs(&paths)?,
-        None => paths,
+    let (inputs, output) = match (grant, lease) {
+        (Some(grant), Some(lease)) if save => (
+            None,
+            Some(OutputFile::Scoped(
+                grant.bind_destination(&paths[0])?,
+                lease,
+            )),
+        ),
+        (Some(grant), Some(lease)) => (
+            Some(InputFiles::Scoped(grant.bind_inputs(&paths)?, lease)),
+            None,
+        ),
+        (None, None) if !flatpak() && save => (None, Some(OutputFile::Host(paths[0].clone()))),
+        (None, None) if !flatpak() => (Some(InputFiles::Host(paths)), None),
+        _ => return Err("No current scoped folder capability".into()),
     };
     Ok(Selection {
         filter_name: chooser
             .filter()
             .and_then(|f| f.name())
             .map(|s| s.to_string()),
-        save,
         parent,
-        paths,
-        grant,
+        inputs,
+        output,
     })
 }
 
-#[cfg(all(test, unix))]
+#[cfg(all(test, target_os = "linux"))]
 mod tests {
     use super::*;
     use std::{
+        fs,
         os::unix::fs::symlink,
         sync::atomic::{AtomicU64, Ordering},
     };
@@ -500,27 +470,31 @@ mod tests {
             fs::write(path, b"x").unwrap();
         }
         let grant = FolderGrant::from_selected(&root).unwrap();
-        assert_eq!(
-            grant.inputs(&[model.clone(), texture.clone()]).unwrap(),
-            vec![model.clone(), texture.clone()]
-        );
-        assert!(grant.inputs(&[model.clone(), model]).is_err());
-        assert!(grant.inputs(std::slice::from_ref(&outside)).is_err());
+        let selection = grant
+            .bind_inputs(&[model.clone(), texture.clone()])
+            .unwrap();
+        assert_eq!(selection.paths(), vec![model.clone(), texture.clone()]);
+        assert_eq!(selection.read(&texture, 64).unwrap(), b"x");
+        assert!(grant.bind_inputs(&[model.clone(), model]).is_err());
+        assert!(grant.bind_inputs(std::slice::from_ref(&outside)).is_err());
         let link = root.join("escape");
         symlink(&outside, &link).unwrap();
-        assert!(grant.inputs(std::slice::from_ref(&link)).is_err());
-        assert!(grant.destination(&link).is_err());
+        assert!(grant.bind_inputs(std::slice::from_ref(&link)).is_err());
+        assert!(grant.bind_destination(&link).is_err());
         let escape_dir = root.join("outside-folder");
         symlink(&temp.0, &escape_dir).unwrap();
-        assert!(grant.destination(&escape_dir.join("out.glb")).is_err());
+        assert!(grant.bind_destination(&escape_dir.join("out.glb")).is_err());
         assert_eq!(
-            grant.destination(&nested.join("out.glb")).unwrap(),
+            grant
+                .bind_destination(&nested.join("out.glb"))
+                .unwrap()
+                .path(),
             nested.join("out.glb")
         );
-        assert!(grant.destination(&temp.0.join("out.glb")).is_err());
+        assert!(grant.bind_destination(&temp.0.join("out.glb")).is_err());
         fs::rename(&root, temp.0.join("previous")).unwrap();
         fs::create_dir(&root).unwrap();
-        assert!(grant.destination(&root.join("changed.glb")).is_err());
+        assert!(grant.bind_destination(&root.join("changed.glb")).is_err());
     }
     #[test]
     fn refused_empty_remote_missing_and_oversized_grants() {
@@ -531,8 +505,8 @@ mod tests {
         fs::write(&file, b"x").unwrap();
         assert!(FolderGrant::from_selected(&file).is_err());
         let grant = FolderGrant::from_selected(&temp.0).unwrap();
-        assert!(grant.inputs(&[]).is_err());
-        assert!(grant.inputs(&vec![file; 258]).is_err());
+        assert!(grant.bind_inputs(&[]).is_err());
+        assert!(grant.bind_inputs(&vec![file; 258]).is_err());
     }
     #[test]
     fn cancelled_and_stale_folder_requests_never_establish_authority_or_finish_twice() {
@@ -563,7 +537,9 @@ mod tests {
             fs::write(path, b"x").unwrap();
         }
         assert_eq!(
-            accessible_local_drop(vec![model.clone(), texture.clone()]).unwrap(),
+            accessible_local_drop(vec![model.clone(), texture.clone()])
+                .unwrap()
+                .paths(),
             vec![model.clone(), texture]
         );
         assert!(accessible_local_drop(vec![model.clone(), unrelated]).is_err());
@@ -583,28 +559,107 @@ mod tests {
         .unwrap();
         let existing = root.join("existing.glb");
         fs::write(&existing, b"existing content").unwrap();
-        assert!(
-            crate::full_glb_export::write_new_seed_glb_scoped(&existing, &model, Some(&grant))
-                .is_err()
-        );
-        assert_eq!(fs::read(&existing).unwrap(), b"existing content");
-        let escaped = temp.0.join("outside.glb");
-        assert!(crate::full_glb_export::write_selected_scoped(
-            &escaped,
-            &model,
-            None,
-            Some(&grant)
-        )
-        .is_err());
-        assert!(!escaped.exists());
+        assert!(grant.bind_destination(&existing).is_err());
+        let appeared = root.join("appeared.glb");
+        let target = grant.bind_destination(&appeared).unwrap();
+        fs::write(&appeared, b"racing content").unwrap();
+        assert!(target.write_atomic(&model).is_err());
+        assert_eq!(fs::read(&appeared).unwrap(), b"racing content");
+        assert!(grant.bind_destination(&temp.0.join("outside.glb")).is_err());
         let target = root.join("new.glb");
-        crate::full_glb_export::write_new_seed_glb_scoped(&target, &model, Some(&grant)).unwrap();
+        grant
+            .bind_destination(&target)
+            .unwrap()
+            .write_atomic(&model)
+            .unwrap();
         assert_eq!(fs::read(&target).unwrap(), model);
         assert!(fs::read_dir(&root).unwrap().all(|e| !e
             .unwrap()
             .file_name()
             .to_string_lossy()
             .starts_with(".m2m-save-")));
+    }
+    #[test]
+    fn scoped_worker_refuses_parent_or_input_swaps_after_selection() {
+        let temp = Temp::new();
+        let root = temp.0.join("grant");
+        let nested = root.join("subdir");
+        fs::create_dir_all(&nested).unwrap();
+        let source = nested.join("model.gltf");
+        fs::write(&source, b"authorised").unwrap();
+        let outside = temp.0.join("outside");
+        fs::create_dir(&outside).unwrap();
+        fs::write(outside.join("model.gltf"), b"unrelated").unwrap();
+        let grant = FolderGrant::from_selected(&root).unwrap();
+        let inputs = grant.bind_inputs(std::slice::from_ref(&source)).unwrap();
+        assert_eq!(inputs.read(&source, 64).unwrap(), b"authorised");
+        let dest = nested.join("new.glb");
+        let output = grant.bind_destination(&dest).unwrap();
+        fs::rename(&source, nested.join("original.gltf")).unwrap();
+        fs::write(&source, b"replacement").unwrap();
+        assert!(inputs.read(&source, 64).is_err());
+        fs::remove_file(&source).unwrap();
+        fs::rename(nested.join("original.gltf"), &source).unwrap();
+        fs::rename(&nested, root.join("previous")).unwrap();
+        symlink(&outside, &nested).unwrap();
+        assert!(inputs.read(&source, 64).is_err());
+        assert!(output.write_atomic(b"never publish").is_err());
+        assert!(!outside.join("new.glb").exists());
+    }
+    static LEASE_TEST: std::sync::Mutex<()> = std::sync::Mutex::new(());
+    #[test]
+    fn actual_scoped_glb_and_nested_gltf_worker_snapshot_and_format_save() {
+        use base64::{engine::general_purpose::STANDARD, Engine};
+        let _serial = LEASE_TEST.lock().unwrap();
+        let lease = OperationLease::acquire().unwrap();
+        let temp = Temp::new();
+        let root = temp.0.join("granted");
+        fs::create_dir_all(root.join("nested")).unwrap();
+        let raw = fs::read(Path::new(env!("CARGO_MANIFEST_DIR")).join("../../native-assets/assets/human/model.glb")).unwrap();
+        let model = root.join("original.glb");
+        fs::write(&model, &raw).unwrap();
+        let grant = FolderGrant::from_selected(&root).unwrap();
+        let files = InputFiles::Scoped(grant.bind_inputs(std::slice::from_ref(&model)).unwrap(), lease.clone());
+        let imported = crate::import_scene::ImportedModel::open_input_files(&files, false).unwrap();
+        assert_eq!(imported.path, model);
+        assert_ne!(imported.preview_path(), model);
+        assert_eq!(fs::read(imported.preview_path()).unwrap(), raw);
+        let mut gltf: serde_json::Value = serde_json::from_slice(&crate::full_glb_export::gltf_json(&raw).unwrap()).unwrap();
+        let data = gltf["buffers"][0]["uri"].as_str().unwrap().split_once(',').unwrap().1;
+        let bin = STANDARD.decode(data).unwrap();
+        gltf["buffers"][0]["uri"] = serde_json::json!("nested/mesh.bin");
+        let text = root.join("external.gltf");
+        let companion = root.join("nested/mesh.bin");
+        fs::write(&text, serde_json::to_vec(&gltf).unwrap()).unwrap();
+        fs::write(&companion, &bin).unwrap();
+        let selected = InputFiles::Scoped(grant.bind_inputs(&[text.clone(), companion.clone()]).unwrap(), lease.clone());
+        let contained = crate::import_scene::ImportedModel::open_input_files(&selected, false).unwrap();
+        assert_eq!(contained.stats, imported.stats);
+        let missing = InputFiles::Scoped(grant.bind_inputs(std::slice::from_ref(&text)).unwrap(), lease.clone());
+        assert!(crate::import_scene::ImportedModel::open_input_files(&missing, false).is_err());
+        fs::write(&companion, b"changed after admission").unwrap();
+        assert!(crate::import_scene::ImportedModel::open_input_files(&selected, false).is_err());
+        let target = OutputFile::Scoped(grant.bind_destination(&root.join("export.glb")).unwrap(), lease);
+        let target = target.with_extension("gltf").unwrap();
+        crate::full_glb_export::write_selected_output(&target, &raw, None).unwrap();
+        assert!(crate::full_glb_export::write_selected_output(&target, &raw, None).is_err());
+        assert_eq!(fs::read(target.path()).unwrap(), crate::full_glb_export::gltf_json(&raw).unwrap());
+    }
+    #[test]
+    fn unique_scoped_operation_lease_cannot_be_released_by_previous_token() {
+        let _serial = LEASE_TEST.lock().unwrap();
+        let first = OperationLease::acquire().unwrap();
+        let worker = first.clone();
+        drop(first);
+        assert!(OperationLease::acquire().is_err());
+        let old_token = worker.0;
+        drop(worker);
+        let next = OperationLease::acquire().unwrap();
+        assert_ne!(old_token, next.0);
+        assert!(ACTIVE
+            .compare_exchange(old_token, 0, Ordering::AcqRel, Ordering::Acquire)
+            .is_err());
+        assert!(OperationLease::acquire().is_err());
     }
 
     #[test]

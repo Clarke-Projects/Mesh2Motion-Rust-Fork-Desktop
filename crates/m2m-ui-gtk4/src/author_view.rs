@@ -2631,7 +2631,7 @@ pub fn build(
         }, move |selection| {
             if scoped { busy.set(false); }
             if let Some(selection) = selection {
-                match selection.path().and_then(|path| AuthorDraft::write_json(&path, &bytes)) {
+                match selection.output().and_then(|target| AuthorDraft::write_json_output(&target, &bytes)) {
                     Ok(()) => status.set_text("Animation document exported"),
                     Err(e) => status.set_text(&e),
                 }
@@ -2692,9 +2692,9 @@ pub fn build(
         }, move |selection| {
             if scoped { busy.set(false); }
             if let Some(selection) = selection {
-                match selection.path() {
-                    Ok(path) => {
-                    match AuthorDraft::read_json(&assets, &path) {
+                match selection.inputs() {
+                    Ok(inputs) => {
+                    match AuthorDraft::read_json_input(&assets, &inputs) {
                         Ok(draft) => {
                             let mut s = a.borrow_mut();
                             if s.generation != generation

@@ -40,6 +40,7 @@ pub mod display_adjustment;
 pub mod display_export;
 pub mod fbx_export;
 mod file_access;
+mod scoped_fs;
 pub mod full_glb_export;
 pub mod gltf_ingress;
 mod morph_surface;

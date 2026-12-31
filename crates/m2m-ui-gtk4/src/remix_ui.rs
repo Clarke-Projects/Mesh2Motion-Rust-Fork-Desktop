@@ -1590,23 +1590,22 @@ pub fn build(
         }, move |selection| {
             let Some(selection) = selection else { busy.set(false); return; };
             let parent = selection.parent();
-            let path = match selection.path() {
-                Ok(path) => path,
+            let target = match selection.output() {
+                Ok(target) => target,
                 Err(e) => {
                     busy.set(false);
                     export_notice(parent.as_ref(), &st, Err(e), "");
                     return;
                 }
             };
-            let grant = selection.grant();
-            if let Err(e) = selected.validate_path(&path) {
+            if let Err(e) = selected.validate_path(target.path()) {
                 busy.set(false);
                 export_notice(parent.as_ref(), &st, Err(e.to_string()), "");
                 return;
             }
 
             let clip_name = name.clone();
-            let filename = path
+            let filename = target.path()
                 .file_name()
                 .unwrap_or_default()
                 .to_string_lossy()
@@ -1622,8 +1621,8 @@ pub fn build(
                         Some(&clip_name),
                     )
                     .and_then(|bytes| {
-                        crate::full_glb_export::write_selected_scoped(
-                            &path, &bytes, selected.preset(), grant.as_ref(),
+                        crate::full_glb_export::write_selected_output(
+                            &target, &bytes, selected.preset(),
                         )
                     });
                     let _ = tx.send(result);

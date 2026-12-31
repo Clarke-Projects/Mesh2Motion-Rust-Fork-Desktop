@@ -237,6 +237,22 @@ pub(crate) struct SelectedInputs {
     pub absolute: PathBuf,
     pub extension: String,
     pub resources: std::collections::BTreeMap<String, Vec<u8>>,
+    scoped_raw: Option<Vec<u8>>,
+    scoped: bool,
+}
+impl SelectedInputs {
+    pub(crate) fn model_bytes(&mut self, max: u64) -> Result<Vec<u8>, String> {
+        if self.scoped {
+            let raw = self.scoped_raw.take().ok_or("Scoped source bytes already consumed")?;
+            if raw.is_empty() || raw.len() as u64 > max {
+                return Err("Scoped model exceeds input bounds".into());
+            }
+            Ok(raw)
+        } else {
+            // Host route retains its original path-based read.
+            read(&self.absolute, max)
+        }
+    }
 }
 pub(crate) fn selected_inputs(paths: &[PathBuf]) -> Result<SelectedInputs, String> {
     use std::collections::BTreeMap;
@@ -285,7 +301,41 @@ pub(crate) fn selected_inputs(paths: &[PathBuf]) -> Result<SelectedInputs, Strin
         absolute,
         extension: ext(path),
         resources: selected,
+        scoped_raw: None,
+        scoped: false,
     })
+}
+/// The exact admitted logical companion names are used as resource keys;
+/// actual reads are bounded descriptor snapshots, never reopened by path.
+pub(crate) fn selected_inputs_for(files: &crate::file_access::InputFiles) -> Result<SelectedInputs, String> {
+    let paths = files.paths();
+    let Some(scope) = files.scope() else { return selected_inputs(&paths); };
+    if paths.is_empty() || paths.len() > 257 {
+        return Err("Select one model and its explicit local resources".into());
+    }
+    let ext = |p: &Path| p.extension().and_then(|v| v.to_str()).unwrap_or("").to_ascii_lowercase();
+    let models = paths.iter().filter(|p| matches!(ext(p).as_str(), "glb" | "gltf" | "fbx")).collect::<Vec<_>>();
+    if models.len() != 1 {
+        return Err("Select exactly one FBX, GLB or glTF model".into());
+    }
+    let path = models[0];
+    let parent = path.parent().ok_or("Selected model directory missing")?;
+    let mut resources = std::collections::BTreeMap::new();
+    let mut total = 0usize;
+    for companion in paths.iter().filter(|p| *p != path) {
+        let logical = companion.strip_prefix(parent).map_err(|_| "Select companion files within the model directory")?
+            .to_str().ok_or("Invalid companion filename")?;
+        if logical.contains('\\') { return Err("A scoped companion filename cannot contain a literal backslash".into()); }
+        let name = logical.to_owned();
+        let bytes = scope.read(companion, MAX_INPUT)?;
+        total = total.checked_add(bytes.len()).filter(|n| *n <= MAX_INPUT as usize)
+            .ok_or("Selected companion budget exceeded")?;
+        if resources.insert(name, bytes).is_some() { return Err("Duplicate selected resource name".into()); }
+    }
+    let extension = ext(path);
+    let max = if extension == "fbx" { m2m_fbx_transfer::MAX_INPUT as u64 } else { MAX_INPUT };
+    let raw = scope.read(path, max)?;
+    Ok(SelectedInputs { path: path.clone(), absolute: path.clone(), extension, resources, scoped_raw: Some(raw), scoped: true })
 }
 pub(crate) fn fbx_request(
     raw: Vec<u8>,
@@ -360,12 +410,15 @@ impl ImportedModel {
         self.nonordinary_fbx.is_some() || self.material_source_fbx.is_some()
     }
     fn open_selected_for(paths: &[PathBuf], retarget: bool) -> Result<Self, String> {
-        let SelectedInputs {
-            path,
-            absolute,
-            extension,
-            resources: selected,
-        } = selected_inputs(paths)?;
+        Self::open_inputs(selected_inputs(paths)?, paths.to_vec(), retarget, false)
+    }
+    pub(crate) fn open_input_files(files: &crate::file_access::InputFiles, retarget: bool) -> Result<Self, String> {
+        Self::open_inputs(selected_inputs_for(files)?, files.paths(), retarget, files.scope().is_some())
+    }
+    fn open_inputs(mut inputs: SelectedInputs, paths: Vec<PathBuf>, retarget: bool, scoped: bool) -> Result<Self, String> {
+        let path = inputs.path.clone();
+        let extension = inputs.extension.clone();
+        let selected = std::mem::take(&mut inputs.resources);
         let mut contained = None;
         let mut nonordinary_fbx = None;
         let mut material_source_fbx = None;
@@ -376,7 +429,7 @@ impl ImportedModel {
                         "GLB must be contained; extra selected resources are not consumed".into(),
                     );
                 }
-                let bytes = read(&absolute, MAX_INPUT)?;
+                let bytes = inputs.model_bytes(MAX_INPUT)?;
                 let scene =
                     decode(&bytes, &desktop_glb_limits()).map_err(|e| format!("GLB: {e}"))?;
                 // Preview and export operate on the exact accepted bytes, not a
@@ -385,14 +438,22 @@ impl ImportedModel {
                 SourceScene::Glb(scene)
             }
             "gltf" => {
-                let bytes = crate::gltf_ingress::contain(&read(&absolute, MAX_INPUT)?, &selected)?;
+                let bytes = crate::gltf_ingress::contain(&inputs.model_bytes(MAX_INPUT)?, &selected)?;
                 let scene = decode(&bytes, &desktop_glb_limits())
                     .map_err(|e| format!("Contained glTF: {e}"))?;
                 contained = Some(crate::remix_core::PrivateClip::new(&bytes)?);
                 SourceScene::Glb(scene)
             }
             "fbx" => {
-                let raw = read(&absolute, m2m_fbx_transfer::MAX_INPUT as u64)?;
+                let raw = inputs.model_bytes(m2m_fbx_transfer::MAX_INPUT as u64)?;
+                if scoped {
+                    // The imported FBX may be reopened for preview/export.
+                    // Preserve exact original accepted bytes privately, never
+                    // reopen a path from an expired/replaced portal grant.
+                    contained = Some(crate::remix_core::PrivateClip::new_for_import(
+                        &raw, m2m_document::managed_glb::ManagedImportFormat::Fbx,
+                    )?);
+                }
                 let request = fbx_request(raw, selected);
                 if retarget {
                     match m2m_fbx_transfer::editor_route::decode_native_retarget_request(&request) {
@@ -426,7 +487,7 @@ impl ImportedModel {
             material_source_fbx,
             source,
             stats,
-            selected_paths: paths.to_vec(),
+            selected_paths: paths,
         })
     }
     /// Explicit new-rig import: remove authored skin and animation references

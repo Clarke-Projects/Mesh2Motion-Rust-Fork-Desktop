@@ -224,6 +224,25 @@ impl AuthorDraft {
         Ok(draft)
     }
 
+    pub(crate) fn read_json_input(assets: &Assets, inputs: &crate::file_access::InputFiles) -> Result<Self, String> {
+        let paths = inputs.paths();
+        let [path] = paths.as_slice() else { return Err("Choose one animation document".into()); };
+        let Some(scope) = inputs.scope() else { return Self::read_json(assets, path); };
+        let bytes = scope.read(path, m2m_document::MAX_DOCUMENT_BYTES as u64)?;
+        let mut draft = Self::from_json(assets, &bytes)?;
+        draft.source_name = path.file_name().and_then(|n| n.to_str()).map(|n| format!("file:{n}"));
+        Ok(draft)
+    }
+
+    pub(crate) fn write_json_output(target: &crate::file_access::OutputFile, bytes: &[u8]) -> Result<(), String> {
+        let Some(scope) = target.scope() else { return Self::write_json(target.path(), bytes); };
+        if target.path().extension().and_then(|v| v.to_str()) != Some("json")
+            || bytes.is_empty() || bytes.len() > m2m_document::MAX_DOCUMENT_BYTES {
+            return Err("Choose a bounded .json animation document".into());
+        }
+        scope.write_atomic(bytes)
+    }
+
     /// Exact chosen destination, same-directory atomic replacement after
     /// native chooser confirmation; never truncate an existing document.
     pub fn write_json(path: &std::path::Path, bytes: &[u8]) -> Result<(), String> {

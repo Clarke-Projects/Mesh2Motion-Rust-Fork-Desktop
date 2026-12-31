@@ -1145,8 +1145,8 @@ impl ExploreView {
                     && s.library_revision == library_revision
             }, move |selection| {
                 if let Some(selection) = selection {
-                    let paths = match selection.paths() {
-                        Ok(paths) => paths,
+                    let files = match selection.inputs() {
+                        Ok(files) => files,
                         Err(e) => {
                             busy.set(false);
                             if let Some(b) = button.upgrade() { b.set_sensitive(true); }
@@ -1154,8 +1154,7 @@ impl ExploreView {
                             return;
                         }
                     };
-                    let grant = selection.grant();
-                    if !paths.is_empty() {
+                    if !files.paths().is_empty() {
                         busy.set(true);
                         if let Some(b) = button.upgrade() {
                             b.set_sensitive(false);
@@ -1165,14 +1164,9 @@ impl ExploreView {
                         let result = std::thread::Builder::new()
                             .name("m2m-native-animation-import".into())
                             .spawn(move || {
-                                let checked = match grant {
-                                    Some(grant) => grant.inputs(&paths),
-                                    None => Ok(paths),
-                                };
-                                let result = checked.and_then(|paths|
-                                    crate::display_export::bounded(&model).and_then(|bytes| {
-                                        crate::animation_ingress::load(&paths, &bytes, family.key())
-                                    }));
+                                let result = crate::display_export::bounded(&model).and_then(|bytes| {
+                                    crate::animation_ingress::load_input_files(&files, &bytes, family.key())
+                                });
                                 let _ = tx.send(result);
                             });
                         if let Err(e) = result {

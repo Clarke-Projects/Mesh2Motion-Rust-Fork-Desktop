@@ -8666,7 +8666,7 @@
   "scope": "Conservative normal and build closure of two SDK target-filtered package graphs; not a symbol-level static link proof.",
   "source_locks": {
     "gtk": {
-      "lock_sha256": "81b53dc39bc342f37982d53600bc1f5077451b37e24ef3f6dcab07ab4c3c5517",
+      "lock_sha256": "7e67d91a94bf7f0b9957b3dbe73d736384fa532edf96bab23a0d99fb96fdb4ad",
       "normal_and_build_count": 169,
       "normal_count": 159
     },

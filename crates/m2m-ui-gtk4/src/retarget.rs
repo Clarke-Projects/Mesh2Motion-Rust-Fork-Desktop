@@ -779,6 +779,23 @@ pub(crate) fn write_mapping_profile(path: &Path, bytes: &[u8]) -> Result<(), Str
         .and_then(|_| file.sync_all())
         .map_err(|e| format!("Mapping profile save failed: {e}"))
 }
+pub(crate) fn read_mapping_profile_input(inputs: &crate::file_access::InputFiles) -> Result<Vec<u8>, String> {
+    let paths = inputs.paths();
+    let [path] = paths.as_slice() else { return Err("Choose one mapping profile".into()); };
+    let Some(scope) = inputs.scope() else { return read_mapping_profile(path); };
+    let bytes = scope.read(path, MAPPING_PROFILE_MAX as u64)?;
+    if bytes.is_empty() || bytes.len() > MAPPING_PROFILE_MAX {
+        return Err("Mapping profile exceeds bounds".into());
+    }
+    Ok(bytes)
+}
+pub(crate) fn write_mapping_profile_output(target: &crate::file_access::OutputFile, bytes: &[u8]) -> Result<(), String> {
+    let Some(scope) = target.scope() else { return write_mapping_profile(target.path(), bytes); };
+    if bytes.is_empty() || bytes.len() > MAPPING_PROFILE_MAX {
+        return Err("Mapping profile exceeds bounds".into());
+    }
+    scope.write_atomic(bytes)
+}
 /// Structural route diagnostics, not a proof of animation value or quality.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 pub enum MotionCoverageRoute {
@@ -989,6 +1006,23 @@ impl NativeRetarget {
         family: SkeletonType,
     ) -> Result<Self, String> {
         let model = ImportedModel::open_selected_for_retarget(paths)?;
+        Self::from_imported_model(assets, model, representative, family)
+    }
+    pub(crate) fn open_input_files_family(
+        assets: &Assets,
+        files: &crate::file_access::InputFiles,
+        representative: &Clip,
+        family: SkeletonType,
+    ) -> Result<Self, String> {
+        let model = ImportedModel::open_input_files(files, true)?;
+        Self::from_imported_model(assets, model, representative, family)
+    }
+    fn from_imported_model(
+        assets: &Assets,
+        model: ImportedModel,
+        representative: &Clip,
+        family: SkeletonType,
+    ) -> Result<Self, String> {
         let actual = model.bones()?;
         let source_animation = crate::source_animation::SourceAnimation::build(assets, &model)?;
         let target = match &model.source {

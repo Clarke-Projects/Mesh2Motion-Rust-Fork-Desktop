@@ -32,3 +32,6 @@ chrono = { version = "=0.4.44", default-features = false, features = ["std", "cl
 base64 = "0.22"
 m2m-observation-geometry = { path = "../m2m-observation-geometry" }
 m2m-numeric = { path = "../m2m-numeric" }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "=0.2.192"

@@ -21,7 +21,7 @@ CARGO_NOTICE_DEST = "share/licenses/" + APP_ID + "/third-party-cargo"
 # Exact reviewed evidence input. Dependency updates require re-auditing and
 # explicitly changing these pins, not silently regenerating notices at build.
 CARGO_NOTICE_HEADERS = {
-    "CARGO-LICENSE-INVENTORY.json": "d496d641fcfe274b1e6a2c4bb8372bf0db5cd13235ceafa0f527e6399696b7f7",
+    "CARGO-LICENSE-INVENTORY.json": "c4d4ebfbb6294bd35888f2966453289e64a4ad1794fe2ab10b2a6eabeb6e406c",
     "PACKAGE-DIRECTORIES.json": "94a7579942017052429851b8d220a0a74e0a837f6911ff999c65e98005d874d6",
     "README.txt": "dbfaa7fc4691e222a59eca123b4126db3c8b02379d2f7dace37a7f79650be362",
 }

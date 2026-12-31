@@ -306,7 +306,7 @@ fn configure_local_browser(dlg: &gtk::FileChooserDialog, last: Option<&PathBuf>)
     let _ = dlg.set_current_folder(Some(&gtk::gio::File::for_path(initial)));
 }
 enum Work {
-    Open(u64, Vec<PathBuf>, SkeletonType),
+    Open(u64, crate::file_access::InputFiles, SkeletonType),
     OpenManaged(u64, PrivateClip, String, String, SkeletonType),
     Bake(u64, Box<NativeRetarget>, usize, f64),
     EvaluateSeam(
@@ -3806,12 +3806,12 @@ pub fn build(
         .spawn(move || {
             while let Ok(job) = rx.recv() {
                 let result = match job {
-                    Work::Open(job, paths, family) => {
+                    Work::Open(job, files, family) => {
                         let rows = &rows_by_family[&family];
                         let rep = rows.iter().find(|c| c.id == "Idle_A").unwrap_or(&rows[0]);
-                        match NativeRetarget::open_selected_family(
+                        match NativeRetarget::open_input_files_family(
                             &worker_assets,
-                            &paths,
+                            &files,
                             rep,
                             family,
                         ) {
@@ -3946,12 +3946,12 @@ pub fn build(
         }, move |selection| {
             a.borrow_mut().dialog_open = false;
             if let Some(selection) = selection {
-                match selection.paths() {
-                    Ok(paths) if !paths.is_empty() => {
+                match selection.inputs() {
+                    Ok(files) if !files.paths().is_empty() => {
                         let mut state = a.borrow_mut();
-                        state.last_import_dir = paths[0].parent().map(PathBuf::from);
+                        state.last_import_dir = files.paths()[0].parent().map(PathBuf::from);
                         let job = state.job.wrapping_add(1);
-                        if sender.try_send(Work::Open(job, paths, family)).is_ok() {
+                        if sender.try_send(Work::Open(job, files, family)).is_ok() {
                             state.begin(job);
                             st.set_text("Importing actual rig and selected resources…");
                         } else {
@@ -4010,16 +4010,16 @@ pub fn build(
             .await;
             let mut s = a.borrow_mut();
             s.dialog_open = false;
-            let accepted = result.and_then(|paths| {
+            let accepted = result.and_then(|files| {
                 if crate::file_access::flatpak()
                     && (s.job != expected_job || s.revision != expected_revision || source.borrow().family != family)
                 {
                     return Err("Model context changed during drop; retry the operation".into());
                 }
-                s.last_import_dir = paths[0].parent().map(PathBuf::from);
+                s.last_import_dir = files.paths()[0].parent().map(PathBuf::from);
                 let job = s.job.wrapping_add(1);
                 sender
-                    .try_send(Work::Open(job, paths, family))
+                    .try_send(Work::Open(job, files, family))
                     .map_err(|_| "Import worker busy; retry".to_string())?;
                 s.begin(job);
                 Ok(())
@@ -4397,15 +4397,15 @@ pub fn build(
                 let outcome = match selection {
                     None => Ok("Mapping profile cancelled"),
                     Some(_) if !current => Err("Mapping changed; reopen the profile chooser".to_string()),
-                    Some(selection) => selection.path().and_then(|path| {
+                    Some(selection) => {
                         if let Some(bytes) = &bytes {
-                            crate::retarget::write_mapping_profile(&path, bytes).map(|_| "Mapping profile saved")
+                            selection.output().and_then(|target| crate::retarget::write_mapping_profile_output(&target, bytes)).map(|_| "Mapping profile saved")
                         } else {
-                            crate::retarget::read_mapping_profile(&path)
+                            selection.inputs().and_then(|inputs| crate::retarget::read_mapping_profile_input(&inputs))
                                 .and_then(|data| s.edit_mapping(MappingEdit::LoadProfile(&data)))
                                 .map(|_| "Mapping profile restored")
                         }
-                    }),
+                    },
                 };
                 drop(s);
                 match outcome {
@@ -4644,10 +4644,10 @@ pub fn build(
             }, move |selection| {
                 state.borrow_mut().dialog_open = false;
                 let Some(selection) = selection else { return; };
-                if let Err(e) = selection.path() {
-                    status.set_text(&e);
-                    return;
-                }
+                let scoped = match selection.output() {
+                    Ok(target) => target.scope().is_some(),
+                    Err(e) => { status.set_text(&e); return; }
+                };
                 let native_fbx =
                     selection.filter_name() == Some("FBX (source skin)");
                 if native_fbx && mixamo {
@@ -4680,7 +4680,7 @@ pub fn build(
                         s.dialog_open = false;
                         let result = s.export_result.take()
                             .unwrap_or_else(|| Err("Retarget export ended without receipt".into()));
-                        if selection.grant().is_some()
+                        if scoped
                             && (s.revision != revision || !s.listing_active || s.owner.is_none()
                                 || !worker_button.upgrade().is_some_and(|b| b.is_mapped()))
                         {

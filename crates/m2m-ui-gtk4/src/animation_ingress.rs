@@ -4,7 +4,7 @@
 use crate::{
     catalog::Clip,
     display_export::trusted,
-    import_scene::{fbx_request, read, selected_inputs},
+    import_scene::{fbx_request, selected_inputs, selected_inputs_for},
     remix_core::PrivateClip,
 };
 use m2m_document::{AnimationProperty, Interpolation};
@@ -177,15 +177,24 @@ fn finish(
     Ok(out)
 }
 pub fn load(paths: &[PathBuf], model: &[u8], family: &str) -> Result<Vec<ImportedClip>, String> {
+    load_inner(paths, None, model, family)
+}
+pub(crate) fn load_input_files(files: &crate::file_access::InputFiles, model: &[u8], family: &str) -> Result<Vec<ImportedClip>, String> {
+    load_inner(&files.paths(), Some(files), model, family)
+}
+fn load_inner(paths: &[PathBuf], files: Option<&crate::file_access::InputFiles>, model: &[u8], family: &str) -> Result<Vec<ImportedClip>, String> {
     let rig = SkinnedRig::load_bytes(model, None).map_err(|e| e.to_string())?;
     let trust = trusted(&rig, family)?;
     let expected_doc =
         m2m_glb_scene::decode(model, &Default::default()).map_err(|e| e.to_string())?;
     let expected = source_nodes(expected_doc.scene());
     let palette = expected_palette(expected_doc.scene(), &rig.joint_nodes)?;
-    let selected = selected_inputs(paths)?;
+    let mut selected = match files {
+        Some(files) => selected_inputs_for(files)?,
+        None => selected_inputs(paths)?,
+    };
     if selected.extension == "fbx" {
-        let raw = read(&selected.absolute, m2m_fbx_transfer::MAX_INPUT as u64)?;
+        let raw = selected.model_bytes(m2m_fbx_transfer::MAX_INPUT as u64)?;
         let request = fbx_request(raw, selected.resources);
         let source = m2m_fbx_transfer::editor_route::decode_animation_source_request(&request)
             .map_err(|e| format!("FBX animation: {e}"))?;
@@ -274,12 +283,12 @@ pub fn load(paths: &[PathBuf], model: &[u8], family: &str) -> Result<Vec<Importe
             if !selected.resources.is_empty() {
                 return Err("GLB animation cannot have separate companion resources".into());
             }
-            read(&selected.absolute, 64 * 1024 * 1024)?
+            selected.model_bytes(64 * 1024 * 1024)?
         }
-        "gltf" => crate::gltf_ingress::contain(
-            &read(&selected.absolute, 64 * 1024 * 1024)?,
-            &selected.resources,
-        )?,
+        "gltf" => {
+            let raw = selected.model_bytes(64 * 1024 * 1024)?;
+            crate::gltf_ingress::contain(&raw, &selected.resources)?
+        },
         _ => return Err("Animation source must be GLB, glTF or FBX".into()),
     };
     let source = m2m_glb_scene::decode(&bytes, &Default::default())
