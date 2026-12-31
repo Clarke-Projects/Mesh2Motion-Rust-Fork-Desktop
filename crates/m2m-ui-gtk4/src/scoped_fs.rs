@@ -328,6 +328,12 @@ mod linux {
             }
             // SAFETY: pinned directory fd and exact NUL-terminated single
             // component name. No recursive deletion and no symlink following.
+            // Linux unlinkat has no expected-inode argument. A co-operating
+            // user can rename the directory but cannot redirect this fd. A
+            // malicious concurrent same-UID mutation between the identity
+            // check and unlink cannot be excluded. Leave any observed
+            // disputed name in place; never remove a detected replacement.
+            // The real document portal does not support O_TMPFILE.
             if unsafe { libc::unlinkat(self.parent_fd.as_raw_fd(), name.as_ptr(), 0) } != 0 {
                 return Err(io::Error::last_os_error());
             }
@@ -397,7 +403,7 @@ mod linux {
                 libc::openat(
                     self.parent_fd.as_raw_fd(),
                     temp.as_ptr(),
-                    libc::O_WRONLY
+                    libc::O_RDWR
                         | libc::O_CREAT
                         | libc::O_EXCL
                         | libc::O_NOFOLLOW
@@ -422,45 +428,16 @@ mod linux {
                 if !self.temp_is_ours(&temp, identity) {
                     return Err("Temporary sibling changed; refusing publication".into());
                 }
-                let exact = openat2(self.parent_fd.as_raw_fd(), Path::new(OsStr::from_bytes(temp.as_bytes())), INSPECT, RESOLVE).map_err(open_error)?;
-                if inode(&exact.metadata().map_err(|e| e.to_string())?) != identity { return Err("Temporary sibling changed; refusing publication".into()); }
-                match self.fd_link(&exact, &dest) {
-                    Ok(()) => {
-                        self.verified_result(identity)?;
-                        self.clean_temp(&temp, identity).map_err(|e| {
-                            format!("File published but temporary cleanup refused: {e}")
-                        })?;
-                    }
-                    Err(e) if unsupported_fd_link(&e) => {
-                        // FUSE may not support fd-bound hard links. A random
-                        // exclusive sibling, checked inode and NOREPLACE
-                        // rename inside the exact same pinned directory still
-                        // cannot overwrite a racing target or follow links.
-                        self.ensure_new()?;
-                        if !self.temp_is_ours(&temp, identity) {
-                            return Err("Temporary sibling changed; refusing publication".into());
-                        }
-                        // SAFETY: both single-component names relative to the
-                        // sole retained parent fd; RENAME_NOREPLACE mandatory.
-                        let rc = unsafe {
-                            libc::renameat2(
-                                self.parent_fd.as_raw_fd(),
-                                temp.as_ptr(),
-                                self.parent_fd.as_raw_fd(),
-                                dest.as_ptr(),
-                                libc::RENAME_NOREPLACE,
-                            )
-                        };
-                        if rc != 0 {
-                            return Err(format!(
-                                "Atomic no-replace scoped save refused: {}",
-                                io::Error::last_os_error()
-                            ));
-                        }
-                        self.verified_result(identity)?;
-                    }
-                    Err(e) => return Err(format!("Atomic no-replace scoped save refused: {e}")),
-                }
+                // Only exact descriptor-bound publication is permitted.
+                // The real portal accepts AT_EMPTY_PATH on this O_RDWR fd.
+                // Never fall back to a temp pathname rename: its source
+                // could be substituted after the inode check.
+                self.fd_link(&file, &dest)
+                    .map_err(|e| format!("Atomic descriptor-bound no-replace scoped save refused: {e}"))?;
+                self.verified_result(identity)?;
+                self.clean_temp(&temp, identity).map_err(|e| {
+                    format!("File published but temporary cleanup refused: {e}")
+                })?;
                 Ok(())
             })();
             if result.is_err() && self.temp_is_ours(&temp, identity) {
