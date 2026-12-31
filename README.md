@@ -113,13 +113,13 @@ See the [MCP client guide](docs/MCP-CLIENT.md) for configuration, the tool inven
 
 ### Linux packages
 
-The current repository is a **development preview**, not a stable binary release. AppImage and Flatpak packaging recipes are included. Verified release artifacts and checksums, once qualified, will appear under [Releases](https://github.com/Clarke-Projects/Mesh2Motion-Rust-Fork-Desktop/releases).
+The first native Linux development prerelease, **[0.2.0-dev.1](https://github.com/Clarke-Projects/Mesh2Motion-Rust-Fork-Desktop/releases/tag/v0.2.0-dev.1)**, is available. Both x86_64 packages were qualified on the current Linux host. The release includes the matching checksums and AppImage source/relink archive. It is not a stable release or a claim of full application parity.
 
 | Distribution | Status |
 | --- | --- |
 | Native Rust source build | Verified on Linux |
-| AppImage (x86_64) | Packaging recipe available; qualification in progress |
-| Flatpak (x86_64) | Local bundle recipe available; qualification in progress |
+| [AppImage (x86_64)](https://github.com/Clarke-Projects/Mesh2Motion-Rust-Fork-Desktop/releases/download/v0.2.0-dev.1/Mesh2Motion-Rust-Fork-Desktop-0.2.0-dev.1-x86_64.AppImage) | Verified direct FUSE launch, GTK/MCP and model import/export on the current host |
+| [Flatpak (x86_64)](https://github.com/Clarke-Projects/Mesh2Motion-Rust-Fork-Desktop/releases/download/v0.2.0-dev.1/Mesh2Motion-Rust-Fork-Desktop-0.2.0-dev.1-x86_64.flatpak) | Verified local bundle, native portal import/export; GNOME Platform 50, not Flathub |
 
 See the [packaging guide](packaging/README.md) and [release plan](docs/NATIVE-RELEASE-PLAN.md). This is a Linux-first project; other platforms are not currently qualified.
 
