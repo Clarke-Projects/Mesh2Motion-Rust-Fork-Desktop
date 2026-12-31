@@ -9,12 +9,24 @@ import os
 import re
 import stat
 import subprocess
+import tomllib
 from pathlib import Path, PurePosixPath
 
 STATIC = "native-assets"
 APP_ID = "io.github.clarke_projects.mesh2motion_rust_fork_desktop"
 GUI = "mesh2motion-rust-fork-desktop"
 MCP = GUI + "-mcp"
+CARGO_NOTICE_SOURCE = "docs/licenses/third-party-cargo"
+CARGO_NOTICE_DEST = "share/licenses/" + APP_ID + "/third-party-cargo"
+# Exact reviewed evidence input. Dependency updates require re-auditing and
+# explicitly changing these pins, not silently regenerating notices at build.
+CARGO_NOTICE_HEADERS = {
+    "CARGO-LICENSE-INVENTORY.json": "d496d641fcfe274b1e6a2c4bb8372bf0db5cd13235ceafa0f527e6399696b7f7",
+    "PACKAGE-DIRECTORIES.json": "94a7579942017052429851b8d220a0a74e0a837f6911ff999c65e98005d874d6",
+    "README.txt": "dbfaa7fc4691e222a59eca123b4126db3c8b02379d2f7dace37a7f79650be362",
+}
+CARGO_NOTICE_LOCKS = {"gtk": "crates/m2m-ui-gtk4/Cargo.lock",
+                      "mcp": "crates/mcp-server/Cargo.lock"}
 FAMILIES = {
     "human",
     "fox",
@@ -228,6 +240,55 @@ def verify_source(root: Path, manifest_file: Path) -> dict:
     return manifest
 
 
+def cargo_notice_payload(root: Path, tree: str, *, check_locks: bool) -> dict[str, bytes]:
+    """Fail closed on stale, incomplete or unreviewed notice evidence."""
+    records = {name: read_regular(root, f"{tree}/{name}")
+               for name in CARGO_NOTICE_HEADERS}
+    if any(sha(records[name]) != pin for name, pin in CARGO_NOTICE_HEADERS.items()):
+        raise ValueError("Cargo notice evidence header differs from reviewed pin")
+    evidence = json.loads(records["CARGO-LICENSE-INVENTORY.json"])
+    directories = json.loads(records["PACKAGE-DIRECTORIES.json"])
+    if (evidence["schema"] != "m2m-native-cargo-notice-evidence/v1"
+            or evidence["missing_notices"]
+            or len(evidence["packages"]) != evidence["registry_packages"]):
+        raise ValueError("Cargo notice evidence incomplete")
+    locks = {}
+    if check_locks:
+        for lane, path in CARGO_NOTICE_LOCKS.items():
+            raw = read_regular(root, path)
+            if sha(raw) != evidence["source_locks"][lane]["lock_sha256"]:
+                raise ValueError("Cargo lock changed; refresh reviewed notices: " + lane)
+            locks[lane] = {(row["name"], row["version"], row.get("source"), row.get("checksum"))
+                           for row in tomllib.loads(raw.decode())["package"]}
+    seen = set()
+    for row in evidence["packages"]:
+        name = f'{row["package"]}-{row["version"]}'
+        folder = name.replace("+", "--build--")
+        if (name in seen or directories.get(name) != folder
+                or not row["archive_sha256_verified"] or not row["notice_files"]
+                or not row["lanes"]):
+            raise ValueError("Invalid reviewed Cargo notice release: " + name)
+        seen.add(name)
+        if check_locks:
+            identity = (row["package"], row["version"], row["registry"], row["checksum"])
+            for lane in row["lanes"]:
+                if lane not in locks or identity not in locks[lane]:
+                    raise ValueError("Cargo notice release not in exact lock: " + name)
+        for notice in row["notice_files"]:
+            rel = folder + "/" + notice["path"]
+            data = read_regular(root, f"{tree}/{rel}")
+            if (rel in records or len(data) != notice["bytes"]
+                    or sha(data) != notice["sha256"]):
+                raise ValueError("Cargo notice changed or duplicated: " + rel)
+            records[rel] = data
+    if set(directories) != seen or len(set(directories.values())) != len(seen):
+        raise ValueError("Unexpected Cargo notice directory map")
+    actual = inventory(root / tree)
+    if actual != {name: sha(data) for name, data in records.items()}:
+        raise ValueError("Cargo notice tree has missing or unreviewed files")
+    return records
+
+
 def payload(root: Path) -> dict[str, bytes]:
     paths, hashes = native_closure(root)
     out = {}
@@ -256,6 +317,8 @@ def payload(root: Path) -> dict[str, bytes]:
         path = "docs/licenses/" + name
         if (root / path).exists():
             out["share/licenses/" + APP_ID + "/" + path] = read_regular(root, path)
+    for name, content in cargo_notice_payload(root, CARGO_NOTICE_SOURCE, check_locks=True).items():
+        out[f"{CARGO_NOTICE_DEST}/{name}"] = content
     desktop = read_regular(root, APP_ID + ".desktop")
     text = desktop.decode()
     if f"Exec={GUI}\n" not in text or f"Icon={APP_ID}\n" not in text:
@@ -314,6 +377,9 @@ def stage(args: argparse.Namespace) -> None:
 
 
 def verify_prefix(prefix: Path) -> None:
+    # Both binary package routes call this validator before deployment. An
+    # internally consistent but license-stripped package manifest is refused.
+    cargo_notice_payload(prefix, CARGO_NOTICE_DEST, check_locks=False)
     meta = json.loads(read_regular(prefix, "package-manifest.json"))
     observed = inventory(prefix)
     expected = {name: info["sha256"] for name, info in meta["files"].items()}
@@ -347,6 +413,7 @@ def main() -> None:
     args = parser.parse_args()
     if args.action == "freeze-source":
         root = args.source.resolve()
+        cargo_notice_payload(root, CARGO_NOTICE_SOURCE, check_locks=True)
         write_json(args.destination, {"schema":"m2m-public-native-source/v1",
                    "version": read_regular(root,"VERSION").decode().strip(), "files":inventory(root)})
     elif args.action == "verify-source":

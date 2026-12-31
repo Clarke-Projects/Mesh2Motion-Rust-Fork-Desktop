@@ -1,6 +1,7 @@
 """Small independent package boundary tests; no binary/path fabrication."""
 import importlib.util
 import json
+import shutil
 import tempfile
 import unittest
 from pathlib import Path
@@ -50,6 +51,46 @@ class NativePackageBoundary(unittest.TestCase):
             (root/"link").symlink_to("/etc")
             with self.assertRaises(ValueError):
                 PACKAGE.inventory(root)
+
+    def test_exact_cargo_notice_payload_and_locks(self):
+        root=Path(__file__).resolve().parents[1]
+        tree=PACKAGE.CARGO_NOTICE_SOURCE
+        payload=PACKAGE.cargo_notice_payload(root,tree,check_locks=True)
+        self.assertEqual(len(payload),424)
+        with tempfile.TemporaryDirectory() as t:
+            scratch=Path(t)
+            shutil.copytree(root/tree,scratch/tree)
+            for path in PACKAGE.CARGO_NOTICE_LOCKS.values():
+                (scratch/path).parent.mkdir(parents=True,exist_ok=True)
+                shutil.copyfile(root/path,scratch/path)
+            self.assertEqual(PACKAGE.cargo_notice_payload(scratch,tree,check_locks=True),payload)
+            lock=scratch/PACKAGE.CARGO_NOTICE_LOCKS["gtk"]
+            raw=lock.read_bytes()
+            lock.write_bytes(raw+b"\n")
+            with self.assertRaisesRegex(ValueError,"Cargo lock changed"):
+                PACKAGE.cargo_notice_payload(scratch,tree,check_locks=True)
+            lock.write_bytes(raw)
+            notice=next(n for n in payload if "/" in n)
+            target=scratch/tree/notice
+            target.write_bytes(b"changed")
+            with self.assertRaisesRegex(ValueError,"Cargo notice changed"):
+                PACKAGE.cargo_notice_payload(scratch,tree,check_locks=True)
+            target.unlink()
+            with self.assertRaises(FileNotFoundError):
+                PACKAGE.cargo_notice_payload(scratch,tree,check_locks=False)
+            target.write_bytes(payload[notice])
+            (scratch/tree/"extra.txt").write_text("unreviewed")
+            with self.assertRaisesRegex(ValueError,"unreviewed"):
+                PACKAGE.cargo_notice_payload(scratch,tree,check_locks=False)
+
+    def test_prefix_rejects_license_stripped_consistent_manifest(self):
+        # Even if the prefix manifest were internally consistent, an empty
+        # notice payload cannot be packaged.
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t)
+            (root/"package-manifest.json").write_text(json.dumps({"files":{}}))
+            with self.assertRaises(FileNotFoundError):
+                PACKAGE.verify_prefix(root)
 
 if __name__ == "__main__":
     unittest.main()

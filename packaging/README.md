@@ -68,6 +68,46 @@ GTK, desktop entry, icon and AppStream IDs agree. Assets and MCP resolve
 relative to the installed native executable with no developer environment
 variables required.
 
+## Exact app Cargo dependency notices
+
+`docs/licenses/third-party-cargo/` contains the pinned exact third-party
+app notice payload: 233 registry releases, 421 original license/notice
+files and the three inventory/directory/readme files (424 files total).
+The two target-filtered Linux SDK normal + build dependency graphs are
+included conservatively (including proc macros/build-only packages), not
+a symbol-level linked-object analysis; dev-only and other-platform
+dependencies are not part of this app-payload closure. Archive hashes
+are the exact checksums in each Cargo.lock; inventory records package
+identity, license options, original notice SHA/size, upstream repository
+and exact VCS/source URL where available. Original license/copyright
+attribution remains untouched; supplementary same-commit source notices
+are identified explicitly.
+
+The source freeze and staging validate both exact locks and all notice
+files against the reviewed pins; both package formats reject a
+license-stripped or modified prefix even if its own manifest agrees.
+Notice bytes are inside the source manifest and staged into
+`share/licenses/<app-id>/third-party-cargo/`. Review and refresh closure
+and explicit pins whenever either dependency lock changes. To independently
+compare the graph, capture actual SDK metadata privately (do not commit
+JSON containing build paths):
+
+```sh
+cargo metadata --manifest-path crates/m2m-ui-gtk4/Cargo.toml --locked --offline \
+  --format-version 1 --filter-platform x86_64-unknown-linux-gnu > "$W/gtk-metadata.json"
+cargo metadata --manifest-path crates/mcp-server/Cargo.toml --locked --offline \
+  --format-version 1 --filter-platform x86_64-unknown-linux-gnu > "$W/mcp-metadata.json"
+python3 packaging/audit-cargo-notice-closure.py "$SRC" "$W/gtk-metadata.json" "$W/mcp-metadata.json"
+# Optional independent pinned archive replay (no extraction, network or compile):
+python3 packaging/audit-cargo-notice-closure.py "$SRC" "$W/gtk-metadata.json" "$W/mcp-metadata.json" \
+  --crate-cache /path/to/registry/cache/index-directory
+```
+
+This notice closure covers the application's Rust dependencies only.
+Flatpak's separately distributed GNOME Platform and AppImage's bundled
+SDK libraries/static runtime have distinct obligations; do not treat
+this app notice gate as their corresponding-source/relink clearance.
+
 ## Flatpak (local bundle, not Flathub)
 
 ```sh

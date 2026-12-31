@@ -131,3 +131,6 @@ crates/m2m-skeleton-edit/tests/fixtures/UndoRedoSystem.original.ts.txt text eol=
 /reference/legacy/oracle-source/skin/IntersectionPointData.ts.txt -text
 /crates/m2m-document/tests/fixtures/evaluation-parity-v1.json -text
 /crates/m2m-document/tests/fixtures/validation-parity-v1.json -text
+
+# Preserve exact upstream Cargo license and notice bytes, including CRLF.
+/docs/licenses/third-party-cargo/** -text
