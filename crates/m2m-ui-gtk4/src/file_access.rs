@@ -622,35 +622,63 @@ mod tests {
         let temp = Temp::new();
         let root = temp.0.join("granted");
         fs::create_dir_all(root.join("nested")).unwrap();
-        let raw = fs::read(Path::new(env!("CARGO_MANIFEST_DIR")).join("../../native-assets/assets/human/model.glb")).unwrap();
+        let raw = fs::read(
+            Path::new(env!("CARGO_MANIFEST_DIR"))
+                .join("../../native-assets/assets/human/model.glb"),
+        )
+        .unwrap();
         let model = root.join("original.glb");
         fs::write(&model, &raw).unwrap();
         let grant = FolderGrant::from_selected(&root).unwrap();
-        let files = InputFiles::Scoped(grant.bind_inputs(std::slice::from_ref(&model)).unwrap(), lease.clone());
+        let files = InputFiles::Scoped(
+            grant.bind_inputs(std::slice::from_ref(&model)).unwrap(),
+            lease.clone(),
+        );
         let imported = crate::import_scene::ImportedModel::open_input_files(&files, false).unwrap();
         assert_eq!(imported.path, model);
         assert_ne!(imported.preview_path(), model);
         assert_eq!(fs::read(imported.preview_path()).unwrap(), raw);
-        let mut gltf: serde_json::Value = serde_json::from_slice(&crate::full_glb_export::gltf_json(&raw).unwrap()).unwrap();
-        let data = gltf["buffers"][0]["uri"].as_str().unwrap().split_once(',').unwrap().1;
+        let mut gltf: serde_json::Value =
+            serde_json::from_slice(&crate::full_glb_export::gltf_json(&raw).unwrap()).unwrap();
+        let data = gltf["buffers"][0]["uri"]
+            .as_str()
+            .unwrap()
+            .split_once(',')
+            .unwrap()
+            .1;
         let bin = STANDARD.decode(data).unwrap();
         gltf["buffers"][0]["uri"] = serde_json::json!("nested/mesh.bin");
         let text = root.join("external.gltf");
         let companion = root.join("nested/mesh.bin");
         fs::write(&text, serde_json::to_vec(&gltf).unwrap()).unwrap();
         fs::write(&companion, &bin).unwrap();
-        let selected = InputFiles::Scoped(grant.bind_inputs(&[text.clone(), companion.clone()]).unwrap(), lease.clone());
-        let contained = crate::import_scene::ImportedModel::open_input_files(&selected, false).unwrap();
+        let selected = InputFiles::Scoped(
+            grant
+                .bind_inputs(&[text.clone(), companion.clone()])
+                .unwrap(),
+            lease.clone(),
+        );
+        let contained =
+            crate::import_scene::ImportedModel::open_input_files(&selected, false).unwrap();
         assert_eq!(contained.stats, imported.stats);
-        let missing = InputFiles::Scoped(grant.bind_inputs(std::slice::from_ref(&text)).unwrap(), lease.clone());
+        let missing = InputFiles::Scoped(
+            grant.bind_inputs(std::slice::from_ref(&text)).unwrap(),
+            lease.clone(),
+        );
         assert!(crate::import_scene::ImportedModel::open_input_files(&missing, false).is_err());
         fs::write(&companion, b"changed after admission").unwrap();
         assert!(crate::import_scene::ImportedModel::open_input_files(&selected, false).is_err());
-        let target = OutputFile::Scoped(grant.bind_destination(&root.join("export.glb")).unwrap(), lease);
+        let target = OutputFile::Scoped(
+            grant.bind_destination(&root.join("export.glb")).unwrap(),
+            lease,
+        );
         let target = target.with_extension("gltf").unwrap();
         crate::full_glb_export::write_selected_output(&target, &raw, None).unwrap();
         assert!(crate::full_glb_export::write_selected_output(&target, &raw, None).is_err());
-        assert_eq!(fs::read(target.path()).unwrap(), crate::full_glb_export::gltf_json(&raw).unwrap());
+        assert_eq!(
+            fs::read(target.path()).unwrap(),
+            crate::full_glb_export::gltf_json(&raw).unwrap()
+        );
     }
     #[test]
     fn unique_scoped_operation_lease_cannot_be_released_by_previous_token() {

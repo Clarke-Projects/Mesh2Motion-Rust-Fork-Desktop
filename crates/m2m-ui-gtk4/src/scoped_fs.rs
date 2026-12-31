@@ -432,12 +432,12 @@ mod linux {
                 // The real portal accepts AT_EMPTY_PATH on this O_RDWR fd.
                 // Never fall back to a temp pathname rename: its source
                 // could be substituted after the inode check.
-                self.fd_link(&file, &dest)
-                    .map_err(|e| format!("Atomic descriptor-bound no-replace scoped save refused: {e}"))?;
-                self.verified_result(identity)?;
-                self.clean_temp(&temp, identity).map_err(|e| {
-                    format!("File published but temporary cleanup refused: {e}")
+                self.fd_link(&file, &dest).map_err(|e| {
+                    format!("Atomic descriptor-bound no-replace scoped save refused: {e}")
                 })?;
+                self.verified_result(identity)?;
+                self.clean_temp(&temp, identity)
+                    .map_err(|e| format!("File published but temporary cleanup refused: {e}"))?;
                 Ok(())
             })();
             if result.is_err() && self.temp_is_ours(&temp, identity) {
