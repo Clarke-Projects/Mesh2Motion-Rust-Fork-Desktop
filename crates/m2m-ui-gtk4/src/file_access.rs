@@ -25,9 +25,16 @@ static NEXT: AtomicU64 = AtomicU64::new(1);
 pub(crate) struct OperationLease(u64);
 impl OperationLease {
     fn acquire() -> Result<Arc<Self>, String> {
-        let token = NEXT
-            .fetch_update(Ordering::Relaxed, Ordering::Relaxed, |id| id.checked_add(1))
-            .map_err(|_| "File access transaction sequence exhausted")?;
+        let mut current = NEXT.load(Ordering::Relaxed);
+        let token = loop {
+            let next = current
+                .checked_add(1)
+                .ok_or("File access transaction sequence exhausted")?;
+            match NEXT.compare_exchange_weak(current, next, Ordering::Relaxed, Ordering::Relaxed) {
+                Ok(_) => break current,
+                Err(observed) => current = observed,
+            }
+        };
         ACTIVE
             .compare_exchange(0, token, Ordering::AcqRel, Ordering::Acquire)
             .map_err(|_| "Finish the current scoped file operation first")?;
